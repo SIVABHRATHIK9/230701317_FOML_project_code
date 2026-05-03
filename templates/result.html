@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Diet Recommendation Result</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+ 
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 2rem;
+    }
+ 
+    .container { max-width: 720px; width: 100%; }
+ 
+    .card {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 25px 60px rgba(0,0,0,0.4);
+      overflow: hidden;
+      margin-bottom: 1.5rem;
+    }
+ 
+    /* Hero Result */
+    .result-hero {
+      background: linear-gradient(135deg, #11998e, #38ef7d);
+      padding: 2.5rem 2rem;
+      text-align: center;
+      color: white;
+    }
+    .result-icon  { font-size: 4rem; margin-bottom: 0.5rem; }
+    .result-label { font-size: 0.85rem; opacity: 0.85; letter-spacing: 2px; text-transform: uppercase; }
+    .result-name  { font-size: 2rem; font-weight: 800; margin: 0.3rem 0; }
+    .confidence-badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.2);
+      border: 2px solid rgba(255,255,255,0.6);
+      border-radius: 30px;
+      padding: 0.4rem 1.2rem;
+      font-size: 0.9rem;
+      font-weight: 700;
+      margin-top: 0.5rem;
+    }
+ 
+    .card-body { padding: 1.8rem 2rem; }
+ 
+    /* Stats Grid */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.8rem;
+      margin-bottom: 1.5rem;
+    }
+    .stat-box {
+      background: #f7f9fc;
+      border-radius: 12px;
+      padding: 1rem 0.5rem;
+      text-align: center;
+      border: 2px solid #e8ecf0;
+    }
+    .stat-value { font-size: 1.4rem; font-weight: 800; color: #11998e; }
+    .stat-label { font-size: 0.72rem; color: #888; margin-top: 0.2rem; }
+ 
+    /* Description */
+    .description {
+      background: #f0faf7;
+      border-left: 4px solid #11998e;
+      border-radius: 0 10px 10px 0;
+      padding: 1rem 1.2rem;
+      color: #2d6a4f;
+      font-size: 0.9rem;
+      line-height: 1.6;
+      margin-bottom: 1.5rem;
+    }
+ 
+    /* Food lists */
+    .food-section { margin-bottom: 1.5rem; }
+    .food-section h4 {
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: #555;
+      margin-bottom: 0.6rem;
+    }
+    .food-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .tag {
+      display: inline-block;
+      padding: 0.3rem 0.8rem;
+      border-radius: 20px;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+    .tag.eat   { background: #d4edda; color: #155724; }
+    .tag.avoid { background: #f8d7da; color: #721c24; }
+ 
+    /* Probability bars */
+    .prob-section h4 {
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: #555;
+      margin-bottom: 0.8rem;
+    }
+    .prob-row {
+      display: flex;
+      align-items: center;
+      margin-bottom: 0.5rem;
+      gap: 0.8rem;
+    }
+    .prob-label {
+      width: 180px;
+      font-size: 0.8rem;
+      color: #444;
+      flex-shrink: 0;
+    }
+    .prob-bar-bg {
+      flex: 1;
+      background: #e9ecef;
+      border-radius: 10px;
+      height: 10px;
+      overflow: hidden;
+    }
+    .prob-bar-fill {
+      height: 100%;
+      border-radius: 10px;
+      background: linear-gradient(90deg, #11998e, #38ef7d);
+      transition: width 1s ease;
+    }
+    .prob-pct { font-size: 0.8rem; font-weight: 700; color: #11998e; width: 40px; text-align: right; }
+ 
+    /* Back button */
+    .btn-back {
+      display: block;
+      width: 100%;
+      padding: 0.9rem;
+      background: transparent;
+      border: 2px solid #11998e;
+      color: #11998e;
+      border-radius: 12px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-align: center;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .btn-back:hover { background: #11998e; color: white; }
+ 
+    .section-divider { border: none; border-top: 2px solid #f0f0f0; margin: 1.2rem 0; }
+ 
+    @media (max-width: 500px) {
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+ 
+  <!-- RESULT HERO CARD -->
+  <div class="card">
+    <div class="result-hero">
+      <div class="result-icon">{{ diet_details.get('icon', '🥗') }}</div>
+      <div class="result-label">Recommended Diet Plan</div>
+      <div class="result-name">{{ diet_name }}</div>
+      <div class="confidence-badge">Model Confidence: {{ confidence }}%</div>
+    </div>
+    <div class="card-body">
+ 
+      <!-- CALCULATED STATS -->
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-value">{{ bmi }}</div>
+          <div class="stat-label">BMI</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-value">{{ bmi_category }}</div>
+          <div class="stat-label">BMI Category</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-value">{{ bmr|int }}</div>
+          <div class="stat-label">BMR (kcal/day)</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-value">{{ daily_calories|int }}</div>
+          <div class="stat-label">TDEE (kcal/day)</div>
+        </div>
+      </div>
+ 
+      <!-- DESCRIPTION -->
+      <div class="description">
+        <strong>📋 About this diet:</strong><br/>
+        {{ diet_details.get('description', '') }}
+      </div>
+ 
+      <hr class="section-divider"/>
+ 
+      <!-- FOODS TO EAT -->
+      <div class="food-section">
+        <h4>✅ Recommended Foods</h4>
+        <div class="food-tags">
+          {% for food in diet_details.get('foods', []) %}
+          <span class="tag eat">{{ food }}</span>
+          {% endfor %}
+        </div>
+      </div>
+ 
+      <!-- FOODS TO AVOID -->
+      <div class="food-section">
+        <h4>❌ Foods to Avoid</h4>
+        <div class="food-tags">
+          {% for food in diet_details.get('avoid', []) %}
+          <span class="tag avoid">{{ food }}</span>
+          {% endfor %}
+        </div>
+      </div>
+ 
+      <hr class="section-divider"/>
+ 
+      <!-- PROBABILITY BREAKDOWN -->
+      <div class="prob-section">
+        <h4>📊 Model Confidence per Diet Plan</h4>
+        {% for diet, prob in all_probs.items() | sort(attribute='1', reverse=True) %}
+        <div class="prob-row">
+          <div class="prob-label">{{ diet }}</div>
+          <div class="prob-bar-bg">
+            <div class="prob-bar-fill" style="width: {{ prob }}%"></div>
+          </div>
+          <div class="prob-pct">{{ prob }}%</div>
+        </div>
+        {% endfor %}
+      </div>
+ 
+    </div>
+  </div>
+ 
+  <!-- BACK BUTTON -->
+  <a href="/" class="btn-back">← Try Another Prediction</a>
+</div>
+</body>
+</html>

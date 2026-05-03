@@ -1,0 +1,2001 @@
+age,gender,height_cm,weight_kg,activity_level,goal,health_condition,bmi,bmr,daily_calories,diet_plan
+56.0,Male,170,81.0,Lightly Active,Weight Loss,Obesity,28.03,1671.44,2298.23,Calorie Deficit Diet
+69.0,Female,154,108.0,Very Active,Maintain Weight,Obesity,45.54,1624.59,2802.42,Calorie Deficit Diet
+46.0,Female,169,,Lightly Active,Weight Gain,Obesity,34.31,1678.18,2307.5,Calorie Deficit Diet
+32.0,Male,186,116.0,Very Active,Weight Gain,Hypertension,33.53,2353.36,4059.55,DASH Diet
+60.0,Female,152,,Moderately Active,Weight Loss,Diabetes,40.25,1518.66,2353.92,Low Carb Diet
+25.0,Female,193,55.0,Very Active,Weight Loss,High Cholesterol,14.77,1445.84,2494.08,Mediterranean Diet
+38.0,Female,182,93.0,Very Active,Weight Loss,Hypertension,28.08,1706.86,2944.33,DASH Diet
+56.0,Male,158,65.0,Sedentary,Weight Gain,None,26.04,1399.5,1679.4,Balanced Diet
+36.0,Female,158,110.0,Very Active,Maintain Weight,Obesity,44.06,1798.37,3102.18,Calorie Deficit Diet
+40.0,Female,153,107.0,Very Active,Maintain Weight,Diabetes,45.71,1737.82,2997.73,Low Carb Diet
+28.0,Male,184,72.0,Lightly Active,Weight Loss,Hypertension,21.27,1777.01,2443.38,DASH Diet
+28.0,Male,166,61.0,Moderately Active,Maintain Weight,None,22.14,1543.26,2392.05,Balanced Diet
+41.0,Female,183,50.0,Lightly Active,Weight Loss,Hypertension,14.93,1299.35,1786.6,DASH Diet
+53.0,Female,173,63.0,,Maintain Weight,Hypertension,21.05,1336.62,1837.85,DASH Diet
+57.0,Male,181,100.0,Moderately Active,Weight Gain,High Cholesterol,30.52,1973.09,3058.29,Mediterranean Diet
+41.0,Male,150,72.0,Moderately Active,Weight Loss,High Cholesterol,32.0,1540.04,2387.06,Mediterranean Diet
+20.0,Female,157,110.0,Very Active,Maintain Weight,Hypertension,44.63,1864.55,3216.35,DASH Diet
+39.0,Female,194,82.0,Very Active,Weight Gain,None,21.79,1637.99,2825.53,High Protein Diet
+19.0,Female,172,81.0,Sedentary,Maintain Weight,Diabetes,27.38,1647.19,1976.62,Low Carb Diet
+41.0,Female,189,112.0,Lightly Active,Weight Gain,Diabetes,31.35,1891.25,2600.47,Low Carb Diet
+61.0,Male,161,93.0,Moderately Active,Weight Gain,Obesity,35.88,1760.62,2728.97,Calorie Deficit Diet
+47.0,Female,161,87.0,Very Active,Maintain Weight,Obesity,33.56,1547.35,2669.18,Calorie Deficit Diet
+55.0,Female,164,80.0,Moderately Active,Maintain Weight,Diabetes,29.74,1457.28,2258.78,Low Carb Diet
+19.0,Male,190,102.0,Very Active,Weight Gain,Hypertension,28.25,2258.8,3896.44,DASH Diet
+38.0,Female,168,57.0,Sedentary,Weight Gain,Hypertension,20.2,1330.6,1596.72,DASH Diet
+50.0,Male,175,96.0,Sedentary,Weight Gain,High Cholesterol,31.35,1930.45,2316.54,Mediterranean Diet
+29.0,Female,178,102.0,Moderately Active,Weight Loss,High Cholesterol,32.19,1816.66,2815.82,Mediterranean Diet
+39.0,Female,171,76.0,Sedentary,Weight Gain,Obesity,25.99,1511.25,1813.5,Calorie Deficit Diet
+61.0,Male,189,104.0,Moderately Active,Weight Loss,Diabetes,29.11,2042.36,3165.66,Low Carb Diet
+42.0,Male,170,102.0,Very Active,Weight Gain,Hypertension,35.29,2032.25,3505.63,DASH Diet
+66.0,Female,187,100.0,Lightly Active,Weight Loss,Diabetes,28.6,1665.84,2290.53,Low Carb Diet
+44.0,Female,169,72.0,Sedentary,Weight Gain,None,25.21,1446.42,1735.7,Balanced Diet
+59.0,Female,178,45.0,Very Active,Weight Gain,Diabetes,14.2,1159.68,2000.45,Low Carb Diet
+45.0,Male,153,86.0,Lightly Active,Weight Gain,None,36.74,1719.29,2364.02,Calorie Deficit Diet
+33.0,Female,156,92.0,Lightly Active,Maintain Weight,High Cholesterol,37.8,1638.72,2253.23,Mediterranean Diet
+32.0,Male,177,,Lightly Active,Maintain Weight,High Cholesterol,26.81,1881.47,2587.02,Mediterranean Diet
+64.0,Male,177,107.0,Very Active,Weight Gain,Obesity,34.15,2007.94,3463.69,Calorie Deficit Diet
+68.0,Female,153,116.0,Very Active,Weight Loss,Diabetes,49.55,1699.8,2932.15,Low Carb Diet
+61.0,Male,171,48.0,Moderately Active,Weight Loss,Diabetes,16.42,1205.75,1868.91,Low Carb Diet
+69.0,Female,161,82.0,Lightly Active,Weight Gain,None,31.63,1405.86,1933.05,Calorie Deficit Diet
+20.0,Female,194,,Lightly Active,Maintain Weight,High Cholesterol,18.86,1618.54,2225.5,Mediterranean Diet
+54.0,Female,152,53.0,Lightly Active,Weight Loss,None,22.94,1174.76,1615.3,Balanced Diet
+68.0,Female,171,,Moderately Active,Maintain Weight,High Cholesterol,20.52,1237.73,1918.48,Mediterranean Diet
+24.0,Female,193,100.0,Lightly Active,Weight Loss,None,26.85,1866.29,2566.14,Calorie Deficit Diet
+38.0,Male,151,75.0,,Weight Gain,High Cholesterol,32.89,1602.06,2763.55,Mediterranean Diet
+26.0,Male,173,58.0,Lightly Active,Maintain Weight,None,19.38,1548.01,2128.52,Balanced Diet
+56.0,Female,183,69.0,Sedentary,Weight Loss,High Cholesterol,20.6,1410.09,1692.11,Mediterranean Diet
+35.0,Female,176,78.0,Very Active,Weight Gain,None,25.18,1562.56,2695.41,High Protein Diet
+21.0,Male,190,111.0,,Weight Gain,Diabetes,30.75,2368.02,3670.43,Low Carb Diet
+42.0,Male,150,68.0,Lightly Active,Weight Gain,Obesity,30.22,1480.77,2036.06,Calorie Deficit Diet
+31.0,Male,157,117.0,Sedentary,Maintain Weight,None,47.47,2233.27,2679.92,Calorie Deficit Diet
+67.0,Male,172,70.0,Moderately Active,Maintain Weight,Obesity,23.66,1471.22,2280.39,Balanced Diet
+26.0,Female,187,64.0,Moderately Active,Weight Gain,Diabetes,18.3,1506.15,2334.53,Low Carb Diet
+43.0,Female,155,108.0,Very Active,Maintain Weight,Diabetes,44.95,1740.27,3001.96,Low Carb Diet
+19.0,Male,171,54.0,Moderately Active,Weight Loss,High Cholesterol,18.47,1524.57,2363.08,Mediterranean Diet
+37.0,Female,174,111.0,Moderately Active,Weight Gain,Obesity,36.66,1852.85,2871.92,Calorie Deficit Diet
+45.0,Male,167,68.0,Moderately Active,Weight Gain,Hypertension,24.38,1545.33,2395.26,DASH Diet
+64.0,Female,166,49.0,Moderately Active,Maintain Weight,High Cholesterol,17.78,1137.84,1763.66,Mediterranean Diet
+24.0,Male,161,111.0,Lightly Active,Weight Gain,Obesity,42.82,2211.82,3041.25,Calorie Deficit Diet
+61.0,Female,155,102.0,Lightly Active,Weight Loss,None,42.46,1606.85,2209.41,Calorie Deficit Diet
+,Male,175,71.0,Lightly Active,Maintain Weight,None,23.18,1737.45,2388.99,Balanced Diet
+64.0,Male,176,59.0,Lightly Active,Maintain Weight,Diabetes,19.05,1360.08,1870.11,Low Carb Diet
+52.0,Female,157,79.0,Sedentary,Weight Gain,Hypertension,32.05,1439.33,1727.2,DASH Diet
+31.0,Male,168,,Lightly Active,Weight Gain,None,34.37,2018.12,2774.91,Calorie Deficit Diet
+34.0,Female,191,88.0,Moderately Active,Weight Gain,Obesity,24.12,1705.83,2644.03,Calorie Deficit Diet
+,Female,150,70.0,Lightly Active,Maintain Weight,Obesity,31.11,1330.09,1828.88,Calorie Deficit Diet
+67.0,Male,178,91.0,Lightly Active,Weight Gain,None,28.72,1781.35,2449.36,Balanced Diet
+57.0,Female,194,78.0,Very Active,Weight Loss,Obesity,20.72,1523.06,2627.28,Calorie Deficit Diet
+21.0,Female,184,94.0,Moderately Active,Weight Gain,Obesity,27.76,1795.91,2783.67,Calorie Deficit Diet
+19.0,Female,189,56.0,Lightly Active,Weight Gain,Diabetes,15.68,1468.68,2019.43,Low Carb Diet
+23.0,Female,163,48.0,Lightly Active,Maintain Weight,Hypertension,18.07,1296.83,1783.15,DASH Diet
+59.0,Female,184,92.0,Lightly Active,Weight Gain,Diabetes,27.17,1612.88,2217.71,Low Carb Diet
+21.0,Male,194,99.0,Sedentary,Maintain Weight,Hypertension,26.3,2226.45,2671.74,DASH Diet
+46.0,Female,169,45.0,Lightly Active,Weight Gain,Obesity,15.76,1188.09,1633.62,High Protein Diet
+35.0,Female,162,110.0,Very Active,Weight Loss,Hypertension,41.91,1815.09,3131.03,DASH Diet
+43.0,Female,187,74.0,Moderately Active,Weight Loss,Obesity,21.16,1525.01,2363.76,Calorie Deficit Diet
+61.0,Female,157,47.0,Moderately Active,Maintain Weight,Obesity,19.07,1104.46,1711.91,Balanced Diet
+51.0,Female,192,65.0,Lightly Active,Maintain Weight,Diabetes,17.63,1422.63,1956.12,Low Carb Diet
+27.0,Male,169,93.0,Lightly Active,Weight Gain,Diabetes,32.56,1992.04,2739.05,Low Carb Diet
+53.0,Female,182,106.0,Lightly Active,Weight Gain,High Cholesterol,32.0,1762.12,2422.92,Mediterranean Diet
+31.0,Male,175,82.0,Moderately Active,Weight Loss,None,26.78,1850.75,2868.67,Calorie Deficit Diet
+48.0,Male,188,59.0,Moderately Active,Weight Gain,High Cholesterol,16.69,1508.5,2338.18,Mediterranean Diet
+65.0,Male,170,96.0,Sedentary,Weight Loss,High Cholesterol,33.22,1821.3,2185.56,Mediterranean Diet
+,Male,191,90.0,Very Active,Maintain Weight,Hypertension,24.67,2029.04,3500.09,DASH Diet
+25.0,Female,192,69.0,Sedentary,Weight Gain,Obesity,18.72,1572.2,1886.64,Calorie Deficit Diet
+,Male,190,65.0,Very Active,Maintain Weight,Obesity,18.01,1694.99,2923.86,Calorie Deficit Diet
+40.0,Male,158,49.0,Sedentary,Weight Gain,Obesity,19.63,1275.98,1531.17,Calorie Deficit Diet
+57.0,Female,173,114.0,Moderately Active,Weight Loss,None,38.09,1790.9,2775.89,Calorie Deficit Diet
+38.0,Female,186,91.0,Sedentary,Maintain Weight,Hypertension,26.3,1700.76,2040.91,DASH Diet
+33.0,Female,190,112.0,Very Active,Maintain Weight,Hypertension,31.02,1928.99,3327.5,DASH Diet
+62.0,Male,166,62.0,Lightly Active,Weight Gain,Obesity,22.5,1363.64,1875.0,Calorie Deficit Diet
+35.0,Female,173,65.0,Very Active,Maintain Weight,High Cholesterol,21.72,1433.05,2472.01,Mediterranean Diet
+64.0,Female,170,67.0,Lightly Active,Weight Loss,None,23.18,1316.68,1810.44,Balanced Diet
+41.0,Male,188,108.0,Moderately Active,Maintain Weight,High Cholesterol,30.56,2204.69,3417.27,Mediterranean Diet
+43.0,Female,190,111.0,Very Active,Maintain Weight,Diabetes,30.75,1876.44,3236.86,Low Carb Diet
+42.0,Female,188,84.0,Sedentary,Weight Gain,Hypertension,23.77,1624.91,1949.89,DASH Diet
+62.0,Female,162,54.0,Very Active,Maintain Weight,Hypertension,20.58,1180.35,2036.1,DASH Diet
+58.0,Female,160,96.0,Lightly Active,Weight Gain,High Cholesterol,37.5,1579.84,2172.29,Mediterranean Diet
+46.0,Male,168,116.0,Moderately Active,Weight Gain,None,41.1,2187.5,3390.63,Calorie Deficit Diet
+32.0,Female,160,119.0,Sedentary,Maintain Weight,Hypertension,46.48,1905.11,2286.13,DASH Diet
+,Female,162,105.0,Very Active,Weight Loss,High Cholesterol,40.01,1651.94,2849.6,Mediterranean Diet
+18.0,Male,194,108.0,Lightly Active,Weight Gain,None,28.7,2364.06,3250.58,Balanced Diet
+42.0,Female,150,49.0,Sedentary,Maintain Weight,High Cholesterol,21.78,1183.54,1420.24,Mediterranean Diet
+24.0,Male,189,97.0,Moderately Active,Weight Gain,None,27.15,2158.63,3345.88,Balanced Diet
+26.0,Female,193,99.0,Sedentary,Weight Loss,Obesity,26.58,1848.38,2218.06,Calorie Deficit Diet
+,Male,168,81.0,Moderately Active,Weight Loss,None,28.7,1746.99,2707.84,Calorie Deficit Diet
+18.0,Male,161,100.0,Sedentary,Weight Gain,Diabetes,38.58,2098.52,2518.22,Low Carb Diet
+61.0,Male,157,103.0,Very Active,Weight Loss,Obesity,41.79,1875.4,3235.06,Calorie Deficit Diet
+25.0,Male,157,113.0,Lightly Active,Maintain Weight,High Cholesterol,45.84,2213.74,3043.89,Mediterranean Diet
+41.0,Female,194,117.0,Very Active,Maintain Weight,Obesity,31.09,1952.97,3368.88,Calorie Deficit Diet
+28.0,Male,161,103.0,Very Active,Weight Gain,Obesity,39.74,2081.94,3591.34,Calorie Deficit Diet
+68.0,Female,182,46.0,Moderately Active,Weight Loss,High Cholesterol,13.89,1142.35,1770.64,Mediterranean Diet
+34.0,Male,194,109.0,Moderately Active,Maintain Weight,High Cholesterol,28.96,2286.62,3544.27,Mediterranean Diet
+25.0,Male,175,104.0,Moderately Active,Maintain Weight,Diabetes,33.96,2179.55,3378.3,Low Carb Diet
+52.0,Male,188,95.0,Very Active,Maintain Weight,High Cholesterol,26.88,1968.09,3394.95,Mediterranean Diet
+52.0,Female,177,74.0,Sedentary,Weight Gain,Hypertension,23.62,1455.06,1746.07,DASH Diet
+50.0,Male,154,55.0,Sedentary,Weight Gain,Hypertension,23.19,1280.39,1536.47,DASH Diet
+22.0,Female,157,83.0,Very Active,Maintain Weight,Diabetes,33.67,1606.22,2770.73,Low Carb Diet
+59.0,Female,174,116.0,Very Active,Maintain Weight,None,38.31,1803.83,3111.6,Calorie Deficit Diet
+56.0,Female,176,107.0,Lightly Active,Weight Loss,None,34.54,1739.79,2392.21,Calorie Deficit Diet
+58.0,Female,172,108.0,Moderately Active,Weight Loss,Hypertension,36.51,1727.98,2678.38,DASH Diet
+45.0,Female,179,105.0,Moderately Active,Weight Loss,High Cholesterol,32.77,1778.22,2756.24,Mediterranean Diet
+24.0,Female,194,98.0,Very Active,Weight Gain,Diabetes,26.04,1850.89,3192.79,Low Carb Diet
+26.0,Female,172,117.0,Very Active,Maintain Weight,None,39.55,1949.77,3363.35,Calorie Deficit Diet
+25.0,Female,169,102.0,,Weight Gain,None,35.71,1806.1,2167.32,Calorie Deficit Diet
+,Female,167,100.0,Very Active,Maintain Weight,Obesity,35.86,1764.09,3043.05,Calorie Deficit Diet
+51.0,Male,167,78.0,Sedentary,Weight Loss,Hypertension,27.97,1645.23,1974.28,DASH Diet
+50.0,Male,151,75.0,Very Active,Weight Loss,High Cholesterol,32.89,1533.94,2646.04,Mediterranean Diet
+65.0,Male,153,96.0,Lightly Active,Weight Loss,Diabetes,41.01,1739.72,2392.11,Low Carb Diet
+40.0,Male,179,45.0,Lightly Active,Weight Loss,None,14.04,1323.17,1819.36,Balanced Diet
+41.0,Male,182,99.0,Sedentary,Maintain Weight,Obesity,29.89,2055.33,2466.39,Calorie Deficit Diet
+54.0,Female,185,66.0,,Weight Loss,Hypertension,19.28,1397.21,2165.67,DASH Diet
+52.0,Female,167,84.0,Lightly Active,Maintain Weight,Hypertension,30.12,1516.55,2085.25,DASH Diet
+61.0,Female,186,45.0,Sedentary,Maintain Weight,Diabetes,13.01,1175.81,1410.97,Low Carb Diet
+57.0,Female,168,109.0,Very Active,Weight Gain,None,38.62,1729.17,2982.82,Calorie Deficit Diet
+39.0,Female,177,107.0,Very Active,Weight Loss,Diabetes,34.15,1816.5,3133.46,Low Carb Diet
+44.0,Female,189,98.0,Sedentary,Weight Loss,Diabetes,27.43,1748.8,2098.56,Low Carb Diet
+52.0,Female,169,86.0,Moderately Active,Weight Gain,Obesity,30.11,1541.24,2388.92,Calorie Deficit Diet
+18.0,Male,182,65.0,Sedentary,Maintain Weight,Hypertension,19.62,1730.4,2076.48,DASH Diet
+52.0,Male,161,66.0,Sedentary,Weight Loss,High Cholesterol,25.46,1450.0,1740.0,Mediterranean Diet
+54.0,Male,164,82.0,Lightly Active,Maintain Weight,Hypertension,30.49,1667.39,2292.67,DASH Diet
+64.0,Male,190,52.0,,Weight Gain,Hypertension,14.4,1333.49,1600.19,DASH Diet
+31.0,Female,188,106.0,Sedentary,Maintain Weight,Obesity,29.99,1875.97,2251.16,Calorie Deficit Diet
+20.0,Female,151,91.0,Very Active,Weight Loss,High Cholesterol,39.91,1670.27,2881.21,Mediterranean Diet
+18.0,Female,178,61.0,Lightly Active,Maintain Weight,None,19.25,1485.16,2042.1,Balanced Diet
+22.0,Male,190,61.0,Very Active,Maintain Weight,High Cholesterol,16.9,1692.5,2919.55,Mediterranean Diet
+43.0,Female,159,57.0,Very Active,Weight Loss,None,22.55,1281.06,2209.84,High Protein Diet
+31.0,Female,151,61.0,Moderately Active,Weight Loss,High Cholesterol,26.75,1345.23,2085.1,Mediterranean Diet
+56.0,Female,160,82.0,Moderately Active,Maintain Weight,Diabetes,32.03,1459.05,2261.52,Low Carb Diet
+44.0,Male,162,89.0,Lightly Active,Maintain Weight,High Cholesterol,33.91,1808.35,2486.47,Mediterranean Diet
+26.0,Female,159,50.0,Lightly Active,Weight Gain,Obesity,19.78,1289.95,1773.67,Calorie Deficit Diet
+32.0,Male,163,79.0,Moderately Active,Weight Loss,None,29.73,1747.3,2708.31,Calorie Deficit Diet
+32.0,Male,167,58.0,Moderately Active,Maintain Weight,Hypertension,20.8,1485.16,2301.99,DASH Diet
+43.0,Male,158,116.0,Moderately Active,Weight Loss,Obesity,46.47,2156.55,3342.64,Calorie Deficit Diet
+59.0,Male,188,105.0,Moderately Active,Weight Gain,None,29.71,2062.32,3196.59,Balanced Diet
+30.0,Female,177,59.0,Moderately Active,Maintain Weight,None,18.83,1411.61,2188.0,Balanced Diet
+68.0,Male,152,98.0,Very Active,Maintain Weight,Hypertension,42.42,1744.68,3009.57,DASH Diet
+49.0,Male,169,71.0,Lightly Active,Maintain Weight,Diabetes,24.86,1572.41,2162.06,Low Carb Diet
+56.0,Female,155,57.0,Very Active,Weight Loss,Obesity,23.73,1212.38,2091.36,Calorie Deficit Diet
+66.0,Female,176,75.0,Very Active,Weight Gain,Hypertension,24.21,1400.59,2416.01,DASH Diet
+69.0,Male,151,79.0,Sedentary,Weight Loss,Hypertension,34.65,1479.66,1775.59,DASH Diet
+49.0,Female,178,104.0,,Maintain Weight,Diabetes,32.82,1748.55,3016.26,Low Carb Diet
+21.0,Male,187,50.0,Moderately Active,Weight Gain,Obesity,14.3,1536.41,2381.43,High Protein Diet
+,Male,152,113.0,Moderately Active,Maintain Weight,Hypertension,48.91,2064.85,3200.52,DASH Diet
+54.0,Male,165,102.0,Sedentary,Maintain Weight,Diabetes,37.47,1940.13,2328.16,Low Carb Diet
+40.0,Male,179,93.0,Sedentary,Weight Loss,Obesity,29.03,1966.22,2359.47,Calorie Deficit Diet
+56.0,Female,189,67.0,Sedentary,Maintain Weight,High Cholesterol,18.76,1410.18,1692.22,Mediterranean Diet
+,Male,151,78.0,Sedentary,Weight Gain,None,34.21,1506.0,1807.2,Calorie Deficit Diet
+32.0,Female,166,70.0,Sedentary,Maintain Weight,Diabetes,25.4,1470.59,1764.71,Low Carb Diet
+60.0,Female,190,91.0,Very Active,Maintain Weight,None,25.21,1617.89,2790.86,High Protein Diet
+46.0,Female,161,49.0,Sedentary,Weight Loss,High Cholesterol,18.9,1200.29,1440.35,Mediterranean Diet
+53.0,Female,184,64.0,Very Active,Weight Gain,Hypertension,18.9,1379.94,2380.4,DASH Diet
+30.0,Male,192,50.0,Lightly Active,Weight Loss,Hypertension,13.56,1509.31,2075.3,DASH Diet
+49.0,Female,150,114.0,Sedentary,Maintain Weight,Obesity,50.67,1754.28,2105.14,Calorie Deficit Diet
+24.0,Male,194,103.0,Sedentary,Weight Loss,Diabetes,27.37,2263.01,2715.61,Low Carb Diet
+68.0,Female,164,108.0,,Weight Loss,Diabetes,40.15,1659.9,2863.33,Low Carb Diet
+39.0,Female,175,62.0,Lightly Active,Weight Loss,Obesity,20.24,1394.19,1917.01,Calorie Deficit Diet
+45.0,Male,186,48.0,Very Active,Weight Loss,None,13.87,1368.57,2360.78,High Protein Diet
+19.0,Male,170,61.0,Very Active,Maintain Weight,Hypertension,21.11,1613.55,2783.37,DASH Diet
+59.0,Male,180,58.0,Sedentary,Maintain Weight,Hypertension,17.9,1394.26,1673.12,DASH Diet
+62.0,Female,174,57.0,Moderately Active,Weight Gain,Diabetes,18.83,1245.26,1930.16,Low Carb Diet
+23.0,Female,172,51.0,Moderately Active,Weight Loss,Diabetes,17.24,1352.46,2096.31,Low Carb Diet
+45.0,Male,173,88.0,Very Active,Weight Loss,Obesity,29.4,1842.06,3177.55,Calorie Deficit Diet
+45.0,Male,187,59.0,,Weight Gain,High Cholesterol,16.87,1520.73,1824.88,Mediterranean Diet
+61.0,Male,177,63.0,Lightly Active,Weight Loss,None,20.11,1435.5,1973.81,Balanced Diet
+61.0,Male,170,107.0,Moderately Active,Weight Gain,High Cholesterol,37.02,1991.37,3086.63,Mediterranean Diet
+37.0,Female,192,79.0,Lightly Active,Maintain Weight,High Cholesterol,21.43,1612.71,2217.48,Mediterranean Diet
+,Male,167,79.0,Moderately Active,Weight Gain,Diabetes,28.33,1681.34,2606.08,Low Carb Diet
+,Male,185,63.0,Sedentary,Weight Loss,Diabetes,18.41,1661.23,1993.48,Low Carb Diet
+45.0,Male,184,64.0,Very Active,Weight Gain,Diabetes,18.9,1573.32,2713.98,Low Carb Diet
+42.0,Male,194,79.0,Lightly Active,Maintain Weight,High Cholesterol,20.99,1839.3,2529.03,Mediterranean Diet
+56.0,Female,158,,Lightly Active,Weight Loss,None,30.44,1397.37,1921.38,Calorie Deficit Diet
+50.0,Male,187,92.0,Very Active,Maintain Weight,Diabetes,26.31,1934.45,3336.92,Low Carb Diet
+18.0,Female,179,88.0,Lightly Active,Maintain Weight,Hypertension,27.46,1737.93,2389.66,DASH Diet
+44.0,Male,193,68.0,Moderately Active,Weight Gain,None,18.26,1675.78,2597.45,High Protein Diet
+69.0,Male,183,105.0,Very Active,Maintain Weight,Hypertension,31.35,1981.55,3418.18,DASH Diet
+30.0,Female,181,61.0,Moderately Active,Weight Loss,None,18.62,1442.5,2235.87,Balanced Diet
+58.0,Male,152,115.0,Moderately Active,Maintain Weight,Diabetes,49.77,2029.2,3145.26,Low Carb Diet
+20.0,Female,152,94.0,Sedentary,Maintain Weight,Obesity,40.69,1701.11,2041.33,Calorie Deficit Diet
+56.0,Female,177,109.0,Moderately Active,Weight Gain,Diabetes,34.79,1761.38,2730.14,Low Carb Diet
+23.0,Male,193,76.0,,Maintain Weight,High Cholesterol,20.4,1902.17,2282.6,Mediterranean Diet
+25.0,Female,164,80.0,Lightly Active,Weight Gain,High Cholesterol,29.74,1587.18,2182.37,Mediterranean Diet
+44.0,Female,190,57.0,Lightly Active,Weight Gain,None,15.79,1372.77,1887.56,High Protein Diet
+26.0,Female,172,114.0,Sedentary,Weight Loss,High Cholesterol,38.53,1922.03,2306.43,Mediterranean Diet
+54.0,Female,189,102.0,Moderately Active,Weight Loss,Diabetes,28.55,1742.49,2700.86,Low Carb Diet
+50.0,Female,160,58.0,Very Active,Weight Loss,Hypertension,22.66,1263.1,2178.85,DASH Diet
+68.0,Female,181,81.0,Very Active,Weight Loss,Diabetes,24.72,1462.9,2523.5,Low Carb Diet
+59.0,Female,185,112.0,Sedentary,Weight Gain,None,32.72,1800.92,2161.1,Calorie Deficit Diet
+61.0,Female,182,84.0,Lightly Active,Maintain Weight,High Cholesterol,25.36,1524.05,2095.56,Mediterranean Diet
+41.0,Male,173,103.0,Lightly Active,Weight Loss,Hypertension,34.41,2065.72,2840.37,DASH Diet
+32.0,Male,188,60.0,Very Active,Weight Loss,Obesity,16.98,1612.73,2781.96,Calorie Deficit Diet
+49.0,Female,183,106.0,Sedentary,Weight Loss,Hypertension,31.65,1782.54,2139.05,DASH Diet
+49.0,Male,177,48.0,Very Active,Maintain Weight,Hypertension,15.32,1302.67,2247.1,DASH Diet
+41.0,Female,186,89.0,Moderately Active,Weight Loss,Diabetes,25.73,1669.27,2587.37,Low Carb Diet
+58.0,Female,156,72.0,Moderately Active,Maintain Weight,Obesity,29.59,1345.52,2085.56,Calorie Deficit Diet
+,Male,153,110.0,Sedentary,Weight Gain,None,46.99,1904.57,2285.48,Calorie Deficit Diet
+66.0,Female,186,75.0,Sedentary,Weight Gain,None,21.68,1431.57,1717.88,Balanced Diet
+66.0,Female,150,47.0,Moderately Active,Weight Gain,Hypertension,20.89,1061.12,1644.74,DASH Diet
+69.0,Female,150,52.0,Lightly Active,Maintain Weight,Hypertension,23.11,1094.37,1504.75,DASH Diet
+29.0,Female,169,68.0,Sedentary,Weight Loss,High Cholesterol,23.81,1474.38,1769.26,Mediterranean Diet
+56.0,Male,168,59.0,,Weight Loss,Obesity,20.9,1367.1,2119.01,Calorie Deficit Diet
+19.0,Female,178,87.0,Moderately Active,Weight Loss,Hypertension,27.46,1721.26,2667.95,DASH Diet
+20.0,Female,159,75.0,Lightly Active,Weight Loss,High Cholesterol,29.67,1547.1,2127.26,Mediterranean Diet
+66.0,Female,167,117.0,Lightly Active,Weight Loss,Obesity,41.95,1761.08,2421.48,Calorie Deficit Diet
+54.0,Male,177,89.0,Lightly Active,Maintain Weight,None,28.41,1823.56,2507.4,Balanced Diet
+,Female,184,110.0,Lightly Active,Weight Gain,High Cholesterol,32.49,1749.02,2404.9,Mediterranean Diet
+34.0,Male,192,52.0,Very Active,Weight Loss,Obesity,14.11,1513.4,2610.61,Calorie Deficit Diet
+66.0,Male,180,,Lightly Active,Weight Gain,High Cholesterol,35.49,2118.16,2912.46,Mediterranean Diet
+19.0,Female,176,101.0,Very Active,Maintain Weight,Hypertension,32.61,1844.52,3181.79,DASH Diet
+19.0,Female,160,74.0,Sedentary,Maintain Weight,Diabetes,28.91,1545.28,1854.34,Low Carb Diet
+45.0,Male,187,118.0,Moderately Active,Weight Loss,None,33.74,2311.16,3582.29,Calorie Deficit Diet
+40.0,Female,154,62.0,Very Active,Maintain Weight,Hypertension,26.14,1324.8,2285.28,DASH Diet
+54.0,Male,157,113.0,Sedentary,Weight Gain,Hypertension,45.84,2049.11,2458.93,DASH Diet
+49.0,Male,183,83.0,Sedentary,Weight Loss,Obesity,24.78,1800.36,2160.43,Calorie Deficit Diet
+50.0,Female,161,104.0,Very Active,Weight Loss,High Cholesterol,40.12,1691.56,2917.94,Mediterranean Diet
+18.0,Female,187,87.0,Sedentary,Weight Gain,None,24.88,1753.47,2104.16,Balanced Diet
+36.0,Male,150,89.0,Sedentary,Weight Loss,Hypertension,39.56,1796.17,2155.41,DASH Diet
+19.0,Male,180,67.0,Very Active,Weight Loss,Obesity,20.68,1741.92,3004.81,Calorie Deficit Diet
+61.0,Male,153,113.0,Sedentary,Weight Gain,None,48.27,1990.17,2388.21,Calorie Deficit Diet
+43.0,Male,194,50.0,,Weight Loss,High Cholesterol,13.29,1445.11,1987.02,Mediterranean Diet
+49.0,Female,154,100.0,Lightly Active,Weight Loss,Hypertension,42.17,1637.22,2251.17,DASH Diet
+23.0,Female,179,48.0,Moderately Active,Weight Gain,Hypertension,14.98,1346.4,2086.92,DASH Diet
+49.0,Female,173,67.0,Sedentary,Maintain Weight,Hypertension,22.39,1390.93,1669.11,DASH Diet
+21.0,Female,152,50.0,Moderately Active,Weight Gain,None,21.64,1289.91,1999.36,Balanced Diet
+28.0,Female,160,,Lightly Active,Weight Loss,None,29.69,1524.8,2096.61,Calorie Deficit Diet
+34.0,Male,194,62.0,Lightly Active,Weight Gain,None,16.47,1656.96,2278.33,High Protein Diet
+,Female,153,59.0,Lightly Active,Weight Loss,None,25.2,1229.01,1689.89,Calorie Deficit Diet
+41.0,Female,175,84.0,Sedentary,Weight Loss,Obesity,27.43,1588.96,1906.75,Calorie Deficit Diet
+22.0,Female,176,117.0,Sedentary,Weight Gain,Diabetes,37.77,1979.48,2375.38,Low Carb Diet
+69.0,Female,192,118.0,Lightly Active,Weight Loss,Obesity,32.01,1834.79,2522.83,Calorie Deficit Diet
+51.0,Female,176,50.0,Moderately Active,Maintain Weight,Hypertension,16.14,1234.36,1913.26,DASH Diet
+23.0,Male,191,107.0,Moderately Active,Weight Loss,Obesity,29.33,2307.88,3577.21,Calorie Deficit Diet
+39.0,Male,155,111.0,Very Active,Weight Gain,High Cholesterol,46.2,2097.87,3618.83,Mediterranean Diet
+28.0,Male,164,55.0,Lightly Active,Maintain Weight,None,20.45,1453.28,1998.26,Balanced Diet
+65.0,Female,179,,Moderately Active,Maintain Weight,High Cholesterol,27.15,1525.17,2364.02,Mediterranean Diet
+33.0,Male,191,61.0,Lightly Active,Weight Loss,High Cholesterol,16.72,1634.85,2247.91,Mediterranean Diet
+50.0,Male,186,48.0,Moderately Active,Weight Gain,Hypertension,13.87,1340.18,2077.28,DASH Diet
+26.0,Female,186,107.0,Very Active,Weight Loss,None,30.93,1900.67,3278.66,Calorie Deficit Diet
+23.0,Female,191,112.0,Very Active,Weight Loss,High Cholesterol,30.7,1975.38,3407.54,Mediterranean Diet
+33.0,Female,186,85.0,Lightly Active,Weight Gain,Hypertension,24.57,1666.93,2292.02,DASH Diet
+46.0,Male,184,49.0,Moderately Active,Weight Gain,None,14.47,1366.69,2118.37,High Protein Diet
+20.0,Male,172,76.0,Sedentary,Weight Loss,Diabetes,25.69,1818.42,2182.11,Low Carb Diet
+37.0,Female,155,,Very Active,Maintain Weight,Hypertension,47.45,1821.73,3142.49,DASH Diet
+,Female,153,79.0,Lightly Active,Weight Loss,Obesity,33.75,1422.61,1956.09,Calorie Deficit Diet
+36.0,Male,167,66.0,Lightly Active,Maintain Weight,None,23.67,1569.62,2158.23,Balanced Diet
+43.0,Male,158,109.0,Moderately Active,Weight Loss,High Cholesterol,43.66,2062.77,3197.29,Mediterranean Diet
+20.0,Female,178,66.0,Lightly Active,Weight Gain,High Cholesterol,20.83,1522.74,2093.77,Mediterranean Diet
+36.0,Female,162,55.0,Very Active,Maintain Weight,Obesity,20.96,1302.17,2246.25,Balanced Diet
+37.0,Male,166,47.0,Lightly Active,Weight Gain,Obesity,17.06,1304.61,1793.83,High Protein Diet
+49.0,Female,194,53.0,,Weight Gain,High Cholesterol,14.08,1326.53,1823.97,Mediterranean Diet
+24.0,Male,181,104.0,Sedentary,Weight Gain,None,31.75,2214.02,2656.83,Calorie Deficit Diet
+69.0,Male,171,58.0,Sedentary,Weight Gain,Hypertension,19.84,1294.3,1553.16,DASH Diet
+58.0,Male,153,62.0,Very Active,Weight Gain,Obesity,26.49,1323.96,2283.83,Calorie Deficit Diet
+50.0,Male,154,117.0,Moderately Active,Weight Loss,Obesity,49.33,2111.01,3272.06,Calorie Deficit Diet
+57.0,Female,186,67.0,Sedentary,Maintain Weight,Obesity,19.37,1396.56,1675.87,Balanced Diet
+56.0,Female,190,118.0,Moderately Active,Weight Loss,Diabetes,32.69,1884.88,2921.56,Low Carb Diet
+35.0,Male,162,91.0,Very Active,Weight Loss,None,34.67,1886.23,3253.75,Calorie Deficit Diet
+57.0,Male,183,113.0,Sedentary,Weight Loss,None,33.74,2156.85,2588.22,Calorie Deficit Diet
+18.0,Male,194,91.0,Moderately Active,Weight Gain,None,24.18,2136.31,3311.28,Balanced Diet
+28.0,Male,171,74.0,Sedentary,Weight Loss,None,25.31,1741.41,2089.7,Calorie Deficit Diet
+45.0,Male,172,69.0,Very Active,Maintain Weight,None,23.32,1582.72,2730.19,Balanced Diet
+42.0,Female,152,72.0,Very Active,Weight Loss,High Cholesterol,31.16,1402.41,2419.16,Mediterranean Diet
+67.0,Female,191,69.0,Sedentary,Weight Gain,Obesity,18.91,1387.24,1664.69,Calorie Deficit Diet
+40.0,Female,183,118.0,Moderately Active,Maintain Weight,High Cholesterol,35.24,1932.47,2995.33,Mediterranean Diet
+48.0,Female,181,102.0,Lightly Active,Maintain Weight,Diabetes,31.13,1743.69,2397.57,Low Carb Diet
+47.0,Male,194,85.0,Lightly Active,Maintain Weight,Hypertension,22.58,1891.29,2600.53,DASH Diet
+59.0,Male,170,69.0,Sedentary,Maintain Weight,Obesity,23.88,1493.64,1792.37,Balanced Diet
+,Male,193,92.0,Moderately Active,Weight Loss,Diabetes,24.7,1951.89,3025.43,Low Carb Diet
+24.0,Male,170,54.0,Lightly Active,Weight Gain,High Cholesterol,18.69,1491.38,2050.65,Mediterranean Diet
+33.0,Male,193,119.0,Very Active,Maintain Weight,Hypertension,31.95,2421.47,4177.04,DASH Diet
+43.0,Female,160,55.0,Moderately Active,Maintain Weight,Diabetes,21.48,1265.67,1961.79,Low Carb Diet
+65.0,Male,188,65.0,Lightly Active,Weight Gain,Hypertension,18.39,1492.37,2052.01,DASH Diet
+69.0,Female,153,89.0,Moderately Active,Weight Loss,Diabetes,38.02,1445.8,2240.99,Low Carb Diet
+66.0,Female,150,51.0,Sedentary,Maintain Weight,High Cholesterol,22.67,1098.11,1317.73,Mediterranean Diet
+19.0,Female,177,108.0,Moderately Active,Weight Loss,Hypertension,34.47,1912.34,2964.13,DASH Diet
+18.0,Female,173,108.0,Lightly Active,Weight Loss,Diabetes,36.09,1904.28,2618.39,Low Carb Diet
+65.0,Male,184,46.0,Sedentary,Weight Loss,High Cholesterol,13.59,1218.64,1462.36,Mediterranean Diet
+29.0,Female,162,86.0,Moderately Active,Weight Loss,Obesity,32.77,1619.14,2509.67,Calorie Deficit Diet
+22.0,Female,183,98.0,Very Active,Maintain Weight,High Cholesterol,29.26,1825.47,3148.94,Mediterranean Diet
+54.0,Female,160,119.0,Lightly Active,Maintain Weight,High Cholesterol,46.48,1809.85,2488.54,Mediterranean Diet
+49.0,Male,185,60.0,Sedentary,Weight Loss,Obesity,17.53,1501.82,1802.19,Calorie Deficit Diet
+26.0,Male,166,62.0,Moderately Active,Weight Loss,High Cholesterol,22.5,1568.01,2430.41,Mediterranean Diet
+58.0,Male,184,103.0,Very Active,Weight Gain,Obesity,30.42,2022.0,3487.96,Calorie Deficit Diet
+52.0,Female,167,60.0,Lightly Active,Weight Gain,Obesity,21.51,1294.62,1780.1,Calorie Deficit Diet
+36.0,Female,189,50.0,Very Active,Weight Gain,Obesity,14.0,1339.58,2310.78,High Protein Diet
+65.0,Male,171,101.0,Moderately Active,Maintain Weight,Diabetes,34.54,1893.08,2934.28,Low Carb Diet
+33.0,Female,173,91.0,Moderately Active,Weight Gain,Hypertension,30.41,1682.13,2607.31,DASH Diet
+20.0,Male,168,92.0,Sedentary,Maintain Weight,Diabetes,32.6,2013.58,2416.29,Low Carb Diet
+37.0,Male,186,86.0,,Maintain Weight,Obesity,24.86,1923.07,3317.29,Balanced Diet
+41.0,Female,188,104.0,Sedentary,Maintain Weight,Hypertension,29.43,1814.18,2177.01,DASH Diet
+50.0,Female,170,48.0,Lightly Active,Maintain Weight,Hypertension,16.61,1201.61,1652.21,DASH Diet
+41.0,Female,157,46.0,Sedentary,Weight Gain,Obesity,18.66,1181.81,1418.17,Calorie Deficit Diet
+69.0,Female,177,103.0,,Weight Loss,Hypertension,32.88,1649.61,2268.21,DASH Diet
+28.0,Male,154,71.0,Moderately Active,Weight Loss,Hypertension,29.94,1619.64,2510.44,DASH Diet
+66.0,Male,166,71.0,Moderately Active,Weight Loss,Diabetes,25.77,1461.5,2265.33,Low Carb Diet
+25.0,Male,186,,Very Active,Weight Gain,Hypertension,33.53,2393.1,4128.1,DASH Diet
+53.0,Male,185,51.0,Lightly Active,Weight Loss,Obesity,14.9,1358.54,1868.0,Calorie Deficit Diet
+55.0,Male,168,107.0,Moderately Active,Weight Gain,None,37.91,2015.84,3124.55,Calorie Deficit Diet
+57.0,Female,176,90.0,Very Active,Weight Gain,None,29.05,1578.26,2722.5,High Protein Diet
+37.0,Male,183,107.0,Very Active,Weight Gain,None,31.95,2190.01,3777.77,Calorie Deficit Diet
+52.0,Male,160,56.0,Sedentary,Weight Loss,Obesity,21.87,1311.23,1573.48,Calorie Deficit Diet
+65.0,Male,194,57.0,Very Active,Weight Loss,None,15.15,1413.99,2439.14,High Protein Diet
+42.0,Female,161,87.0,Moderately Active,Weight Loss,Diabetes,33.56,1569.0,2431.95,Low Carb Diet
+52.0,Female,170,61.0,Sedentary,Maintain Weight,Obesity,21.11,1313.16,1575.79,Balanced Diet
+42.0,Female,160,107.0,Lightly Active,Weight Gain,Obesity,41.8,1750.84,2407.41,Calorie Deficit Diet
+46.0,Female,188,,Lightly Active,Maintain Weight,Obesity,22.63,1570.6,2159.57,Balanced Diet
+35.0,Male,177,52.0,Moderately Active,Weight Gain,Hypertension,16.6,1435.73,2225.39,DASH Diet
+63.0,Male,154,113.0,Moderately Active,Weight Loss,Hypertension,47.65,1983.62,3074.61,DASH Diet
+35.0,Female,166,80.0,Sedentary,Weight Gain,Hypertension,29.03,1550.07,1860.09,DASH Diet
+19.0,Female,169,72.0,Sedentary,Weight Gain,High Cholesterol,25.21,1554.67,1865.6,Mediterranean Diet
+52.0,Male,190,91.0,Moderately Active,Maintain Weight,Diabetes,25.21,1924.1,2982.35,Low Carb Diet
+33.0,Male,161,74.0,Moderately Active,Weight Gain,Obesity,28.55,1665.04,2580.81,Calorie Deficit Diet
+58.0,Female,155,67.0,Lightly Active,Weight Loss,Obesity,27.89,1296.19,1782.26,Calorie Deficit Diet
+53.0,Female,166,60.0,Lightly Active,Weight Gain,Hypertension,21.77,1287.19,1769.89,DASH Diet
+50.0,Female,168,58.0,Lightly Active,Weight Gain,Obesity,20.55,1287.88,1770.84,Calorie Deficit Diet
+21.0,Female,175,118.0,Moderately Active,Weight Gain,Obesity,38.53,1989.96,3084.44,Calorie Deficit Diet
+50.0,Male,193,115.0,Very Active,Maintain Weight,None,30.87,2271.37,3918.12,Calorie Deficit Diet
+31.0,Male,193,96.0,Moderately Active,Weight Gain,Obesity,25.77,2124.69,3293.28,Calorie Deficit Diet
+38.0,Male,181,81.0,Moderately Active,Weight Gain,High Cholesterol,24.72,1826.41,2830.94,Mediterranean Diet
+65.0,Female,155,73.0,Lightly Active,Maintain Weight,Hypertension,30.39,1321.36,1816.88,DASH Diet
+37.0,Female,185,111.0,Moderately Active,Maintain Weight,Diabetes,32.43,1886.93,2924.74,Low Carb Diet
+25.0,Male,187,59.0,Sedentary,Maintain Weight,Diabetes,16.87,1634.27,1961.13,Low Carb Diet
+24.0,Male,160,91.0,Moderately Active,Maintain Weight,None,35.55,1939.08,3005.58,Calorie Deficit Diet
+20.0,Male,182,90.0,,Weight Loss,Diabetes,27.17,2053.97,3183.65,Low Carb Diet
+34.0,Male,173,96.0,Moderately Active,Weight Loss,Diabetes,32.08,2011.68,3118.11,Low Carb Diet
+50.0,Female,172,,Moderately Active,Weight Gain,Hypertension,21.3,1346.51,2087.09,DASH Diet
+65.0,Male,164,65.0,Very Active,Weight Loss,Hypertension,24.17,1377.2,2375.67,DASH Diet
+29.0,Male,176,108.0,Moderately Active,Weight Gain,High Cholesterol,34.87,2215.23,3433.6,Mediterranean Diet
+68.0,Male,160,81.0,Sedentary,Weight Loss,None,31.64,1555.32,1866.39,Calorie Deficit Diet
+39.0,Male,166,71.0,Sedentary,Maintain Weight,Diabetes,25.77,1614.78,1937.74,Low Carb Diet
+39.0,Male,163,,Moderately Active,Maintain Weight,High Cholesterol,37.26,1975.5,3062.02,Mediterranean Diet
+63.0,Male,176,73.0,Lightly Active,Weight Loss,None,23.57,1553.32,2135.81,Balanced Diet
+47.0,Male,167,64.0,Very Active,Weight Loss,Diabetes,22.95,1480.38,2553.66,Low Carb Diet
+55.0,Female,177,69.0,Moderately Active,Weight Gain,Diabetes,22.02,1395.83,2163.54,Low Carb Diet
+55.0,Female,153,114.0,Moderately Active,Weight Gain,Hypertension,48.7,1737.59,2693.27,DASH Diet
+62.0,Female,156,107.0,Moderately Active,Weight Gain,Obesity,43.97,1651.85,2560.37,Calorie Deficit Diet
+68.0,Female,194,80.0,Lightly Active,Maintain Weight,None,21.26,1493.92,2054.15,Balanced Diet
+25.0,Male,184,46.0,Lightly Active,Maintain Weight,Diabetes,13.59,1445.72,1987.86,Low Carb Diet
+44.0,Female,158,66.0,Lightly Active,Maintain Weight,None,26.44,1356.86,1865.68,Balanced Diet
+44.0,Female,157,60.0,Very Active,Maintain Weight,High Cholesterol,24.34,1298.28,2239.53,Mediterranean Diet
+51.0,Male,194,62.0,Sedentary,Weight Gain,High Cholesterol,16.47,1560.46,1872.55,Mediterranean Diet
+38.0,Male,166,113.0,Very Active,Maintain Weight,Obesity,41.01,2183.13,3765.9,Calorie Deficit Diet
+47.0,Female,166,98.0,Lightly Active,Maintain Weight,Diabetes,35.56,1664.56,2288.77,Low Carb Diet
+50.0,Female,182,74.0,Sedentary,Maintain Weight,Hypertension,22.34,1479.21,1775.05,DASH Diet
+,Male,181,89.0,Sedentary,Maintain Weight,Diabetes,27.17,1893.85,2272.62,Low Carb Diet
+64.0,Female,157,63.0,Lightly Active,Weight Loss,None,25.56,1239.42,1704.2,Calorie Deficit Diet
+50.0,Male,168,78.0,Lightly Active,Weight Gain,High Cholesterol,27.64,1655.71,2276.6,Mediterranean Diet
+22.0,Male,187,57.0,,Weight Gain,None,16.3,1624.51,2802.28,High Protein Diet
+65.0,Male,152,87.0,Lightly Active,Maintain Weight,Obesity,37.66,1614.34,2219.72,Calorie Deficit Diet
+,Male,154,106.0,Sedentary,Weight Loss,High Cholesterol,44.7,2043.12,2451.74,Mediterranean Diet
+21.0,Female,162,66.0,Moderately Active,Weight Gain,Hypertension,25.15,1468.84,2276.7,DASH Diet
+52.0,Male,180,96.0,Lightly Active,Weight Gain,High Cholesterol,29.63,1943.09,2671.75,Mediterranean Diet
+66.0,Male,165,96.0,Lightly Active,Maintain Weight,Diabetes,35.26,1791.63,2463.49,Low Carb Diet
+34.0,Female,181,80.0,Very Active,Maintain Weight,Diabetes,24.42,1600.87,2761.5,Low Carb Diet
+61.0,Male,171,117.0,Very Active,Weight Gain,High Cholesterol,40.01,2130.14,3674.5,Mediterranean Diet
+45.0,Female,178,,Lightly Active,Weight Gain,Obesity,19.88,1386.75,1906.78,Calorie Deficit Diet
+47.0,Female,171,82.0,Sedentary,Weight Loss,Diabetes,28.04,1532.1,1838.51,Low Carb Diet
+46.0,Female,192,114.0,Sedentary,Weight Gain,Diabetes,30.92,1897.39,2276.86,Low Carb Diet
+63.0,Male,152,101.0,Moderately Active,Weight Gain,Hypertension,43.72,1813.26,2810.55,DASH Diet
+23.0,Female,159,64.0,Lightly Active,Maintain Weight,High Cholesterol,25.32,1432.39,1969.54,Mediterranean Diet
+52.0,Female,191,53.0,Very Active,Weight Gain,Diabetes,14.53,1304.24,2249.82,Low Carb Diet
+58.0,Male,170,76.0,Sedentary,Maintain Weight,Obesity,26.3,1593.1,1911.72,Calorie Deficit Diet
+54.0,Female,165,48.0,Moderately Active,Weight Gain,None,17.63,1168.8,1811.64,High Protein Diet
+41.0,Female,161,94.0,Lightly Active,Weight Gain,High Cholesterol,36.26,1638.06,2252.33,Mediterranean Diet
+46.0,Female,151,49.0,Sedentary,Weight Gain,Hypertension,21.49,1169.31,1403.18,DASH Diet
+66.0,Female,190,64.0,Lightly Active,Weight Loss,Diabetes,17.73,1342.24,1845.58,Low Carb Diet
+63.0,Female,173,119.0,Lightly Active,Maintain Weight,Obesity,39.76,1811.15,2490.33,Calorie Deficit Diet
+48.0,Male,184,81.0,Sedentary,Weight Loss,High Cholesterol,23.92,1784.04,2140.85,Mediterranean Diet
+52.0,Female,179,66.0,Sedentary,Weight Gain,Obesity,20.6,1387.28,1664.73,Calorie Deficit Diet
+50.0,Female,179,102.0,Sedentary,Weight Loss,Obesity,31.83,1728.83,2074.59,Calorie Deficit Diet
+69.0,Male,184,112.0,Lightly Active,Maintain Weight,Hypertension,33.08,2080.13,2860.18,DASH Diet
+38.0,Male,168,,,Weight Gain,High Cholesterol,31.18,1857.8,2554.48,Mediterranean Diet
+49.0,Male,157,78.0,Moderately Active,Weight Loss,Diabetes,31.64,1608.6,2493.33,Low Carb Diet
+40.0,Female,175,86.0,Very Active,Weight Loss,Hypertension,28.08,1611.78,2780.33,DASH Diet
+50.0,Male,189,53.0,Lightly Active,Maintain Weight,Diabetes,14.84,1421.56,1954.65,Low Carb Diet
+20.0,Female,156,51.0,Very Active,Weight Loss,None,20.96,1315.88,2269.89,High Protein Diet
+,Female,179,112.0,Sedentary,Maintain Weight,Obesity,34.96,1886.25,2263.5,Calorie Deficit Diet
+42.0,Male,156,63.0,Lightly Active,Weight Gain,None,25.89,1442.58,1983.55,Balanced Diet
+59.0,Male,152,75.0,Moderately Active,Weight Gain,Obesity,32.46,1487.64,2305.85,Calorie Deficit Diet
+48.0,Female,150,79.0,Moderately Active,Weight Loss,Hypertension,35.11,1434.97,2224.2,DASH Diet
+20.0,Male,185,101.0,Very Active,Weight Gain,Diabetes,29.51,2215.73,3822.14,Low Carb Diet
+57.0,Female,174,105.0,Sedentary,Weight Gain,Diabetes,34.68,1710.77,2052.92,Low Carb Diet
+63.0,Male,186,75.0,Very Active,Weight Loss,Hypertension,21.68,1628.1,2808.47,DASH Diet
+41.0,Male,150,97.0,Sedentary,Weight Gain,High Cholesterol,43.11,1874.96,2249.96,Mediterranean Diet
+67.0,Male,164,,Moderately Active,Weight Loss,None,28.26,1513.21,2345.48,Calorie Deficit Diet
+49.0,Female,186,110.0,Very Active,Maintain Weight,None,31.8,1828.82,3154.72,Calorie Deficit Diet
+64.0,Male,162,103.0,Moderately Active,Maintain Weight,Diabetes,39.25,1882.36,2917.66,Low Carb Diet
+39.0,Female,189,54.0,Moderately Active,Maintain Weight,Diabetes,15.12,1363.58,2113.55,Low Carb Diet
+40.0,Female,157,46.0,Sedentary,Weight Loss,Diabetes,18.66,1186.14,1423.37,Low Carb Diet
+19.0,Female,154,110.0,Very Active,Weight Loss,Hypertension,46.38,1859.58,3207.78,DASH Diet
+44.0,Female,158,104.0,Very Active,Weight Gain,High Cholesterol,41.66,1708.24,2946.72,Mediterranean Diet
+59.0,Male,150,61.0,Moderately Active,Weight Gain,None,27.11,1290.49,2000.25,Balanced Diet
+19.0,Female,185,60.0,Moderately Active,Weight Gain,Obesity,17.53,1493.27,2314.57,High Protein Diet
+43.0,Female,184,60.0,Sedentary,Weight Gain,Hypertension,17.72,1386.26,1663.51,DASH Diet
+34.0,Male,151,90.0,Lightly Active,Weight Gain,None,39.47,1825.72,2510.37,Calorie Deficit Diet
+57.0,Female,189,83.0,Lightly Active,Weight Loss,High Cholesterol,23.24,1553.81,2136.48,Mediterranean Diet
+50.0,Male,172,75.0,Moderately Active,Weight Loss,Hypertension,25.35,1634.72,2533.81,DASH Diet
+26.0,Female,158,45.0,Lightly Active,Maintain Weight,None,18.03,1240.61,1705.84,Balanced Diet
+60.0,Male,183,55.0,Lightly Active,Maintain Weight,Hypertension,16.42,1362.79,1873.84,DASH Diet
+65.0,Female,163,48.0,Lightly Active,Maintain Weight,None,18.07,1114.97,1533.09,Balanced Diet
+56.0,Male,153,115.0,Lightly Active,Maintain Weight,None,49.13,2045.35,2812.36,Calorie Deficit Diet
+46.0,Female,179,70.0,Moderately Active,Weight Loss,High Cholesterol,21.85,1450.24,2247.88,Mediterranean Diet
+59.0,Female,180,94.0,Lightly Active,Weight Loss,Obesity,29.01,1618.98,2226.1,Calorie Deficit Diet
+43.0,Male,187,56.0,Lightly Active,Weight Loss,High Cholesterol,16.01,1491.9,2051.36,Mediterranean Diet
+52.0,Male,160,119.0,Sedentary,Weight Gain,None,46.48,2155.24,2586.29,Calorie Deficit Diet
+67.0,Male,184,,Moderately Active,Weight Gain,Hypertension,32.2,2051.29,3179.5,DASH Diet
+42.0,Male,157,91.0,Very Active,Maintain Weight,High Cholesterol,36.92,1822.5,3143.81,Mediterranean Diet
+41.0,Female,152,97.0,Very Active,Weight Gain,Obesity,41.98,1637.92,2825.41,Calorie Deficit Diet
+30.0,Female,163,115.0,Sedentary,Weight Loss,None,43.28,1886.07,2263.29,Calorie Deficit Diet
+24.0,Male,162,46.0,Sedentary,Maintain Weight,High Cholesterol,17.53,1345.81,1614.98,Mediterranean Diet
+53.0,Female,194,68.0,Moderately Active,Maintain Weight,High Cholesterol,18.07,1447.91,2244.26,Mediterranean Diet
+62.0,Male,181,,Very Active,Weight Gain,High Cholesterol,14.65,1248.06,2152.91,Mediterranean Diet
+37.0,Male,183,63.0,Lightly Active,Maintain Weight,High Cholesterol,18.81,1600.54,2200.74,Mediterranean Diet
+18.0,Female,194,70.0,Sedentary,Weight Gain,Hypertension,18.6,1617.96,1941.55,DASH Diet
+25.0,Female,168,119.0,Very Active,Weight Gain,Obesity,42.16,1960.2,3381.34,Calorie Deficit Diet
+63.0,Female,187,84.0,Moderately Active,Maintain Weight,Obesity,24.02,1530.88,2372.86,Balanced Diet
+33.0,Female,165,94.0,Lightly Active,Weight Gain,None,34.53,1685.09,2317.0,Calorie Deficit Diet
+31.0,Female,151,87.0,Moderately Active,Weight Gain,Diabetes,38.16,1585.65,2457.76,Low Carb Diet
+29.0,Female,189,119.0,Sedentary,Weight Gain,Hypertension,33.31,2007.94,2409.53,DASH Diet
+68.0,Female,166,111.0,Very Active,Weight Gain,None,40.28,1693.84,2921.87,Calorie Deficit Diet
+40.0,Male,183,56.0,Very Active,Maintain Weight,None,16.72,1489.73,2569.79,High Protein Diet
+,Male,191,111.0,Very Active,Weight Loss,High Cholesterol,30.43,2310.37,3985.4,Mediterranean Diet
+45.0,Male,165,71.0,Very Active,Weight Loss,Diabetes,26.08,1575.92,2718.46,Low Carb Diet
+51.0,Male,187,98.0,Lightly Active,Weight Gain,Diabetes,28.02,2009.15,2762.59,Low Carb Diet
+19.0,Male,151,110.0,Lightly Active,Weight Gain,Hypertension,48.24,2178.82,2995.87,DASH Diet
+49.0,Female,151,93.0,Moderately Active,Weight Gain,Diabetes,40.79,1563.19,2422.95,Low Carb Diet
+40.0,Male,175,60.0,Lightly Active,Weight Loss,None,19.59,1504.93,2069.27,Balanced Diet
+,Male,162,46.0,Sedentary,Weight Gain,Diabetes,17.53,1260.66,1512.79,Low Carb Diet
+68.0,Male,180,104.0,,Maintain Weight,Diabetes,32.1,1959.43,2351.32,Low Carb Diet
+42.0,Male,183,98.0,Very Active,Maintain Weight,Obesity,29.26,2041.05,3520.81,Calorie Deficit Diet
+39.0,Male,188,74.0,Sedentary,Maintain Weight,None,20.94,1760.55,2112.66,Balanced Diet
+39.0,Male,152,82.0,Moderately Active,Weight Loss,Diabetes,35.49,1694.96,2627.19,Low Carb Diet
+66.0,Male,157,72.0,Lightly Active,Weight Gain,Diabetes,29.21,1431.71,1968.6,Low Carb Diet
+69.0,Female,172,69.0,Lightly Active,Weight Gain,High Cholesterol,23.32,1319.72,1814.62,Mediterranean Diet
+59.0,Female,163,,Lightly Active,Weight Gain,Diabetes,20.32,1196.44,1645.1,Low Carb Diet
+23.0,Male,176,104.0,Sedentary,Weight Loss,Diabetes,33.57,2195.7,2634.84,Low Carb Diet
+32.0,Female,178,86.0,Lightly Active,Weight Loss,Obesity,27.14,1655.72,2276.61,Calorie Deficit Diet
+60.0,Female,188,,Very Active,Weight Loss,None,23.77,1546.96,2668.51,High Protein Diet
+,Female,188,86.0,Very Active,Weight Loss,Hypertension,24.33,1591.44,2745.23,DASH Diet
+50.0,Female,150,91.0,Very Active,Maintain Weight,None,40.44,1537.27,2651.79,Calorie Deficit Diet
+25.0,Male,166,81.0,Sedentary,Weight Loss,High Cholesterol,29.39,1828.23,2193.87,Mediterranean Diet
+61.0,Female,190,66.0,Lightly Active,Weight Loss,None,18.28,1382.38,1900.78,Balanced Diet
+,Female,179,101.0,Sedentary,Weight Loss,Diabetes,31.52,1671.95,2006.34,Low Carb Diet
+22.0,Female,162,71.0,Lightly Active,Weight Gain,High Cholesterol,27.05,1510.75,2077.28,Mediterranean Diet
+56.0,Male,170,85.0,Moderately Active,Weight Gain,None,29.41,1725.03,2673.79,Balanced Diet
+21.0,Male,168,78.0,Moderately Active,Weight Gain,High Cholesterol,27.64,1820.34,2821.53,Mediterranean Diet
+23.0,Male,168,76.0,Sedentary,Maintain Weight,Hypertension,26.93,1782.2,2138.63,DASH Diet
+62.0,Male,174,110.0,Very Active,Maintain Weight,None,36.33,2045.08,3527.77,Calorie Deficit Diet
+,Male,171,56.0,Sedentary,Weight Loss,Diabetes,19.15,1381.05,1657.26,Low Carb Diet
+,Male,180,84.0,Very Active,Weight Gain,High Cholesterol,25.93,1685.82,2908.03,Mediterranean Diet
+47.0,Male,166,117.0,Lightly Active,Maintain Weight,Obesity,42.46,2185.63,3005.24,Calorie Deficit Diet
+64.0,Female,172,117.0,Very Active,Weight Gain,High Cholesterol,39.55,1785.23,3079.52,Mediterranean Diet
+52.0,Female,181,54.0,Very Active,Maintain Weight,Obesity,16.48,1282.51,2212.33,Calorie Deficit Diet
+,Female,159,92.0,Lightly Active,Maintain Weight,Diabetes,36.39,1544.09,2123.12,Low Carb Diet
+69.0,Male,159,64.0,Moderately Active,Weight Loss,Hypertension,25.32,1317.1,2041.5,DASH Diet
+33.0,Male,185,83.0,Lightly Active,Weight Loss,Obesity,24.25,1900.79,2613.58,Calorie Deficit Diet
+30.0,Male,157,104.0,Sedentary,Maintain Weight,Hypertension,42.19,2064.78,2477.74,DASH Diet
+67.0,Male,169,110.0,Sedentary,Weight Loss,High Cholesterol,38.51,1992.7,2391.24,Mediterranean Diet
+59.0,Male,181,109.0,Sedentary,Maintain Weight,Diabetes,33.27,2082.31,2498.77,Low Carb Diet
+47.0,Female,163,95.0,Sedentary,Maintain Weight,Obesity,35.76,1627.52,1953.03,Calorie Deficit Diet
+36.0,Female,177,80.0,Sedentary,Weight Gain,High Cholesterol,25.54,1579.82,1895.78,Mediterranean Diet
+34.0,Male,173,68.0,Moderately Active,Weight Loss,None,22.72,1636.57,2536.68,Balanced Diet
+36.0,Male,164,71.0,,Weight Loss,High Cholesterol,26.4,1622.21,2514.43,Mediterranean Diet
+45.0,Male,171,46.0,,Weight Loss,Hypertension,15.73,1269.79,2190.38,DASH Diet
+43.0,Male,179,75.0,Sedentary,Weight Gain,Diabetes,23.41,1708.05,2049.66,Low Carb Diet
+54.0,Female,153,101.0,Lightly Active,Weight Gain,Diabetes,43.15,1621.71,2229.86,Low Carb Diet
+43.0,Male,162,110.0,Sedentary,Weight Gain,High Cholesterol,41.91,2095.36,2514.43,Mediterranean Diet
+40.0,Male,172,73.0,Moderately Active,Weight Loss,None,24.68,1664.69,2580.27,Balanced Diet
+26.0,Male,157,59.0,Sedentary,Weight Loss,Hypertension,23.94,1484.63,1781.55,DASH Diet
+,Male,167,56.0,Moderately Active,Weight Loss,High Cholesterol,20.08,1475.39,2286.86,Mediterranean Diet
+18.0,Female,161,72.0,Very Active,Weight Gain,High Cholesterol,27.78,1534.22,2646.52,Mediterranean Diet
+18.0,Male,180,68.0,Very Active,Weight Gain,Diabetes,20.99,1760.99,3037.71,Low Carb Diet
+,Male,163,65.0,Very Active,Maintain Weight,Hypertension,24.46,1378.08,2377.18,DASH Diet
+51.0,Female,183,54.0,Moderately Active,Weight Gain,None,16.12,1293.04,2004.2,High Protein Diet
+49.0,Female,167,62.0,Sedentary,Maintain Weight,Diabetes,22.23,1326.1,1591.32,Low Carb Diet
+65.0,Female,183,58.0,Sedentary,Weight Loss,High Cholesterol,17.32,1269.4,1523.28,Mediterranean Diet
+42.0,Male,160,78.0,Lightly Active,Weight Gain,Diabetes,30.47,1662.73,2286.26,Low Carb Diet
+,Male,190,102.0,Moderately Active,Weight Loss,Diabetes,28.25,2043.08,3166.77,Low Carb Diet
+62.0,Female,161,66.0,Lightly Active,Weight Loss,Obesity,25.46,1288.21,1771.29,Calorie Deficit Diet
+18.0,Female,164,114.0,Very Active,Weight Loss,Diabetes,42.39,1931.88,3332.5,Low Carb Diet
+33.0,Female,180,80.0,Sedentary,Weight Loss,Diabetes,24.69,1602.1,1922.52,Low Carb Diet
+56.0,Female,178,89.0,Moderately Active,Weight Gain,Hypertension,28.09,1579.54,2448.29,DASH Diet
+22.0,Female,175,80.0,Lightly Active,Weight Loss,Diabetes,26.12,1634.24,2247.08,Low Carb Diet
+39.0,Female,167,66.0,Lightly Active,Maintain Weight,None,23.67,1406.39,1933.79,Balanced Diet
+46.0,Male,181,105.0,Lightly Active,Weight Gain,High Cholesterol,32.05,2102.52,2890.97,Mediterranean Diet
+20.0,Male,171,100.0,Sedentary,Weight Loss,Hypertension,34.2,2135.15,2562.18,DASH Diet
+29.0,Male,187,77.0,Sedentary,Weight Gain,Diabetes,22.02,1852.71,2223.25,Low Carb Diet
+43.0,Female,166,89.0,Sedentary,Maintain Weight,None,32.3,1598.65,1918.38,Calorie Deficit Diet
+33.0,Female,172,80.0,Moderately Active,Weight Loss,High Cholesterol,27.04,1577.32,2444.84,Mediterranean Diet
+68.0,Female,173,64.0,Sedentary,Maintain Weight,Hypertension,21.38,1280.92,1537.1,DASH Diet
+,Female,157,62.0,,Weight Loss,None,25.15,1273.47,1973.88,Calorie Deficit Diet
+39.0,Female,190,82.0,Lightly Active,Maintain Weight,Diabetes,22.71,1625.6,2235.2,Low Carb Diet
+46.0,Female,155,111.0,Lightly Active,Weight Loss,Obesity,46.2,1755.02,2413.15,Calorie Deficit Diet
+31.0,Male,154,67.0,Very Active,Weight Gain,Obesity,28.25,1549.02,2672.06,Calorie Deficit Diet
+45.0,Male,193,60.0,Sedentary,Weight Loss,Hypertension,16.11,1562.92,1875.51,DASH Diet
+22.0,Female,178,103.0,Lightly Active,Weight Gain,None,32.51,1856.22,2552.3,Calorie Deficit Diet
+64.0,Male,177,113.0,Sedentary,Weight Loss,High Cholesterol,36.07,2088.32,2505.98,Mediterranean Diet
+66.0,Female,160,112.0,Moderately Active,Weight Loss,None,43.75,1693.16,2624.39,Calorie Deficit Diet
+47.0,Male,150,65.0,Lightly Active,Maintain Weight,Obesity,28.89,1412.2,1941.77,Calorie Deficit Diet
+63.0,Female,192,114.0,Sedentary,Maintain Weight,Hypertension,30.92,1823.78,2188.53,DASH Diet
+69.0,Female,168,56.0,,Maintain Weight,Diabetes,19.84,1187.12,1632.29,Low Carb Diet
+22.0,Male,158,60.0,Lightly Active,Weight Loss,None,24.03,1525.53,2097.6,Balanced Diet
+29.0,Male,176,58.0,Sedentary,Weight Loss,Obesity,18.72,1545.38,1854.45,Calorie Deficit Diet
+33.0,Female,183,105.0,Lightly Active,Weight Loss,High Cholesterol,31.35,1842.57,2533.54,Mediterranean Diet
+43.0,Female,193,115.0,,Weight Gain,Hypertension,30.87,1922.72,2643.74,DASH Diet
+43.0,Male,153,90.0,Lightly Active,Weight Gain,Diabetes,38.45,1784.23,2453.31,Low Carb Diet
+65.0,Male,185,76.0,Lightly Active,Weight Loss,None,22.21,1625.34,2234.85,Balanced Diet
+38.0,Female,167,,Moderately Active,Maintain Weight,High Cholesterol,21.16,1345.99,2086.29,Mediterranean Diet
+56.0,Male,164,88.0,Lightly Active,Maintain Weight,Diabetes,32.72,1736.42,2387.58,Low Carb Diet
+,Female,162,61.0,Very Active,Maintain Weight,Obesity,23.24,1284.05,2214.98,Balanced Diet
+,Female,168,85.0,Lightly Active,Weight Loss,Obesity,30.12,1537.55,2114.13,Calorie Deficit Diet
+47.0,Female,155,98.0,Sedentary,Maintain Weight,High Cholesterol,40.79,1630.48,1956.57,Mediterranean Diet
+54.0,Female,161,88.0,Very Active,Weight Loss,Obesity,33.95,1526.29,2632.85,Calorie Deficit Diet
+40.0,Male,186,49.0,Moderately Active,Weight Gain,Hypertension,14.16,1410.35,2186.04,DASH Diet
+27.0,Male,166,71.0,Very Active,Maintain Weight,High Cholesterol,25.77,1682.9,2903.01,Mediterranean Diet
+22.0,Male,172,87.0,Very Active,Weight Gain,Obesity,29.41,1954.44,3371.4,Calorie Deficit Diet
+53.0,Male,175,75.0,Very Active,Maintain Weight,None,24.49,1632.08,2815.34,Balanced Diet
+51.0,Male,178,61.0,Sedentary,Weight Loss,Obesity,19.25,1470.27,1764.33,Calorie Deficit Diet
+69.0,Male,182,98.0,Sedentary,Weight Loss,Hypertension,29.59,1882.97,2259.57,DASH Diet
+48.0,Male,176,106.0,Sedentary,Weight Loss,Diabetes,34.22,2080.57,2496.69,Low Carb Diet
+27.0,Female,174,76.0,Moderately Active,Weight Loss,Diabetes,25.1,1572.51,2437.39,Low Carb Diet
+36.0,Male,159,84.0,Sedentary,Maintain Weight,Obesity,33.23,1772.38,2126.85,Calorie Deficit Diet
+49.0,Male,172,57.0,Sedentary,Weight Gain,Diabetes,19.27,1399.25,1679.1,Low Carb Diet
+18.0,Female,170,79.0,Very Active,Weight Loss,Obesity,27.34,1626.83,2806.27,Calorie Deficit Diet
+22.0,Male,170,49.0,Sedentary,Maintain Weight,Hypertension,16.96,1435.75,1722.9,DASH Diet
+62.0,Male,192,117.0,Lightly Active,Weight Gain,Diabetes,31.74,2225.24,3059.71,Low Carb Diet
+21.0,Female,162,73.0,Sedentary,Weight Loss,None,27.82,1533.57,1840.28,Calorie Deficit Diet
+33.0,Male,186,114.0,,Weight Gain,Obesity,32.95,2320.89,3597.38,Calorie Deficit Diet
+,Male,182,69.0,Moderately Active,Weight Loss,Diabetes,20.83,1653.42,2562.79,Low Carb Diet
+33.0,Male,173,66.0,,Weight Gain,Hypertension,22.05,1615.45,2221.24,DASH Diet
+19.0,Female,193,110.0,Moderately Active,Weight Gain,Hypertension,29.53,1980.41,3069.63,DASH Diet
+66.0,Male,160,89.0,Moderately Active,Weight Loss,None,34.77,1673.85,2594.47,Calorie Deficit Diet
+45.0,Male,166,113.0,Very Active,Maintain Weight,Hypertension,41.01,2143.39,3697.35,DASH Diet
+49.0,Female,153,116.0,Lightly Active,Weight Gain,Hypertension,49.55,1782.07,2450.34,DASH Diet
+44.0,Male,174,,Very Active,Weight Loss,Diabetes,14.86,1276.47,2201.9,Low Carb Diet
+37.0,Female,179,88.0,Very Active,Weight Gain,Obesity,27.46,1655.66,2856.02,Calorie Deficit Diet
+41.0,Female,158,119.0,Sedentary,Weight Gain,High Cholesterol,47.67,1859.94,2231.93,Mediterranean Diet
+29.0,Male,170,83.0,Lightly Active,Maintain Weight,Hypertension,28.72,1851.51,2545.83,DASH Diet
+67.0,Female,169,98.0,Sedentary,Weight Gain,Hypertension,34.31,1587.25,1904.7,DASH Diet
+52.0,Female,168,119.0,Sedentary,Weight Gain,High Cholesterol,42.16,1843.29,2211.95,Mediterranean Diet
+50.0,Male,168,73.0,Very Active,Weight Loss,Hypertension,25.86,1588.73,2740.55,DASH Diet
+50.0,Female,161,98.0,Moderately Active,Weight Loss,Diabetes,37.81,1636.08,2535.92,Low Carb Diet
+68.0,Female,186,,Lightly Active,Maintain Weight,Diabetes,17.34,1284.2,1765.78,Low Carb Diet
+60.0,Male,191,64.0,Moderately Active,Weight Gain,High Cholesterol,17.54,1521.76,2358.73,Mediterranean Diet
+54.0,Male,166,90.0,Very Active,Weight Gain,Hypertension,32.66,1784.17,3077.69,DASH Diet
+29.0,Male,186,111.0,Very Active,Weight Gain,Hypertension,32.08,2303.41,3973.38,DASH Diet
+20.0,Female,188,109.0,Very Active,Maintain Weight,Obesity,30.84,1951.34,3366.06,Calorie Deficit Diet
+18.0,Male,177,102.0,Very Active,Weight Gain,Hypertension,32.56,2202.09,3798.61,DASH Diet
+50.0,Female,190,97.0,,Weight Loss,Diabetes,26.87,1716.67,2961.26,Low Carb Diet
+57.0,Female,184,45.0,,Maintain Weight,None,13.29,1186.93,2047.45,High Protein Diet
+27.0,Female,167,110.0,Moderately Active,Weight Loss,None,39.44,1865.22,2891.09,Calorie Deficit Diet
+60.0,Female,163,73.0,Sedentary,Weight Loss,None,27.48,1367.8,1641.36,Calorie Deficit Diet
+61.0,Female,184,114.0,Moderately Active,Maintain Weight,None,33.67,1807.65,2801.86,Calorie Deficit Diet
+46.0,Female,193,52.0,Lightly Active,Weight Loss,Hypertension,13.96,1327.17,1824.86,DASH Diet
+30.0,Female,190,73.0,Moderately Active,Weight Gain,Hypertension,20.22,1581.34,2451.08,DASH Diet
+29.0,Male,156,95.0,Very Active,Maintain Weight,Obesity,39.04,1945.09,3355.28,Calorie Deficit Diet
+48.0,Male,190,77.0,,Weight Loss,Hypertension,21.33,1759.24,2726.83,DASH Diet
+63.0,Female,162,47.0,Sedentary,Weight Gain,None,17.91,1111.29,1333.55,High Protein Diet
+19.0,Female,167,104.0,Lightly Active,Weight Gain,High Cholesterol,37.29,1844.38,2536.02,Mediterranean Diet
+68.0,Male,186,79.0,Moderately Active,Weight Loss,High Cholesterol,22.84,1653.3,2562.62,Mediterranean Diet
+67.0,Female,162,113.0,Sedentary,Weight Gain,Diabetes,43.06,1704.27,2045.12,Low Carb Diet
+52.0,Male,185,64.0,Moderately Active,Maintain Weight,Diabetes,18.7,1538.38,2384.49,Low Carb Diet
+40.0,Male,180,117.0,Lightly Active,Weight Loss,Hypertension,36.11,2292.55,3152.26,DASH Diet
+34.0,Male,151,83.0,Moderately Active,Weight Gain,High Cholesterol,36.4,1731.94,2684.51,Mediterranean Diet
+43.0,Female,165,48.0,Very Active,Weight Gain,None,17.63,1216.43,2098.34,High Protein Diet
+25.0,Female,158,63.0,Moderately Active,Weight Loss,None,25.24,1411.39,2187.65,Calorie Deficit Diet
+46.0,Male,158,89.0,Sedentary,Weight Loss,None,35.65,1777.8,2133.35,Calorie Deficit Diet
+43.0,Male,187,87.0,Moderately Active,Weight Loss,Hypertension,24.88,1907.2,2956.16,DASH Diet
+27.0,Male,160,57.0,Sedentary,Weight Loss,Hypertension,22.27,1466.55,1759.86,DASH Diet
+43.0,Male,171,57.0,,Maintain Weight,Obesity,19.49,1428.51,1964.2,Balanced Diet
+51.0,Male,182,104.0,Moderately Active,Weight Loss,None,31.4,2065.54,3201.59,Calorie Deficit Diet
+,Female,185,101.0,Lightly Active,Maintain Weight,None,29.51,1660.23,2282.82,Balanced Diet
+58.0,Male,194,96.0,Lightly Active,Maintain Weight,Hypertension,25.51,1976.21,2717.29,DASH Diet
+24.0,Female,172,97.0,,Weight Loss,Hypertension,32.79,1773.49,2748.91,DASH Diet
+21.0,Male,194,87.0,Sedentary,Maintain Weight,Obesity,23.12,2065.69,2478.83,Balanced Diet
+67.0,Female,194,116.0,Lightly Active,Weight Loss,Obesity,30.82,1831.15,2517.83,Calorie Deficit Diet
+62.0,Female,183,116.0,Lightly Active,Weight Loss,Diabetes,34.64,1818.72,2500.74,Low Carb Diet
+28.0,Female,158,,Moderately Active,Weight Gain,High Cholesterol,34.45,1611.08,2497.17,Mediterranean Diet
+46.0,Female,173,70.0,Moderately Active,Weight Loss,None,23.39,1431.66,2219.07,Balanced Diet
+53.0,Female,157,67.0,Moderately Active,Weight Gain,None,27.18,1324.04,2052.26,Balanced Diet
+42.0,Female,156,87.0,Moderately Active,Maintain Weight,Obesity,35.75,1553.51,2407.94,Calorie Deficit Diet
+38.0,Male,185,72.0,Moderately Active,Weight Gain,Obesity,21.04,1725.04,2673.8,Calorie Deficit Diet
+,Female,167,53.0,Very Active,Maintain Weight,Diabetes,19.0,1225.56,2114.09,Low Carb Diet
+27.0,Male,152,64.0,Moderately Active,Weight Loss,High Cholesterol,27.7,1521.94,2359.01,Mediterranean Diet
+54.0,Female,177,100.0,Sedentary,Maintain Weight,Diabetes,31.92,1686.82,2024.18,Low Carb Diet
+26.0,Female,155,83.0,Lightly Active,Maintain Weight,High Cholesterol,34.55,1582.7,2176.22,Mediterranean Diet
+41.0,Male,193,95.0,Sedentary,Weight Loss,None,25.5,2054.53,2465.43,Calorie Deficit Diet
+52.0,Female,193,56.0,Sedentary,Maintain Weight,Diabetes,15.03,1338.18,1605.81,Low Carb Diet
+66.0,Male,170,99.0,Very Active,Weight Loss,Obesity,34.26,1855.81,3201.28,Calorie Deficit Diet
+52.0,Male,177,55.0,Moderately Active,Weight Gain,Diabetes,17.56,1379.42,2138.09,Low Carb Diet
+65.0,Male,189,70.0,,Weight Loss,Diabetes,19.6,1564.16,2150.72,Low Carb Diet
+53.0,Male,150,86.0,Sedentary,Weight Loss,None,38.22,1659.47,1991.37,Calorie Deficit Diet
+35.0,Female,185,71.0,Moderately Active,Maintain Weight,Obesity,20.75,1525.71,2364.85,Balanced Diet
+66.0,Female,170,55.0,Moderately Active,Weight Gain,Obesity,19.03,1197.06,1855.44,Calorie Deficit Diet
+56.0,Male,192,82.0,Very Active,Weight Loss,Hypertension,22.24,1790.41,3088.46,DASH Diet
+49.0,Female,184,87.0,Very Active,Weight Gain,Hypertension,25.7,1609.94,2777.15,DASH Diet
+41.0,Female,162,63.0,Very Active,Weight Gain,Hypertension,24.01,1354.5,2336.51,DASH Diet
+40.0,Male,159,108.0,Lightly Active,Maintain Weight,None,42.72,2071.2,2847.9,Calorie Deficit Diet
+49.0,Female,193,50.0,Sedentary,Weight Loss,Diabetes,13.42,1295.69,1554.82,Low Carb Diet
+54.0,Male,159,90.0,Very Active,Maintain Weight,Obesity,35.6,1750.58,3019.74,Calorie Deficit Diet
+29.0,Male,162,86.0,Very Active,Weight Loss,Obesity,32.77,1853.31,3196.96,Calorie Deficit Diet
+66.0,Female,186,109.0,Very Active,Weight Gain,Diabetes,31.51,1745.96,3011.79,Low Carb Diet
+30.0,Female,187,116.0,Sedentary,Weight Loss,Obesity,33.17,1969.67,2363.61,Calorie Deficit Diet
+40.0,Female,173,103.0,Sedentary,Weight Loss,Diabetes,34.41,1762.79,2115.35,Low Carb Diet
+42.0,Male,151,96.0,Very Active,Weight Gain,None,42.1,1860.69,3209.69,Calorie Deficit Diet
+52.0,Male,171,91.0,Very Active,Weight Gain,None,31.12,1832.91,3161.78,Calorie Deficit Diet
+58.0,Female,166,51.0,,Weight Loss,None,18.51,1182.32,1832.59,Balanced Diet
+47.0,Female,185,55.0,Very Active,Maintain Weight,Diabetes,16.07,1325.8,2287.0,Low Carb Diet
+34.0,Female,163,105.0,Lightly Active,Weight Loss,Diabetes,39.52,1776.28,2442.39,Low Carb Diet
+66.0,Female,159,112.0,Lightly Active,Weight Gain,High Cholesterol,44.3,1690.06,2323.83,Mediterranean Diet
+37.0,Male,184,69.0,Very Active,Maintain Weight,Obesity,20.38,1685.72,2907.87,Balanced Diet
+65.0,Female,174,56.0,Sedentary,Weight Gain,Obesity,18.5,1223.03,1467.63,High Protein Diet
+42.0,Male,152,,Moderately Active,Weight Gain,High Cholesterol,30.3,1517.17,2351.61,Mediterranean Diet
+39.0,Male,187,56.0,Sedentary,Maintain Weight,High Cholesterol,16.01,1514.6,1817.52,Mediterranean Diet
+30.0,Female,166,87.0,Very Active,Weight Gain,None,31.57,1636.45,2822.88,Calorie Deficit Diet
+36.0,Female,161,95.0,Lightly Active,Weight Gain,High Cholesterol,36.65,1668.96,2294.81,Mediterranean Diet
+66.0,Female,173,81.0,Moderately Active,Weight Gain,Diabetes,27.06,1446.77,2242.5,Low Carb Diet
+53.0,Male,178,90.0,Sedentary,Weight Gain,Hypertension,28.41,1847.43,2216.92,DASH Diet
+29.0,Female,192,97.0,Sedentary,Weight Gain,Diabetes,26.31,1813.8,2176.56,Low Carb Diet
+58.0,Female,174,57.0,Very Active,Weight Gain,High Cholesterol,18.83,1262.58,2177.96,Mediterranean Diet
+36.0,Male,185,,Moderately Active,Weight Gain,Obesity,28.63,2084.71,3231.3,Calorie Deficit Diet
+29.0,Female,175,101.0,Lightly Active,Weight Gain,Diabetes,32.98,1798.12,2472.42,Low Carb Diet
+26.0,Male,187,48.0,Very Active,Weight Gain,Obesity,13.73,1481.23,2555.12,High Protein Diet
+24.0,Female,150,119.0,Moderately Active,Weight Loss,Diabetes,52.89,1908.77,2958.59,Low Carb Diet
+,Male,169,93.0,Sedentary,Weight Loss,Obesity,32.56,1889.85,2267.82,Calorie Deficit Diet
+31.0,Female,177,51.0,Very Active,Weight Gain,Diabetes,16.28,1333.31,2299.95,Low Carb Diet
+48.0,Female,165,55.0,Sedentary,Weight Loss,Obesity,20.2,1259.51,1511.41,Calorie Deficit Diet
+69.0,Male,166,98.0,Sedentary,Maintain Weight,Hypertension,35.56,1806.19,2167.43,DASH Diet
+36.0,Male,189,89.0,Very Active,Weight Loss,None,24.92,1983.33,3421.25,High Protein Diet
+64.0,Female,177,67.0,Very Active,Weight Gain,Diabetes,21.39,1338.37,2308.68,Low Carb Diet
+33.0,Male,161,72.0,,Weight Gain,Hypertension,27.78,1638.24,2825.97,DASH Diet
+22.0,Male,176,101.0,Very Active,Weight Loss,None,32.61,2161.19,3728.05,Calorie Deficit Diet
+52.0,Male,191,70.0,Very Active,Weight Gain,Diabetes,19.19,1647.56,2842.04,Low Carb Diet
+29.0,Male,179,69.0,Sedentary,Maintain Weight,Hypertension,21.53,1707.14,2048.57,DASH Diet
+42.0,Female,190,98.0,Lightly Active,Maintain Weight,Hypertension,27.15,1760.56,2420.77,DASH Diet
+69.0,Female,183,73.0,Lightly Active,Weight Gain,Hypertension,21.8,1390.79,1912.33,DASH Diet
+38.0,Male,186,80.0,Very Active,Maintain Weight,High Cholesterol,23.12,1837.01,3168.84,Mediterranean Diet
+53.0,Male,155,,Sedentary,Maintain Weight,Obesity,24.14,1308.35,1570.02,Balanced Diet
+40.0,Male,156,79.0,,Weight Loss,None,32.46,1668.29,2293.9,Calorie Deficit Diet
+33.0,Male,181,74.0,Lightly Active,Maintain Weight,Obesity,22.59,1761.02,2421.4,Balanced Diet
+56.0,Female,181,61.0,Lightly Active,Weight Loss,Obesity,18.62,1329.92,1828.64,Calorie Deficit Diet
+62.0,Female,174,111.0,Sedentary,Weight Gain,Obesity,36.66,1744.6,2093.52,Calorie Deficit Diet
+59.0,Male,182,74.0,Very Active,Weight Loss,Hypertension,22.34,1618.22,2791.42,DASH Diet
+56.0,Male,156,89.0,Very Active,Weight Gain,Obesity,36.57,1711.43,2952.21,Calorie Deficit Diet
+31.0,Male,161,95.0,Very Active,Weight Gain,High Cholesterol,36.65,1957.73,3377.08,Mediterranean Diet
+48.0,Female,165,91.0,Moderately Active,Weight Gain,Diabetes,33.43,1592.4,2468.22,Low Carb Diet
+22.0,Male,165,97.0,Moderately Active,Weight Gain,Hypertension,35.63,2054.81,3184.96,DASH Diet
+52.0,Female,192,108.0,Moderately Active,Weight Gain,None,29.3,1815.92,2814.68,Balanced Diet
+40.0,Male,185,82.0,Sedentary,Weight Loss,Diabetes,23.96,1847.65,2217.18,Low Carb Diet
+46.0,Female,162,,Lightly Active,Weight Gain,Diabetes,41.15,1748.96,2404.83,Low Carb Diet
+60.0,Male,156,,Lightly Active,Maintain Weight,Diabetes,20.96,1179.63,1622.0,Low Carb Diet
+28.0,Female,185,66.0,,Maintain Weight,Obesity,19.28,1509.78,1811.74,Balanced Diet
+35.0,Male,158,85.0,Sedentary,Weight Gain,Obesity,34.05,1786.65,2143.98,Calorie Deficit Diet
+64.0,Male,181,118.0,Very Active,Maintain Weight,Hypertension,36.02,2174.5,3751.01,DASH Diet
+29.0,Male,160,54.0,Very Active,Weight Loss,Obesity,21.09,1415.01,2440.89,Calorie Deficit Diet
+26.0,Female,157,,Moderately Active,Weight Loss,Obesity,40.98,1755.35,2720.79,Calorie Deficit Diet
+27.0,Male,182,51.0,,Weight Gain,Obesity,15.4,1491.75,2312.21,High Protein Diet
+61.0,Female,172,94.0,Sedentary,Weight Gain,Hypertension,31.77,1585.54,1902.64,DASH Diet
+34.0,Female,174,96.0,Moderately Active,Weight Gain,Hypertension,31.71,1727.14,2677.06,DASH Diet
+55.0,Male,157,77.0,Lightly Active,Maintain Weight,High Cholesterol,31.24,1561.14,2146.57,Mediterranean Diet
+24.0,Male,194,45.0,Sedentary,Maintain Weight,High Cholesterol,11.96,1485.98,1783.18,Mediterranean Diet
+63.0,Male,171,97.0,Sedentary,Weight Loss,High Cholesterol,33.17,1850.85,2221.02,Mediterranean Diet
+30.0,Female,153,104.0,Lightly Active,Maintain Weight,High Cholesterol,44.43,1753.37,2410.89,Mediterranean Diet
+57.0,Male,189,78.0,Very Active,Weight Loss,Diabetes,21.84,1716.75,2961.39,Low Carb Diet
+59.0,Female,152,48.0,Very Active,Maintain Weight,Diabetes,20.78,1106.88,1909.36,Low Carb Diet
+26.0,Female,178,61.0,Lightly Active,Weight Loss,High Cholesterol,19.25,1450.52,1994.47,Mediterranean Diet
+67.0,Male,190,48.0,,Weight Gain,High Cholesterol,13.3,1262.87,1736.44,Mediterranean Diet
+44.0,Male,178,87.0,Moderately Active,Maintain Weight,None,27.46,1858.34,2880.42,Balanced Diet
+19.0,Male,183,48.0,Sedentary,Weight Loss,Diabetes,14.33,1501.77,1802.13,Low Carb Diet
+22.0,Male,183,45.0,Moderately Active,Maintain Weight,None,13.44,1444.55,2239.05,Balanced Diet
+46.0,Male,177,115.0,Lightly Active,Weight Gain,None,36.71,2217.3,3048.78,Calorie Deficit Diet
+54.0,Male,162,94.0,Moderately Active,Weight Loss,Obesity,35.82,1818.56,2818.77,Calorie Deficit Diet
+55.0,Female,164,117.0,Lightly Active,Maintain Weight,Hypertension,43.5,1799.41,2474.19,DASH Diet
+36.0,Female,172,105.0,Moderately Active,Maintain Weight,Diabetes,35.49,1795.5,2783.03,Low Carb Diet
+,Female,193,79.0,Moderately Active,Weight Gain,High Cholesterol,21.21,1667.77,2585.04,Mediterranean Diet
+65.0,Male,175,52.0,Very Active,Weight Gain,High Cholesterol,16.98,1255.83,2166.3,Mediterranean Diet
+62.0,Female,153,68.0,Lightly Active,Weight Loss,Hypertension,29.05,1281.92,1762.64,DASH Diet
+18.0,Female,175,80.0,Moderately Active,Maintain Weight,Diabetes,26.12,1651.56,2559.92,Low Carb Diet
+39.0,Female,189,94.0,Sedentary,Maintain Weight,High Cholesterol,26.32,1733.46,2080.16,Mediterranean Diet
+69.0,Female,158,87.0,Moderately Active,Weight Gain,High Cholesterol,34.85,1442.8,2236.33,Mediterranean Diet
+34.0,Female,154,71.0,Moderately Active,Weight Gain,Obesity,29.94,1434.0,2222.7,Calorie Deficit Diet
+24.0,Male,181,76.0,Sedentary,Weight Loss,None,23.2,1838.91,2206.69,Balanced Diet
+42.0,Male,169,62.0,Lightly Active,Maintain Weight,High Cholesterol,21.71,1491.57,2050.91,Mediterranean Diet
+62.0,Female,160,72.0,Very Active,Maintain Weight,Diabetes,28.12,1340.6,2312.53,Low Carb Diet
+,Female,164,73.0,Very Active,Weight Loss,Hypertension,27.14,1539.77,2656.1,DASH Diet
+,Female,181,60.0,Very Active,Weight Loss,Obesity,18.31,1333.66,2300.57,Calorie Deficit Diet
+23.0,Male,177,91.0,Sedentary,Weight Gain,Diabetes,29.05,2026.34,2431.61,Low Carb Diet
+48.0,Male,171,,Moderately Active,Weight Gain,Obesity,35.22,2016.39,3125.4,Calorie Deficit Diet
+36.0,Female,190,75.0,Lightly Active,Weight Loss,None,20.78,1573.86,2164.05,Balanced Diet
+61.0,Male,166,48.0,Moderately Active,Weight Loss,High Cholesterol,17.42,1181.76,1831.72,Mediterranean Diet
+56.0,Male,175,81.0,Very Active,Maintain Weight,Diabetes,26.45,1695.43,2924.62,Low Carb Diet
+44.0,Female,193,61.0,Moderately Active,Weight Loss,Hypertension,16.38,1419.05,2199.53,DASH Diet
+27.0,Male,156,,Sedentary,Weight Loss,None,34.11,1795.68,2154.81,Calorie Deficit Diet
+43.0,Male,191,92.0,Sedentary,Maintain Weight,None,25.22,1993.38,2392.06,Balanced Diet
+36.0,Female,175,90.0,Lightly Active,Weight Loss,Obesity,29.39,1666.09,2290.88,Calorie Deficit Diet
+56.0,Male,174,,Lightly Active,Weight Gain,None,30.39,1838.0,2527.25,Calorie Deficit Diet
+20.0,Male,159,83.0,Very Active,Weight Gain,Diabetes,32.83,1849.81,3190.93,Low Carb Diet
+62.0,Female,194,48.0,Lightly Active,Maintain Weight,Obesity,12.75,1224.0,1683.0,Calorie Deficit Diet
+30.0,Male,168,74.0,Moderately Active,Weight Loss,None,26.22,1715.66,2659.28,Calorie Deficit Diet
+67.0,Male,160,74.0,,Weight Gain,Hypertension,28.91,1467.22,1760.67,DASH Diet
+45.0,Female,162,66.0,Sedentary,Weight Gain,Diabetes,25.15,1364.92,1637.91,Low Carb Diet
+37.0,Female,157,119.0,Sedentary,Weight Gain,Hypertension,48.28,1874.16,2248.99,DASH Diet
+,Female,189,110.0,Lightly Active,Weight Gain,Hypertension,30.79,1855.44,2551.22,DASH Diet
+25.0,Male,153,56.0,Sedentary,Weight Loss,Obesity,23.92,1430.92,1717.1,Calorie Deficit Diet
+58.0,Female,180,,Sedentary,Weight Loss,High Cholesterol,24.69,1493.85,1792.62,Mediterranean Diet
+56.0,Male,177,62.0,Sedentary,Weight Loss,Obesity,19.79,1450.49,1740.58,Calorie Deficit Diet
+18.0,Female,160,97.0,Very Active,Weight Loss,Diabetes,37.89,1762.29,3039.95,Low Carb Diet
+20.0,Male,192,115.0,Very Active,Weight Gain,Diabetes,31.2,2436.89,4203.63,Low Carb Diet
+,Female,150,45.0,Lightly Active,Maintain Weight,Obesity,20.0,1198.51,1647.95,Balanced Diet
+45.0,Female,187,102.0,Sedentary,Maintain Weight,High Cholesterol,29.17,1775.26,2130.32,Mediterranean Diet
+66.0,Female,173,50.0,Lightly Active,Weight Gain,Obesity,16.71,1160.12,1595.16,High Protein Diet
+42.0,Female,180,114.0,Sedentary,Weight Gain,Diabetes,35.19,1877.53,2253.04,Low Carb Diet
+50.0,Male,190,88.0,Sedentary,Maintain Weight,High Cholesterol,24.38,1895.26,2274.31,Mediterranean Diet
+55.0,Female,175,116.0,Sedentary,Maintain Weight,Diabetes,37.88,1824.24,2189.09,Low Carb Diet
+23.0,Female,154,68.0,Lightly Active,Weight Gain,High Cholesterol,28.67,1453.89,1999.1,Mediterranean Diet
+61.0,Male,169,63.0,,Weight Gain,High Cholesterol,22.06,1397.11,1921.02,Mediterranean Diet
+62.0,Female,190,62.0,Sedentary,Weight Loss,Obesity,17.17,1341.07,1609.28,Calorie Deficit Diet
+49.0,Male,160,74.0,Moderately Active,Weight Loss,Obesity,28.91,1569.41,2432.58,Calorie Deficit Diet
+62.0,Female,182,86.0,Lightly Active,Maintain Weight,Obesity,25.96,1538.21,2115.04,Calorie Deficit Diet
+64.0,Female,187,,Very Active,Weight Gain,High Cholesterol,22.02,1461.82,2521.64,Mediterranean Diet
+38.0,Female,176,118.0,Lightly Active,Maintain Weight,High Cholesterol,38.09,1919.45,2639.24,Mediterranean Diet
+33.0,Male,183,56.0,Sedentary,Weight Loss,Diabetes,16.72,1529.47,1835.36,Low Carb Diet
+38.0,Female,164,71.0,Moderately Active,Weight Loss,Hypertension,26.4,1447.66,2243.88,DASH Diet
+28.0,Female,181,83.0,Sedentary,Maintain Weight,Obesity,25.34,1654.59,1985.51,Calorie Deficit Diet
+54.0,Female,170,53.0,Very Active,Weight Loss,Diabetes,18.34,1230.52,2122.65,Low Carb Diet
+53.0,Male,154,,Lightly Active,Weight Gain,Diabetes,27.41,1397.33,1921.33,Low Carb Diet
+52.0,Male,155,73.0,Lightly Active,Maintain Weight,None,30.39,1514.98,2083.1,Calorie Deficit Diet
+36.0,Female,187,77.0,Sedentary,Weight Gain,Obesity,22.02,1583.06,1899.67,Calorie Deficit Diet
+37.0,Male,171,106.0,Sedentary,Weight Gain,Diabetes,36.25,2119.02,2542.83,Low Carb Diet
+35.0,Female,167,59.0,Very Active,Weight Loss,None,21.16,1358.98,2344.24,High Protein Diet
+64.0,Female,163,46.0,Moderately Active,Weight Gain,Obesity,17.31,1100.81,1706.25,High Protein Diet
+58.0,Female,159,96.0,Very Active,Maintain Weight,High Cholesterol,37.97,1576.75,2719.89,Mediterranean Diet
+66.0,Female,162,88.0,Moderately Active,Weight Gain,None,33.53,1477.42,2290.01,Calorie Deficit Diet
+31.0,Female,180,98.0,Lightly Active,Weight Gain,High Cholesterol,30.25,1777.21,2443.66,Mediterranean Diet
+32.0,Female,179,62.0,,Weight Gain,Hypertension,19.35,1436.89,2227.18,DASH Diet
+48.0,Female,152,47.0,Moderately Active,Weight Gain,Hypertension,20.34,1145.26,1775.15,DASH Diet
+18.0,Male,179,51.0,Lightly Active,Weight Gain,Hypertension,15.92,1528.44,2101.61,DASH Diet
+20.0,Male,155,87.0,Lightly Active,Weight Loss,Hypertension,36.21,1884.21,2590.78,DASH Diet
+33.0,Male,178,82.0,Lightly Active,Maintain Weight,Diabetes,25.88,1853.8,2548.97,Low Carb Diet
+40.0,Male,157,81.0,Very Active,Weight Loss,Hypertension,32.86,1699.88,2932.3,DASH Diet
+28.0,Male,193,,Lightly Active,Maintain Weight,Diabetes,27.38,2222.11,3055.4,Low Carb Diet
+,Male,194,77.0,Sedentary,Maintain Weight,Diabetes,20.46,1886.3,2263.56,Low Carb Diet
+27.0,Male,192,103.0,Lightly Active,Maintain Weight,Obesity,27.94,2236.38,3075.03,Calorie Deficit Diet
+49.0,Female,193,55.0,Lightly Active,Maintain Weight,Diabetes,14.77,1341.92,1845.14,Low Carb Diet
+33.0,Female,182,112.0,Lightly Active,Maintain Weight,Diabetes,33.81,1904.2,2618.28,Low Carb Diet
+25.0,Female,166,112.0,Moderately Active,Weight Gain,Hypertension,40.64,1889.28,2928.38,DASH Diet
+,Female,160,66.0,Very Active,Weight Loss,Diabetes,25.78,1315.42,2269.11,Low Carb Diet
+29.0,Male,162,110.0,Lightly Active,Weight Loss,High Cholesterol,41.91,2174.84,2990.4,Mediterranean Diet
+41.0,Male,160,88.0,Very Active,Weight Gain,Hypertension,34.37,1802.38,3109.11,DASH Diet
+45.0,Female,180,50.0,Sedentary,Maintain Weight,None,15.43,1272.73,1527.28,Balanced Diet
+25.0,Female,177,86.0,,Weight Loss,Hypertension,27.45,1682.93,2019.52,DASH Diet
+45.0,Male,193,69.0,Lightly Active,Weight Gain,Diabetes,18.52,1683.5,2314.81,Low Carb Diet
+53.0,Female,155,101.0,Sedentary,Weight Gain,High Cholesterol,42.04,1632.24,1958.69,Mediterranean Diet
+43.0,Female,190,99.0,Very Active,Weight Loss,Hypertension,27.42,1765.48,3045.45,DASH Diet
+25.0,Female,165,60.0,Moderately Active,Weight Loss,High Cholesterol,22.04,1405.33,2178.27,Mediterranean Diet
+67.0,Female,153,58.0,Lightly Active,Maintain Weight,None,24.78,1167.8,1605.73,Balanced Diet
+45.0,Male,184,83.0,Sedentary,Maintain Weight,None,24.52,1827.86,2193.44,Balanced Diet
+45.0,Female,175,72.0,Very Active,Weight Loss,Obesity,23.51,1460.68,2519.67,Calorie Deficit Diet
+54.0,Female,161,95.0,Very Active,Maintain Weight,Obesity,36.65,1591.02,2744.5,Calorie Deficit Diet
+58.0,Male,160,,Sedentary,Weight Gain,Hypertension,36.33,1772.86,2127.43,DASH Diet
+53.0,Male,186,53.0,Very Active,Maintain Weight,Obesity,15.32,1390.14,2397.98,Calorie Deficit Diet
+44.0,Female,174,102.0,Very Active,Maintain Weight,High Cholesterol,33.69,1739.32,3000.33,Mediterranean Diet
+34.0,Male,167,,Lightly Active,Weight Gain,Obesity,31.91,1889.11,2597.53,Calorie Deficit Diet
+26.0,Female,168,66.0,Very Active,Maintain Weight,High Cholesterol,23.38,1465.78,2528.47,Mediterranean Diet
+50.0,Female,172,76.0,Sedentary,Weight Gain,Obesity,25.69,1466.72,1760.07,Calorie Deficit Diet
+37.0,Male,187,113.0,Lightly Active,Maintain Weight,Obesity,32.31,2289.59,3148.18,Calorie Deficit Diet
+30.0,Female,167,113.0,,Weight Loss,Obesity,40.52,1879.97,2255.96,Calorie Deficit Diet
+45.0,Female,175,86.0,Moderately Active,Maintain Weight,Diabetes,28.08,1590.14,2464.71,Low Carb Diet
+65.0,Female,155,97.0,Sedentary,Weight Loss,Diabetes,40.37,1543.29,1851.95,Low Carb Diet
+46.0,Female,153,103.0,Sedentary,Weight Loss,Obesity,44.0,1674.85,2009.82,Calorie Deficit Diet
+30.0,Male,193,118.0,Lightly Active,Weight Loss,High Cholesterol,31.68,2425.1,3334.52,Mediterranean Diet
+63.0,Male,178,83.0,Very Active,Weight Loss,Hypertension,26.2,1696.88,2927.12,DASH Diet
+52.0,Female,183,59.0,Sedentary,Weight Loss,None,17.62,1334.94,1601.93,Balanced Diet
+,Male,166,115.0,Lightly Active,Weight Gain,Diabetes,41.73,2295.08,3155.73,Low Carb Diet
+35.0,Female,192,73.0,Moderately Active,Weight Gain,Obesity,19.8,1565.89,2427.13,Calorie Deficit Diet
+68.0,Female,192,47.0,,Weight Gain,None,12.75,1182.58,1626.04,High Protein Diet
+22.0,Female,165,54.0,Lightly Active,Weight Loss,Diabetes,19.83,1362.84,1873.91,Low Carb Diet
+64.0,Female,151,73.0,Very Active,Maintain Weight,Hypertension,32.02,1313.3,2265.45,DASH Diet
+42.0,Female,183,79.0,Sedentary,Weight Gain,High Cholesterol,23.59,1563.18,1875.82,Mediterranean Diet
+19.0,Male,157,50.0,Moderately Active,Maintain Weight,Obesity,20.28,1403.79,2175.88,Balanced Diet
+,Female,162,56.0,Lightly Active,Maintain Weight,Hypertension,21.34,1350.39,1856.79,DASH Diet
+47.0,Male,191,82.0,Sedentary,Weight Loss,Diabetes,22.48,1836.71,2204.05,Low Carb Diet
+67.0,Male,157,63.0,Sedentary,Weight Loss,Obesity,25.56,1305.46,1566.55,Calorie Deficit Diet
+62.0,Female,179,111.0,Lightly Active,Weight Loss,None,34.64,1760.09,2420.13,Calorie Deficit Diet
+,Female,181,52.0,Sedentary,Weight Gain,High Cholesterol,15.87,1393.92,1672.7,Mediterranean Diet
+50.0,Female,185,52.0,Lightly Active,Weight Loss,Diabetes,15.19,1285.07,1766.97,Low Carb Diet
+18.0,Female,179,91.0,Lightly Active,Weight Gain,High Cholesterol,28.4,1765.67,2427.8,Mediterranean Diet
+35.0,Female,150,48.0,Lightly Active,Weight Gain,Obesity,21.33,1204.6,1656.32,Calorie Deficit Diet
+,Male,192,95.0,Moderately Active,Weight Gain,Hypertension,25.77,2004.31,3106.68,DASH Diet
+64.0,Female,188,111.0,Lightly Active,Weight Gain,High Cholesterol,31.41,1779.31,2446.56,Mediterranean Diet
+66.0,Female,166,89.0,Very Active,Weight Loss,None,32.3,1499.06,2585.89,Calorie Deficit Diet
+28.0,Male,169,52.0,Sedentary,Weight Gain,Diabetes,18.21,1437.08,1724.5,Low Carb Diet
+38.0,Male,173,60.0,Moderately Active,Weight Loss,None,20.05,1506.68,2335.36,Balanced Diet
+43.0,Female,171,111.0,Sedentary,Weight Loss,High Cholesterol,37.96,1817.58,2181.09,Mediterranean Diet
+42.0,Male,178,53.0,Moderately Active,Weight Gain,Hypertension,16.73,1414.19,2192.0,DASH Diet
+39.0,Female,171,104.0,Very Active,Weight Loss,Hypertension,35.57,1770.17,3053.54,DASH Diet
+44.0,Male,193,115.0,Moderately Active,Maintain Weight,None,30.87,2305.44,3573.43,Calorie Deficit Diet
+66.0,Male,158,,Moderately Active,Weight Loss,Obesity,23.63,1262.34,1956.63,Calorie Deficit Diet
+30.0,Female,186,115.0,Moderately Active,Weight Loss,Obesity,33.24,1957.33,3033.86,Calorie Deficit Diet
+50.0,Male,159,85.0,Sedentary,Weight Gain,Hypertension,33.62,1706.3,2047.56,DASH Diet
+51.0,Male,185,66.0,Lightly Active,Weight Gain,None,19.28,1570.85,2159.92,Balanced Diet
+58.0,Male,186,68.0,Sedentary,Weight Loss,None,19.66,1562.71,1875.25,Balanced Diet
+52.0,Male,177,88.0,Lightly Active,Weight Gain,None,28.09,1821.52,2504.59,Balanced Diet
+18.0,Male,177,45.0,Sedentary,Maintain Weight,High Cholesterol,14.36,1438.46,1726.16,Mediterranean Diet
+38.0,Male,191,54.0,Very Active,Maintain Weight,Obesity,14.8,1512.68,2609.38,Calorie Deficit Diet
+65.0,Female,192,116.0,Very Active,Weight Gain,Obesity,31.47,1833.61,3162.98,Calorie Deficit Diet
+23.0,Female,170,100.0,Moderately Active,Weight Loss,High Cholesterol,34.6,1799.36,2789.01,Mediterranean Diet
+45.0,Male,173,94.0,Very Active,Maintain Weight,Diabetes,31.41,1922.44,3316.21,Low Carb Diet
+34.0,Female,191,56.0,Moderately Active,Maintain Weight,High Cholesterol,15.35,1409.92,2185.38,Mediterranean Diet
+22.0,Female,189,104.0,Lightly Active,Weight Loss,None,29.11,1899.54,2611.87,Calorie Deficit Diet
+48.0,Female,151,70.0,Very Active,Weight Gain,High Cholesterol,30.7,1354.84,2337.1,Mediterranean Diet
+22.0,Male,157,85.0,,Maintain Weight,None,34.48,1855.66,2551.53,Calorie Deficit Diet
+55.0,Female,176,80.0,Sedentary,Weight Loss,Hypertension,25.83,1494.45,1793.34,DASH Diet
+20.0,Male,171,67.0,Lightly Active,Weight Loss,None,22.91,1693.05,2327.94,Balanced Diet
+40.0,Female,186,87.0,Sedentary,Maintain Weight,Obesity,25.15,1655.11,1986.13,Calorie Deficit Diet
+54.0,Male,176,50.0,Lightly Active,Weight Gain,High Cholesterol,16.14,1296.28,1782.38,Mediterranean Diet
+54.0,Male,178,113.0,Lightly Active,Maintain Weight,None,35.66,2149.89,2956.09,Calorie Deficit Diet
+27.0,Female,152,87.0,Very Active,Weight Loss,Diabetes,37.66,1606.07,2770.47,Low Carb Diet
+27.0,Female,193,69.0,Lightly Active,Maintain Weight,Hypertension,18.52,1566.64,2154.13,DASH Diet
+36.0,Male,162,62.0,Very Active,Weight Gain,Diabetes,23.62,1492.04,2573.77,Low Carb Diet
+34.0,Female,194,106.0,Very Active,Weight Loss,Diabetes,28.16,1881.57,3245.7,Low Carb Diet
+38.0,Female,159,57.0,Moderately Active,Weight Gain,Diabetes,22.55,1302.71,2019.21,Low Carb Diet
+31.0,Female,185,87.0,Moderately Active,Maintain Weight,Hypertension,25.42,1690.98,2621.02,DASH Diet
+26.0,Male,158,72.0,Sedentary,Maintain Weight,Hypertension,28.84,1663.59,1996.3,DASH Diet
+63.0,Male,176,62.0,Lightly Active,Weight Gain,Hypertension,20.02,1405.95,1933.18,DASH Diet
+,Female,183,103.0,Sedentary,Maintain Weight,Hypertension,30.76,1889.03,2266.83,DASH Diet
+68.0,Female,150,104.0,Lightly Active,Weight Gain,Diabetes,46.22,1579.54,2171.87,Low Carb Diet
+62.0,Female,181,,,Maintain Weight,Obesity,32.66,1729.3,2680.41,Calorie Deficit Diet
+30.0,Male,174,101.0,Moderately Active,Weight Gain,Obesity,33.36,2106.18,3264.57,Calorie Deficit Diet
+21.0,Male,178,95.0,Lightly Active,Weight Gain,Hypertension,29.98,2096.08,2882.11,DASH Diet
+18.0,Female,156,100.0,Lightly Active,Weight Loss,High Cholesterol,41.09,1777.64,2444.26,Mediterranean Diet
+,Female,152,71.0,Moderately Active,Weight Loss,None,30.73,1289.25,1998.33,Calorie Deficit Diet
+57.0,Female,169,76.0,Moderately Active,Weight Gain,High Cholesterol,26.61,1427.12,2212.03,Mediterranean Diet
+49.0,Female,169,53.0,Sedentary,Maintain Weight,High Cholesterol,18.56,1249.08,1498.89,Mediterranean Diet
+51.0,Female,179,112.0,Moderately Active,Maintain Weight,High Cholesterol,34.96,1816.97,2816.3,Mediterranean Diet
+45.0,Female,184,90.0,Lightly Active,Maintain Weight,Obesity,26.58,1655.0,2275.63,Calorie Deficit Diet
+48.0,Male,184,111.0,Sedentary,Weight Gain,None,32.79,2185.95,2623.14,Calorie Deficit Diet
+25.0,Female,188,70.0,Lightly Active,Weight Gain,High Cholesterol,19.81,1569.06,2157.45,Mediterranean Diet
+56.0,Male,176,52.0,Very Active,Weight Gain,Hypertension,16.79,1311.72,2262.71,DASH Diet
+43.0,Female,175,50.0,,Weight Gain,Obesity,16.33,1265.9,1519.08,High Protein Diet
+51.0,Female,163,68.0,Lightly Active,Weight Loss,Hypertension,25.59,1360.53,1870.73,DASH Diet
+20.0,Male,166,92.0,Moderately Active,Weight Gain,Hypertension,33.39,2003.98,3106.17,DASH Diet
+67.0,Male,167,89.0,Very Active,Maintain Weight,High Cholesterol,31.91,1701.77,2935.55,Mediterranean Diet
+29.0,Male,194,57.0,Lightly Active,Weight Loss,Hypertension,15.15,1618.36,2225.25,DASH Diet
+18.0,Male,178,113.0,Sedentary,Maintain Weight,None,35.66,2354.26,2825.11,Calorie Deficit Diet
+61.0,Female,169,69.0,Lightly Active,Weight Gain,Hypertension,24.16,1345.07,1849.47,DASH Diet
+22.0,Male,176,64.0,Very Active,Weight Loss,High Cholesterol,20.66,1665.5,2872.99,Mediterranean Diet
+47.0,Female,167,110.0,Sedentary,Weight Gain,Hypertension,39.44,1778.62,2134.34,DASH Diet
+,Male,153,118.0,Very Active,Weight Loss,Obesity,50.41,2136.64,3685.7,Calorie Deficit Diet
+34.0,Female,150,89.0,Lightly Active,Maintain Weight,Obesity,39.56,1588.06,2183.58,Calorie Deficit Diet
+65.0,Female,150,91.0,,Weight Gain,Obesity,40.44,1472.32,2282.1,Calorie Deficit Diet
+,Female,175,107.0,Moderately Active,Weight Gain,Diabetes,34.94,1702.05,2638.18,Low Carb Diet
+40.0,Female,194,99.0,Lightly Active,Weight Loss,Obesity,26.3,1790.86,2462.43,Calorie Deficit Diet
+32.0,Female,169,119.0,Lightly Active,Weight Loss,Obesity,41.67,1932.99,2657.86,Calorie Deficit Diet
+54.0,Female,172,63.0,Lightly Active,Weight Gain,Diabetes,21.3,1329.19,1827.64,Low Carb Diet
+38.0,Male,159,79.0,Sedentary,Weight Loss,Obesity,31.25,1694.04,2032.85,Calorie Deficit Diet
+31.0,Female,160,97.0,Very Active,Weight Gain,High Cholesterol,37.89,1706.0,2942.85,Mediterranean Diet
+19.0,Male,190,70.0,Very Active,Weight Loss,Obesity,19.39,1830.1,3156.92,Calorie Deficit Diet
+28.0,Male,190,58.0,Very Active,Maintain Weight,Obesity,16.07,1618.24,2791.47,Calorie Deficit Diet
+68.0,Female,154,89.0,Lightly Active,Weight Loss,Diabetes,37.53,1453.23,1998.19,Low Carb Diet
+56.0,Male,150,88.0,Very Active,Maintain Weight,High Cholesterol,39.11,1669.24,2879.43,Mediterranean Diet
+55.0,Female,166,109.0,Lightly Active,Weight Loss,Hypertension,39.56,1731.63,2381.0,DASH Diet
+51.0,Male,171,95.0,Sedentary,Weight Loss,None,32.49,1892.18,2270.61,Calorie Deficit Diet
+55.0,Female,183,87.0,Moderately Active,Weight Gain,High Cholesterol,25.98,1580.87,2450.34,Mediterranean Diet
+67.0,Male,194,67.0,Lightly Active,Weight Loss,Hypertension,17.8,1536.61,2112.84,DASH Diet
+51.0,Female,190,100.0,Lightly Active,Weight Loss,High Cholesterol,27.7,1740.08,2392.61,Mediterranean Diet
+35.0,Female,178,63.0,Moderately Active,Maintain Weight,Hypertension,19.88,1430.05,2216.57,DASH Diet
+47.0,Female,153,99.0,Moderately Active,Weight Loss,Hypertension,42.29,1633.53,2531.97,DASH Diet
+32.0,Female,154,104.0,Sedentary,Weight Gain,High Cholesterol,43.85,1747.81,2097.38,Mediterranean Diet
+44.0,Male,160,103.0,Very Active,Maintain Weight,Diabetes,40.23,1986.31,3426.38,Low Carb Diet
+68.0,Female,170,77.0,,Weight Gain,High Cholesterol,26.64,1391.83,1913.77,Mediterranean Diet
+51.0,Male,184,63.0,Very Active,Weight Gain,High Cholesterol,18.61,1525.86,2632.11,Mediterranean Diet
+69.0,Male,161,72.0,,Weight Gain,Hypertension,27.78,1433.87,1971.57,DASH Diet
+55.0,Male,175,96.0,Sedentary,Weight Gain,None,31.35,1902.06,2282.48,Calorie Deficit Diet
+50.0,Female,168,93.0,Moderately Active,Maintain Weight,Hypertension,32.95,1611.53,2497.87,DASH Diet
+41.0,Male,194,81.0,Sedentary,Weight Loss,Obesity,21.52,1871.77,2246.12,Calorie Deficit Diet
+32.0,Male,156,70.0,Moderately Active,Weight Gain,High Cholesterol,28.76,1593.13,2469.35,Mediterranean Diet
+47.0,Male,156,,Very Active,Maintain Weight,High Cholesterol,34.52,1695.54,2924.8,Mediterranean Diet
+59.0,Female,175,82.0,Very Active,Weight Gain,Diabetes,26.78,1492.53,2574.61,Low Carb Diet
+68.0,Female,189,98.0,Sedentary,Weight Loss,Hypertension,27.43,1644.88,1973.86,DASH Diet
+34.0,Male,154,66.0,Moderately Active,Maintain Weight,Diabetes,27.83,1518.59,2353.82,Low Carb Diet
+22.0,Female,170,60.0,Sedentary,Maintain Weight,High Cholesterol,20.76,1433.81,1720.58,Mediterranean Diet
+46.0,Female,163,72.0,Moderately Active,Weight Loss,Hypertension,27.1,1419.17,2199.72,DASH Diet
+21.0,Male,153,79.0,Moderately Active,Maintain Weight,Hypertension,33.75,1761.76,2730.72,DASH Diet
+27.0,Male,172,104.0,Very Active,Weight Loss,Obesity,35.15,2153.8,3715.3,Calorie Deficit Diet
+34.0,Female,191,89.0,Very Active,Maintain Weight,Obesity,24.4,1715.07,2958.5,Balanced Diet
+27.0,Male,169,90.0,Moderately Active,Maintain Weight,None,31.51,1951.84,3025.36,Calorie Deficit Diet
+34.0,Female,164,116.0,Moderately Active,Weight Loss,Obesity,43.13,1881.1,2915.7,Calorie Deficit Diet
+37.0,Female,194,99.0,Moderately Active,Weight Loss,Hypertension,26.3,1803.85,2795.96,DASH Diet
+41.0,Female,178,70.0,Very Active,Maintain Weight,Obesity,22.09,1468.8,2533.67,Balanced Diet
+22.0,Female,157,69.0,Very Active,Maintain Weight,None,27.99,1476.76,2547.41,High Protein Diet
+51.0,Female,190,109.0,Lightly Active,Weight Loss,High Cholesterol,30.19,1823.31,2507.05,Mediterranean Diet
+23.0,Female,168,50.0,Moderately Active,Weight Loss,Obesity,17.72,1330.82,2062.77,Calorie Deficit Diet
+19.0,Male,188,67.0,Lightly Active,Maintain Weight,Hypertension,18.96,1780.31,2447.93,DASH Diet
+30.0,Male,177,108.0,Moderately Active,Maintain Weight,High Cholesterol,34.47,2214.35,3432.24,Mediterranean Diet
+60.0,Female,176,,Very Active,Maintain Weight,Hypertension,28.09,1537.53,2652.24,DASH Diet
+60.0,Female,153,67.0,Lightly Active,Weight Loss,High Cholesterol,28.62,1281.34,1761.84,Mediterranean Diet
+65.0,Female,164,74.0,Lightly Active,Maintain Weight,Hypertension,27.51,1358.49,1867.93,DASH Diet
+28.0,Male,184,62.0,Sedentary,Weight Gain,Obesity,18.31,1643.04,1971.64,High Protein Diet
+,Female,186,65.0,Moderately Active,Weight Loss,Obesity,18.79,1330.44,2062.18,Calorie Deficit Diet
+64.0,Male,150,,Very Active,Maintain Weight,None,44.89,1797.98,3101.52,Calorie Deficit Diet
+40.0,Female,152,67.0,Sedentary,Weight Loss,High Cholesterol,29.0,1364.84,1637.81,Mediterranean Diet
+33.0,Female,173,89.0,Sedentary,Weight Gain,None,29.74,1663.64,1996.37,Balanced Diet
+48.0,Male,176,88.0,Moderately Active,Weight Loss,Diabetes,28.41,1839.43,2851.11,Low Carb Diet
+28.0,Male,189,91.0,Sedentary,Maintain Weight,Obesity,25.48,2055.54,2466.65,Calorie Deficit Diet
+33.0,Female,185,84.0,Moderately Active,Weight Gain,High Cholesterol,24.54,1654.58,2564.6,Mediterranean Diet
+25.0,Female,183,95.0,Sedentary,Weight Gain,None,28.37,1784.74,2141.69,Balanced Diet
+21.0,Female,178,86.0,Moderately Active,Maintain Weight,None,27.14,1703.35,2640.19,Balanced Diet
+57.0,Male,173,51.0,Very Active,Maintain Weight,Diabetes,17.04,1278.25,2204.98,Low Carb Diet
+21.0,Male,173,,Moderately Active,Maintain Weight,None,31.41,2058.69,3190.97,Calorie Deficit Diet
+42.0,Male,191,92.0,Moderately Active,Weight Loss,Hypertension,25.22,1999.06,3098.54,DASH Diet
+20.0,Male,153,50.0,Lightly Active,Weight Loss,Obesity,21.36,1378.92,1896.01,Calorie Deficit Diet
+49.0,Male,152,53.0,Very Active,Weight Loss,None,22.94,1249.68,2155.69,High Protein Diet
+20.0,Male,183,101.0,Very Active,Maintain Weight,None,30.16,2206.14,3805.58,Calorie Deficit Diet
+44.0,Female,172,,Very Active,Maintain Weight,Diabetes,25.35,1483.45,2558.96,Low Carb Diet
+46.0,Female,172,65.0,Sedentary,Weight Loss,Hypertension,21.97,1382.32,1658.79,DASH Diet
+49.0,Male,194,84.0,Lightly Active,Weight Gain,None,22.32,1866.54,2566.5,Balanced Diet
+67.0,Female,154,89.0,Very Active,Weight Loss,Obesity,37.53,1457.56,2514.29,Calorie Deficit Diet
+68.0,Female,180,93.0,Sedentary,Weight Gain,Obesity,28.7,1570.76,1884.92,Calorie Deficit Diet
+36.0,Male,190,64.0,Sedentary,Maintain Weight,None,17.73,1653.21,1983.85,Balanced Diet
+38.0,Female,155,61.0,Sedentary,Maintain Weight,Hypertension,25.39,1327.31,1592.77,DASH Diet
+22.0,Male,186,72.0,Lightly Active,Weight Loss,Obesity,20.81,1820.67,2503.42,Calorie Deficit Diet
+35.0,Male,159,85.0,Sedentary,Weight Loss,Obesity,33.62,1791.45,2149.74,Calorie Deficit Diet
+45.0,Female,189,110.0,Lightly Active,Maintain Weight,Hypertension,30.79,1855.44,2551.22,DASH Diet
+59.0,Male,156,69.0,Moderately Active,Weight Loss,Hypertension,28.35,1426.46,2211.01,DASH Diet
+39.0,Male,188,102.0,Sedentary,Maintain Weight,None,28.86,2135.67,2562.8,Balanced Diet
+38.0,Male,187,85.0,Very Active,Maintain Weight,High Cholesterol,24.31,1908.79,3292.67,Mediterranean Diet
+23.0,Male,170,50.0,Sedentary,Weight Gain,Diabetes,17.3,1443.47,1732.17,Low Carb Diet
+18.0,Male,169,119.0,Moderately Active,Weight Loss,High Cholesterol,41.67,2391.45,3706.75,Mediterranean Diet
+22.0,Male,152,82.0,Moderately Active,Maintain Weight,High Cholesterol,35.49,1791.47,2776.78,Mediterranean Diet
+58.0,Male,171,50.0,,Weight Loss,Obesity,17.1,1249.57,1499.49,Calorie Deficit Diet
+29.0,Male,153,89.0,Moderately Active,Weight Gain,Hypertension,38.02,1850.31,2867.98,DASH Diet
+43.0,Female,177,119.0,Lightly Active,Weight Gain,Obesity,37.98,1910.14,2626.45,Calorie Deficit Diet
+63.0,Female,161,58.0,Lightly Active,Weight Loss,Diabetes,22.38,1209.91,1663.62,Low Carb Diet
+51.0,Female,187,,Sedentary,Weight Loss,None,31.46,1823.26,2187.91,Calorie Deficit Diet
+,Male,185,84.0,Lightly Active,Maintain Weight,Diabetes,24.54,1726.84,2374.41,Low Carb Diet
+31.0,Male,190,47.0,Lightly Active,Weight Gain,Obesity,13.02,1453.84,1999.04,High Protein Diet
+,Female,154,68.0,Very Active,Weight Gain,Obesity,28.67,1367.29,2358.58,Calorie Deficit Diet
+62.0,Female,162,63.0,Sedentary,Weight Gain,Obesity,24.01,1263.57,1516.28,Calorie Deficit Diet
+44.0,Female,172,62.0,Moderately Active,Weight Loss,Obesity,20.96,1363.24,2113.03,Calorie Deficit Diet
+26.0,Male,179,108.0,Sedentary,Maintain Weight,High Cholesterol,33.71,2246.66,2695.99,Mediterranean Diet
+43.0,Female,186,79.0,Lightly Active,Weight Loss,None,22.84,1568.14,2156.2,Balanced Diet
+64.0,Female,174,106.0,,Weight Loss,High Cholesterol,35.01,1689.71,2914.74,Mediterranean Diet
+39.0,Male,176,45.0,Sedentary,Weight Loss,Obesity,14.53,1314.45,1577.34,Calorie Deficit Diet
+64.0,Female,163,69.0,Sedentary,Maintain Weight,Hypertension,25.97,1313.49,1576.19,DASH Diet
+47.0,Male,185,89.0,Lightly Active,Weight Loss,High Cholesterol,26.0,1901.69,2614.83,Mediterranean Diet
+60.0,Male,188,93.0,Lightly Active,Weight Gain,Obesity,26.31,1895.88,2606.83,Calorie Deficit Diet
+65.0,Male,165,60.0,Sedentary,Weight Gain,Obesity,22.04,1315.01,1578.01,Calorie Deficit Diet
+34.0,Female,171,63.0,Lightly Active,Weight Gain,None,21.55,1412.69,1942.45,Balanced Diet
+43.0,Female,170,67.0,Lightly Active,Maintain Weight,Diabetes,23.18,1407.61,1935.47,Low Carb Diet
+53.0,Male,170,69.0,Lightly Active,Weight Loss,High Cholesterol,23.88,1527.7,2100.59,Mediterranean Diet
+18.0,Female,157,60.0,,Maintain Weight,High Cholesterol,24.34,1410.86,1939.93,Mediterranean Diet
+25.0,Female,165,98.0,Lightly Active,Weight Loss,High Cholesterol,36.0,1756.72,2415.49,Mediterranean Diet
+66.0,Female,180,117.0,Very Active,Weight Gain,Obesity,36.11,1801.35,3107.33,Calorie Deficit Diet
+52.0,Female,191,45.0,Lightly Active,Weight Loss,None,12.34,1230.27,1691.62,Balanced Diet
+69.0,Male,159,86.0,Moderately Active,Weight Loss,Obesity,34.02,1611.83,2498.34,Calorie Deficit Diet
+32.0,Female,181,63.0,Sedentary,Weight Loss,Obesity,19.23,1452.33,1742.8,Calorie Deficit Diet
+64.0,Male,183,78.0,Very Active,Maintain Weight,Hypertension,23.29,1648.22,2843.17,DASH Diet
+39.0,Male,158,99.0,Very Active,Weight Loss,None,39.66,1951.5,3366.34,Calorie Deficit Diet
+31.0,Female,166,62.0,Lightly Active,Weight Loss,High Cholesterol,22.5,1400.94,1926.3,Mediterranean Diet
+43.0,Male,160,78.0,,Weight Loss,Diabetes,30.47,1657.06,1988.47,Low Carb Diet
+45.0,Female,181,89.0,Moderately Active,Maintain Weight,High Cholesterol,27.17,1636.46,2536.52,Mediterranean Diet
+40.0,Female,159,50.0,Lightly Active,Maintain Weight,Obesity,19.78,1229.32,1690.32,Balanced Diet
+31.0,Male,171,65.0,Sedentary,Maintain Weight,None,22.23,1603.81,1924.57,Balanced Diet
+41.0,Male,166,114.0,Lightly Active,Weight Loss,None,41.37,2179.5,2996.81,Calorie Deficit Diet
+19.0,Male,153,92.0,Lightly Active,Weight Gain,None,39.3,1947.27,2677.5,Calorie Deficit Diet
+,Male,174,83.0,Lightly Active,Weight Gain,Hypertension,27.41,1683.37,2314.63,DASH Diet
+,Female,170,75.0,Lightly Active,Weight Gain,High Cholesterol,25.95,1481.59,2037.18,Mediterranean Diet
+,Female,186,54.0,Lightly Active,Weight Loss,Hypertension,15.61,1388.93,1909.78,DASH Diet
+68.0,Female,187,74.0,Lightly Active,Weight Gain,Diabetes,21.16,1416.76,1948.04,Low Carb Diet
+24.0,Male,150,,Lightly Active,Weight Gain,Obesity,27.56,1502.58,2066.04,Calorie Deficit Diet
+20.0,Male,174,104.0,Moderately Active,Weight Gain,Hypertension,34.35,2203.14,3414.86,DASH Diet
+64.0,Male,185,117.0,Very Active,Weight Loss,Hypertension,34.19,2180.3,3761.01,DASH Diet
+40.0,Female,166,59.0,Moderately Active,Weight Gain,Obesity,21.41,1334.23,2068.06,Calorie Deficit Diet
+63.0,Male,190,48.0,Lightly Active,Weight Gain,None,13.3,1285.58,1767.67,High Protein Diet
+60.0,Female,173,107.0,,Weight Loss,Obesity,35.75,1713.18,2355.62,Calorie Deficit Diet
+64.0,Male,151,,Moderately Active,Maintain Weight,High Cholesterol,36.84,1575.03,2441.3,Mediterranean Diet
+62.0,Female,189,53.0,Moderately Active,Weight Gain,Obesity,14.84,1254.75,1944.86,High Protein Diet
+35.0,Female,164,53.0,Very Active,Maintain Weight,None,19.71,1294.21,2232.51,Balanced Diet
+55.0,Male,181,70.0,,Weight Gain,Obesity,21.37,1582.54,2452.93,Calorie Deficit Diet
+52.0,Male,188,48.0,Very Active,Weight Loss,Hypertension,13.58,1338.43,2308.78,DASH Diet
+68.0,Female,155,60.0,Lightly Active,Maintain Weight,Diabetes,24.97,1188.16,1633.72,Low Carb Diet
+32.0,Female,150,59.0,Sedentary,Maintain Weight,Hypertension,26.22,1319.31,1583.17,DASH Diet
+42.0,Male,172,,Sedentary,Maintain Weight,Diabetes,32.45,1961.47,2353.76,Low Carb Diet
+54.0,Male,188,113.0,Sedentary,Maintain Weight,Obesity,31.97,2197.88,2637.45,Calorie Deficit Diet
+45.0,Female,166,49.0,Sedentary,Weight Gain,High Cholesterol,17.78,1220.11,1464.14,Mediterranean Diet
+27.0,Male,183,64.0,Lightly Active,Weight Gain,Obesity,19.11,1670.71,2297.22,Calorie Deficit Diet
+56.0,Female,190,62.0,Sedentary,Maintain Weight,None,17.17,1367.05,1640.46,Balanced Diet
+34.0,Female,178,46.0,Moderately Active,Weight Gain,Obesity,14.52,1277.18,1979.63,High Protein Diet
+56.0,Male,158,57.0,Moderately Active,Maintain Weight,Diabetes,22.83,1292.32,2003.1,Low Carb Diet
+39.0,Male,162,,Sedentary,Maintain Weight,Hypertension,18.29,1287.45,1544.94,DASH Diet
+43.0,Male,155,86.0,Moderately Active,Weight Loss,High Cholesterol,35.8,1740.24,2697.37,Mediterranean Diet
+61.0,Male,155,118.0,Very Active,Maintain Weight,Obesity,49.12,2066.76,3565.15,Calorie Deficit Diet
+42.0,Male,169,105.0,Lightly Active,Weight Gain,Obesity,36.76,2067.64,2843.01,Calorie Deficit Diet
+,Female,152,52.0,Sedentary,Maintain Weight,Hypertension,22.51,1252.11,1502.54,DASH Diet
+30.0,Female,166,111.0,Sedentary,Weight Loss,High Cholesterol,40.28,1858.38,2230.05,Mediterranean Diet
+37.0,Male,161,107.0,Lightly Active,Weight Gain,Obesity,41.28,2084.43,2866.09,Calorie Deficit Diet
+42.0,Male,194,53.0,Moderately Active,Weight Loss,Obesity,14.08,1490.98,2311.01,Calorie Deficit Diet
+21.0,Male,150,55.0,,Weight Loss,Diabetes,24.44,1425.83,1960.52,Low Carb Diet
+27.0,Female,166,86.0,Lightly Active,Maintain Weight,Diabetes,31.21,1640.19,2255.27,Low Carb Diet
+20.0,Male,152,57.0,Moderately Active,Weight Loss,None,24.67,1467.9,2275.24,Balanced Diet
+58.0,Male,175,80.0,Lightly Active,Weight Loss,Hypertension,26.12,1670.68,2297.19,DASH Diet
+62.0,Female,164,57.0,Moderately Active,Weight Gain,High Cholesterol,21.19,1214.28,1882.14,Mediterranean Diet
+35.0,Female,185,56.0,Moderately Active,Weight Loss,Obesity,16.36,1387.0,2149.86,Calorie Deficit Diet
+64.0,Male,181,81.0,Lightly Active,Maintain Weight,Obesity,24.72,1678.81,2308.36,Balanced Diet
+53.0,Male,181,118.0,Very Active,Maintain Weight,None,36.02,2236.95,3858.73,Calorie Deficit Diet
+64.0,Male,153,117.0,Moderately Active,Maintain Weight,Obesity,49.98,2026.73,3141.43,Calorie Deficit Diet
+39.0,Female,167,96.0,Lightly Active,Weight Loss,Hypertension,34.42,1683.8,2315.23,DASH Diet
+,Male,168,,Moderately Active,Weight Gain,None,40.75,2145.72,3325.87,Calorie Deficit Diet
+64.0,Male,192,46.0,Very Active,Maintain Weight,Hypertension,12.48,1262.7,2178.16,DASH Diet
+25.0,Male,184,100.0,Very Active,Weight Loss,None,29.54,2169.15,3741.79,Calorie Deficit Diet
+57.0,Female,189,104.0,Sedentary,Maintain Weight,Obesity,29.11,1747.99,2097.59,Calorie Deficit Diet
+66.0,Female,163,67.0,Moderately Active,Maintain Weight,None,25.22,1286.34,1993.82,Balanced Diet
+61.0,Male,182,84.0,Moderately Active,Weight Gain,Diabetes,25.36,1740.83,2698.29,Low Carb Diet
+36.0,Male,163,108.0,Lightly Active,Maintain Weight,High Cholesterol,40.65,2113.1,2905.52,Mediterranean Diet
+59.0,Female,183,67.0,Moderately Active,Weight Gain,Obesity,20.01,1378.61,2136.84,Calorie Deficit Diet
+58.0,Female,153,73.0,Sedentary,Weight Loss,High Cholesterol,31.18,1345.48,1614.57,Mediterranean Diet
+54.0,Female,173,95.0,Very Active,Maintain Weight,Obesity,31.74,1628.19,2808.63,Calorie Deficit Diet
+23.0,Female,178,113.0,Very Active,Weight Loss,High Cholesterol,35.66,1944.36,3354.02,Mediterranean Diet
+69.0,Female,168,75.0,,Weight Loss,Diabetes,26.57,1362.81,1635.37,Low Carb Diet
+43.0,Female,155,94.0,,Weight Loss,High Cholesterol,39.13,1610.81,2496.76,Mediterranean Diet
+51.0,Female,182,64.0,Moderately Active,Maintain Weight,None,19.32,1382.41,2142.73,Balanced Diet
+62.0,Female,189,99.0,Sedentary,Weight Gain,High Cholesterol,27.71,1680.11,2016.13,Mediterranean Diet
+23.0,Female,168,46.0,Lightly Active,Maintain Weight,Obesity,16.3,1293.83,1779.01,Calorie Deficit Diet
+54.0,Male,150,69.0,Very Active,Weight Loss,Hypertension,30.67,1426.05,2459.93,DASH Diet
+50.0,Male,154,57.0,Sedentary,Weight Gain,High Cholesterol,24.03,1307.19,1568.62,Mediterranean Diet
+39.0,Male,176,114.0,Sedentary,Weight Loss,High Cholesterol,36.8,2238.84,2686.61,Mediterranean Diet
+38.0,Female,165,111.0,Moderately Active,Weight Gain,High Cholesterol,40.77,1820.64,2821.99,Mediterranean Diet
+23.0,Male,155,102.0,Very Active,Maintain Weight,Obesity,42.46,2068.13,3567.52,Calorie Deficit Diet
+23.0,Female,189,119.0,Moderately Active,Weight Gain,High Cholesterol,33.31,2033.92,3152.57,Mediterranean Diet
+65.0,Female,162,108.0,Sedentary,Maintain Weight,Obesity,41.15,1666.7,2000.03,Calorie Deficit Diet
+21.0,Male,184,113.0,Lightly Active,Weight Loss,Obesity,33.38,2366.02,3253.28,Calorie Deficit Diet
+47.0,Female,168,103.0,,Weight Gain,Hypertension,36.49,1716.99,2961.8,DASH Diet
+28.0,Male,161,104.0,Sedentary,Weight Loss,None,40.12,2095.33,2514.4,Calorie Deficit Diet
+47.0,Male,165,106.0,Sedentary,Weight Gain,Obesity,38.93,2033.46,2440.15,Calorie Deficit Diet
+48.0,Male,192,60.0,Lightly Active,Maintain Weight,Diabetes,16.28,1541.09,2119.0,Low Carb Diet
+41.0,Female,159,112.0,Sedentary,Weight Gain,High Cholesterol,44.3,1798.31,2157.97,Mediterranean Diet
+26.0,Male,174,59.0,Sedentary,Weight Gain,Diabetes,19.49,1566.21,1879.45,Low Carb Diet
+20.0,Female,169,99.0,Very Active,Maintain Weight,High Cholesterol,34.66,1800.01,3105.01,Mediterranean Diet
+68.0,Male,180,79.0,Very Active,Maintain Weight,Hypertension,24.38,1624.51,2802.28,DASH Diet
+,Male,153,,Very Active,Maintain Weight,Obesity,42.29,1876.42,3236.82,Calorie Deficit Diet
+57.0,Male,193,58.0,Moderately Active,Weight Gain,None,15.57,1468.01,2275.41,High Protein Diet
+54.0,Female,172,93.0,Lightly Active,Weight Loss,Obesity,31.44,1606.6,2209.08,Calorie Deficit Diet
+53.0,Female,151,51.0,Very Active,Weight Gain,High Cholesterol,22.37,1157.5,1996.68,Mediterranean Diet
+41.0,Female,171,74.0,Moderately Active,Weight Gain,None,25.31,1484.1,2300.35,Balanced Diet
+,Male,186,93.0,Moderately Active,Weight Loss,Obesity,26.88,1954.4,3029.32,Calorie Deficit Diet
+23.0,Male,157,,Lightly Active,Maintain Weight,None,24.34,1515.05,2083.2,Balanced Diet
+19.0,Female,156,95.0,Lightly Active,Weight Gain,High Cholesterol,39.04,1727.08,2374.73,Mediterranean Diet
+37.0,Female,163,116.0,Sedentary,Weight Loss,Hypertension,43.66,1865.01,2238.01,DASH Diet
+45.0,Female,152,86.0,Moderately Active,Maintain Weight,Hypertension,37.22,1518.88,2354.27,DASH Diet
+28.0,Female,165,61.0,Very Active,Maintain Weight,Obesity,22.41,1401.59,2417.74,Balanced Diet
+21.0,Female,168,107.0,Lightly Active,Weight Gain,Diabetes,37.91,1866.56,2566.51,Low Carb Diet
+32.0,Female,167,89.0,Moderately Active,Maintain Weight,High Cholesterol,31.91,1649.38,2556.54,Mediterranean Diet
+23.0,Male,165,51.0,,Maintain Weight,Obesity,18.73,1432.87,2471.71,Balanced Diet
+66.0,Female,157,71.0,Moderately Active,Weight Loss,Obesity,28.8,1304.74,2022.34,Calorie Deficit Diet
+47.0,Male,182,54.0,Lightly Active,Weight Loss,Hypertension,16.3,1418.4,1950.3,DASH Diet
+55.0,Male,161,78.0,Sedentary,Maintain Weight,None,30.09,1593.73,1912.48,Calorie Deficit Diet
+68.0,Female,160,80.0,Moderately Active,Weight Loss,High Cholesterol,31.25,1388.59,2152.32,Mediterranean Diet
+19.0,Female,154,,Very Active,Maintain Weight,None,29.09,1480.46,2553.79,High Protein Diet
+32.0,Male,176,50.0,Lightly Active,Weight Gain,High Cholesterol,16.14,1421.17,1954.11,Mediterranean Diet
+28.0,Female,161,68.0,Sedentary,Weight Loss,Diabetes,26.23,1453.93,1744.71,Low Carb Diet
+25.0,Female,166,62.0,Very Active,Maintain Weight,Hypertension,22.5,1426.92,2461.45,DASH Diet
+43.0,Male,155,50.0,Very Active,Maintain Weight,Diabetes,20.81,1257.95,2169.96,Low Carb Diet
+68.0,Male,182,73.0,Very Active,Weight Loss,Obesity,22.04,1553.73,2680.18,Calorie Deficit Diet
+62.0,Male,154,69.0,Moderately Active,Weight Loss,Hypertension,29.09,1399.83,2169.73,DASH Diet
+61.0,Female,177,99.0,Lightly Active,Weight Gain,Obesity,31.6,1647.26,2264.99,Calorie Deficit Diet
+22.0,Male,163,90.0,Very Active,Maintain Weight,Diabetes,33.87,1951.44,3366.23,Low Carb Diet
+23.0,Female,154,68.0,Moderately Active,Weight Gain,High Cholesterol,28.67,1453.89,2253.53,Mediterranean Diet
+,Male,182,119.0,Lightly Active,Weight Gain,Obesity,35.93,2311.91,3178.88,Calorie Deficit Diet
+21.0,Male,190,70.0,Lightly Active,Weight Gain,None,19.39,1818.74,2500.77,Balanced Diet
+36.0,Male,168,72.0,Moderately Active,Weight Loss,High Cholesterol,25.51,1654.81,2564.95,Mediterranean Diet
+37.0,Female,171,47.0,Moderately Active,Weight Gain,High Cholesterol,16.07,1251.75,1940.21,Mediterranean Diet
+50.0,Female,154,119.0,Very Active,Weight Loss,Diabetes,50.18,1808.58,3119.8,Low Carb Diet
+37.0,Male,151,82.0,Lightly Active,Weight Loss,Diabetes,35.96,1701.52,2339.58,Low Carb Diet
+66.0,Male,179,105.0,Sedentary,Weight Gain,Hypertension,32.77,1979.39,2375.26,DASH Diet
+29.0,Male,188,95.0,Moderately Active,Weight Gain,Hypertension,26.88,2098.66,3252.92,DASH Diet
+64.0,Female,153,,Lightly Active,Maintain Weight,None,39.3,1495.19,2055.89,Calorie Deficit Diet
+18.0,Male,182,65.0,Lightly Active,Weight Gain,High Cholesterol,19.62,1730.4,2379.3,Mediterranean Diet
+43.0,Female,162,98.0,Very Active,Maintain Weight,None,37.34,1669.48,2879.86,Calorie Deficit Diet
+31.0,Male,169,100.0,Sedentary,Weight Gain,None,35.01,2063.11,2475.73,Calorie Deficit Diet
+55.0,Male,156,103.0,Very Active,Weight Gain,Diabetes,42.32,1904.66,3285.54,Low Carb Diet
+54.0,Male,164,116.0,Sedentary,Weight Gain,None,43.13,2122.89,2547.47,Calorie Deficit Diet
+28.0,Male,172,95.0,Sedentary,Weight Gain,None,32.11,2027.55,2433.06,Calorie Deficit Diet
+53.0,Male,163,64.0,Moderately Active,Maintain Weight,Obesity,24.09,1427.13,2212.05,Balanced Diet
+30.0,Male,172,103.0,Lightly Active,Maintain Weight,Hypertension,34.82,2123.37,2919.64,DASH Diet
+60.0,Female,168,115.0,Lightly Active,Weight Gain,Hypertension,40.75,1771.66,2436.04,DASH Diet
+20.0,Male,178,53.0,,Weight Gain,High Cholesterol,16.73,1539.08,2116.24,Mediterranean Diet
+50.0,Female,169,45.0,Sedentary,Maintain Weight,Hypertension,15.76,1170.77,1404.92,DASH Diet
+23.0,Male,178,73.0,Lightly Active,Weight Loss,High Cholesterol,23.04,1789.99,2461.24,Mediterranean Diet
+67.0,Male,173,107.0,Moderately Active,Weight Loss,Obesity,35.75,1971.71,3056.15,Calorie Deficit Diet
+27.0,Female,167,116.0,Sedentary,Weight Loss,Hypertension,41.59,1920.7,2304.84,DASH Diet
+22.0,Male,159,100.0,Sedentary,Maintain Weight,Obesity,39.56,2066.21,2479.45,Calorie Deficit Diet
+40.0,Female,190,112.0,Sedentary,Maintain Weight,Hypertension,31.02,1898.68,2278.41,DASH Diet
+27.0,Female,157,79.0,Sedentary,Weight Loss,Hypertension,32.05,1547.58,1857.1,DASH Diet
+61.0,Male,175,,Moderately Active,Weight Loss,Obesity,15.35,1211.55,1877.9,Calorie Deficit Diet
+19.0,Female,178,51.0,,Weight Gain,None,16.1,1388.36,1909.0,High Protein Diet
+30.0,Female,159,71.0,Moderately Active,Maintain Weight,None,28.08,1466.81,2273.56,Balanced Diet
+57.0,Male,166,45.0,Lightly Active,Maintain Weight,None,16.33,1164.27,1600.87,Balanced Diet
+19.0,Female,151,115.0,Moderately Active,Weight Loss,None,50.44,1896.53,2939.62,Calorie Deficit Diet
+37.0,Male,155,88.0,Very Active,Weight Loss,Hypertension,36.63,1801.09,3106.89,DASH Diet
+18.0,Male,154,85.0,Very Active,Maintain Weight,Diabetes,35.84,1863.97,3215.34,Low Carb Diet
+54.0,Male,177,119.0,Very Active,Weight Gain,Obesity,37.98,2225.47,3838.94,Calorie Deficit Diet
+26.0,Male,190,86.0,Very Active,Weight Loss,Diabetes,23.82,2004.71,3458.13,Low Carb Diet
+34.0,Female,154,77.0,Sedentary,Maintain Weight,Diabetes,32.47,1489.48,1787.38,Low Carb Diet
+26.0,Male,167,94.0,Sedentary,Maintain Weight,High Cholesterol,33.71,2001.51,2401.81,Mediterranean Diet
+28.0,Male,175,107.0,Moderately Active,Weight Gain,None,34.94,2202.71,3414.2,Calorie Deficit Diet
+32.0,Female,169,81.0,Moderately Active,Weight Gain,Hypertension,28.36,1581.6,2451.48,DASH Diet
+41.0,Male,190,103.0,Very Active,Weight Loss,None,28.53,2147.31,3704.1,Calorie Deficit Diet
+55.0,Male,176,,Lightly Active,Weight Loss,None,29.7,1853.28,2548.25,Calorie Deficit Diet
+,Female,161,49.0,Very Active,Weight Loss,Diabetes,18.9,1174.31,2025.69,Low Carb Diet
+,Female,156,92.0,Moderately Active,Maintain Weight,High Cholesterol,37.8,1578.1,2446.05,Mediterranean Diet
+48.0,Female,152,47.0,Very Active,Weight Loss,None,20.34,1145.26,1975.57,High Protein Diet
+66.0,Female,159,91.0,Moderately Active,Maintain Weight,Obesity,36.0,1495.87,2318.6,Calorie Deficit Diet
+22.0,Female,183,106.0,Very Active,Weight Loss,Obesity,31.65,1899.45,3276.55,Calorie Deficit Diet
+61.0,Female,174,58.0,Lightly Active,Weight Gain,None,19.16,1258.84,1730.91,Balanced Diet
+67.0,Female,184,107.0,Very Active,Weight Gain,Diabetes,31.6,1716.94,2961.73,Low Carb Diet
+31.0,Male,165,105.0,Lightly Active,Maintain Weight,Diabetes,38.57,2110.9,2902.48,Low Carb Diet
+28.0,Female,151,75.0,Lightly Active,Weight Gain,Hypertension,32.89,1487.68,2045.55,DASH Diet
+26.0,Female,173,61.0,Moderately Active,Maintain Weight,High Cholesterol,20.38,1435.03,2224.3,Mediterranean Diet
+51.0,Female,159,68.0,,Maintain Weight,Diabetes,26.9,1348.14,1853.69,Low Carb Diet
+29.0,Male,187,67.0,Sedentary,Weight Gain,Hypertension,19.16,1718.74,2062.49,DASH Diet
+52.0,Male,171,94.0,Sedentary,Maintain Weight,Obesity,32.15,1873.11,2247.73,Calorie Deficit Diet
+,Female,175,114.0,Sedentary,Weight Gain,Obesity,37.22,1818.74,2182.49,Calorie Deficit Diet
+,Female,192,71.0,Moderately Active,Weight Loss,Obesity,19.26,1621.01,2512.56,Calorie Deficit Diet
+57.0,Female,188,59.0,Sedentary,Weight Loss,None,16.69,1328.78,1594.54,Balanced Diet
+39.0,Male,176,94.0,Moderately Active,Weight Gain,High Cholesterol,30.35,1970.9,3054.9,Mediterranean Diet
+46.0,Male,178,80.0,Moderately Active,Weight Gain,Hypertension,25.25,1753.2,2717.46,DASH Diet
+25.0,Female,187,52.0,Sedentary,Weight Gain,High Cholesterol,14.87,1399.51,1679.42,Mediterranean Diet
+28.0,Male,169,47.0,Lightly Active,Weight Gain,None,16.46,1370.1,1883.88,High Protein Diet
+58.0,Female,176,106.0,,Weight Loss,Hypertension,34.22,1721.88,2970.25,DASH Diet
+54.0,Male,190,91.0,Moderately Active,Maintain Weight,Hypertension,25.21,1912.74,2964.75,DASH Diet
+31.0,Male,169,105.0,Sedentary,Maintain Weight,Diabetes,36.76,2130.09,2556.11,Low Carb Diet
+47.0,Female,193,76.0,,Weight Loss,High Cholesterol,20.4,1544.77,2394.39,Mediterranean Diet
+52.0,Female,168,57.0,Lightly Active,Maintain Weight,High Cholesterol,20.2,1269.98,1746.22,Mediterranean Diet
+38.0,Female,169,45.0,Lightly Active,Weight Loss,Diabetes,15.76,1222.73,1681.25,Low Carb Diet
+54.0,Female,184,78.0,Sedentary,Maintain Weight,Obesity,23.04,1505.07,1806.09,Balanced Diet
+22.0,Male,151,106.0,Moderately Active,Weight Gain,None,46.49,2108.2,3267.71,Calorie Deficit Diet
+36.0,Male,179,115.0,Very Active,Weight Gain,High Cholesterol,35.89,2283.67,3939.32,Mediterranean Diet
+31.0,Male,183,75.0,Very Active,Weight Gain,Diabetes,22.4,1795.37,3097.01,Low Carb Diet
+43.0,Female,171,108.0,Moderately Active,Weight Loss,Hypertension,36.93,1789.84,2774.25,DASH Diet
+21.0,Male,152,69.0,Moderately Active,Weight Loss,Diabetes,29.86,1622.99,2515.63,Low Carb Diet
+42.0,Female,155,82.0,Moderately Active,Maintain Weight,Obesity,34.13,1504.18,2331.47,Calorie Deficit Diet
+62.0,Male,164,58.0,Sedentary,Maintain Weight,None,21.56,1300.45,1560.54,Balanced Diet
+59.0,Female,176,,,Maintain Weight,Obesity,16.79,1218.21,1675.05,Calorie Deficit Diet
+42.0,Female,159,98.0,Very Active,Weight Loss,Hypertension,38.76,1664.52,2871.3,DASH Diet
+35.0,Male,158,,Sedentary,Maintain Weight,Hypertension,18.43,1264.17,1517.01,DASH Diet
+57.0,Female,182,100.0,Moderately Active,Weight Gain,Hypertension,30.19,1689.32,2618.44,DASH Diet
+25.0,Female,181,105.0,Moderately Active,Maintain Weight,Hypertension,32.05,1871.02,2900.07,DASH Diet
+56.0,Male,155,66.0,Lightly Active,Weight Gain,Diabetes,27.47,1398.5,1922.93,Low Carb Diet
+57.0,Female,190,79.0,Moderately Active,Weight Loss,Hypertension,21.88,1519.92,2355.87,DASH Diet
+31.0,Female,185,60.0,Sedentary,Weight Gain,Hypertension,17.53,1441.31,1729.58,DASH Diet
+,Female,151,94.0,Sedentary,Weight Gain,Diabetes,41.23,1572.44,1886.93,Low Carb Diet
+68.0,Male,178,87.0,Lightly Active,Weight Gain,Hypertension,27.46,1722.09,2367.87,DASH Diet
+55.0,Male,153,61.0,Sedentary,Weight Loss,Obesity,26.06,1327.59,1593.11,Calorie Deficit Diet
+50.0,Female,150,102.0,Very Active,Weight Loss,Obesity,45.33,1638.99,2827.25,Calorie Deficit Diet
+40.0,Male,168,46.0,Sedentary,Weight Loss,High Cholesterol,16.3,1283.78,1540.53,Mediterranean Diet
+32.0,Female,175,48.0,Sedentary,Weight Loss,Obesity,15.67,1295.04,1554.05,Calorie Deficit Diet
+50.0,Female,174,83.0,Sedentary,Maintain Weight,None,27.41,1537.65,1845.18,Balanced Diet
+42.0,Female,159,50.0,Very Active,Weight Loss,None,19.78,1220.66,2105.65,High Protein Diet
+34.0,Female,164,113.0,Moderately Active,Weight Gain,None,42.01,1853.36,2872.7,Calorie Deficit Diet
+50.0,Female,171,113.0,Sedentary,Weight Loss,Diabetes,38.64,1805.76,2166.91,Low Carb Diet
+64.0,Male,170,64.0,Lightly Active,Maintain Weight,Obesity,22.15,1398.27,1922.62,Balanced Diet
+19.0,Female,171,108.0,,Maintain Weight,None,36.93,1893.76,3266.73,Calorie Deficit Diet
+31.0,Male,185,60.0,Lightly Active,Maintain Weight,High Cholesterol,17.53,1604.01,2205.51,Mediterranean Diet
+57.0,Male,183,95.0,Sedentary,Weight Gain,Diabetes,28.37,1915.7,2298.85,Low Carb Diet
+57.0,Female,179,81.0,Lightly Active,Weight Loss,High Cholesterol,25.28,1504.33,2068.46,Mediterranean Diet
+68.0,Female,174,117.0,Sedentary,Weight Loss,Obesity,38.64,1774.1,2128.92,Calorie Deficit Diet
+56.0,Male,194,113.0,Very Active,Weight Loss,Hypertension,30.02,2215.32,3821.42,DASH Diet
+68.0,Male,177,86.0,,Weight Gain,High Cholesterol,27.45,1703.89,2342.85,Mediterranean Diet
+23.0,Male,150,101.0,Lightly Active,Weight Gain,Hypertension,44.89,2030.74,2792.26,DASH Diet
+23.0,Female,194,110.0,Sedentary,Maintain Weight,Diabetes,29.23,1966.18,2359.42,Low Carb Diet
+20.0,Male,153,53.0,Sedentary,Maintain Weight,High Cholesterol,22.64,1419.11,1702.93,Mediterranean Diet
+24.0,Female,156,108.0,Moderately Active,Weight Loss,High Cholesterol,44.38,1825.64,2829.74,Mediterranean Diet
+68.0,Female,158,66.0,Sedentary,Weight Gain,Diabetes,26.44,1252.94,1503.53,Low Carb Diet
+25.0,Female,185,78.0,Sedentary,Weight Gain,Diabetes,22.79,1633.74,1960.49,Low Carb Diet
+59.0,Male,168,99.0,Moderately Active,Weight Loss,None,35.08,1885.95,2923.23,Calorie Deficit Diet
+69.0,Female,150,73.0,Sedentary,Weight Loss,Obesity,32.44,1288.55,1546.26,Calorie Deficit Diet
+32.0,Female,159,82.0,Sedentary,Maintain Weight,High Cholesterol,32.44,1559.87,1871.84,Mediterranean Diet
+64.0,Female,185,62.0,Moderately Active,Maintain Weight,High Cholesterol,18.12,1316.92,2041.22,Mediterranean Diet
+46.0,Female,158,115.0,Very Active,Maintain Weight,Diabetes,46.07,1801.3,3107.25,Low Carb Diet
+50.0,Female,194,109.0,,Weight Loss,Diabetes,28.96,1840.03,3174.05,Low Carb Diet
+69.0,Male,191,45.0,Sedentary,Weight Loss,Obesity,12.34,1216.12,1459.35,Calorie Deficit Diet
+47.0,Female,181,48.0,Sedentary,Maintain Weight,Diabetes,14.65,1248.68,1498.41,Low Carb Diet
+56.0,Female,181,48.0,Moderately Active,Maintain Weight,Hypertension,14.65,1209.71,1875.05,DASH Diet
+44.0,Male,155,71.0,Moderately Active,Weight Gain,Hypertension,29.55,1533.61,2377.09,DASH Diet
+53.0,Female,187,87.0,Very Active,Weight Gain,Hypertension,24.88,1601.92,2763.31,DASH Diet
+46.0,Male,166,103.0,Lightly Active,Maintain Weight,Hypertension,37.38,2003.74,2755.15,DASH Diet
+55.0,Female,159,76.0,Sedentary,Maintain Weight,Obesity,30.06,1404.8,1685.76,Calorie Deficit Diet
+50.0,Male,176,77.0,Lightly Active,Weight Gain,High Cholesterol,24.86,1680.71,2310.97,Mediterranean Diet
+54.0,Male,184,72.0,Lightly Active,Maintain Weight,Hypertension,21.27,1629.4,2240.43,DASH Diet
+,Female,170,99.0,Moderately Active,Weight Gain,Diabetes,34.26,1699.19,2633.74,Low Carb Diet
+50.0,Female,174,104.0,Sedentary,Weight Gain,Hypertension,34.35,1731.83,2078.2,DASH Diet
+21.0,Female,177,114.0,Sedentary,Weight Gain,Obesity,36.39,1959.17,2351.0,Calorie Deficit Diet
+39.0,Male,164,106.0,Moderately Active,Weight Loss,Diabetes,39.41,2074.08,3214.82,Low Carb Diet
+19.0,Male,153,78.0,Lightly Active,Weight Loss,Hypertension,33.32,1759.71,2419.6,DASH Diet
+27.0,Male,178,100.0,Moderately Active,Maintain Weight,High Cholesterol,31.56,2129.0,3299.96,Mediterranean Diet
+22.0,Female,158,57.0,Very Active,Weight Gain,Diabetes,22.83,1368.9,2361.35,Low Carb Diet
+,Male,176,100.0,Sedentary,Weight Loss,Diabetes,32.28,2119.41,2543.29,Low Carb Diet
+50.0,Male,175,62.0,Very Active,Maintain Weight,High Cholesterol,20.24,1474.95,2544.29,Mediterranean Diet
+55.0,Female,168,,Moderately Active,Maintain Weight,Diabetes,34.72,1636.11,2535.98,Low Carb Diet
+30.0,Male,177,87.0,Sedentary,Maintain Weight,Hypertension,27.77,1933.01,2319.62,DASH Diet
+48.0,Male,166,83.0,Very Active,Maintain Weight,Diabetes,30.12,1724.45,2974.68,Low Carb Diet
+64.0,Female,192,105.0,Very Active,Maintain Weight,Hypertension,28.48,1736.22,2994.99,DASH Diet
+53.0,Male,190,86.0,Lightly Active,Weight Gain,High Cholesterol,23.82,1851.43,2545.72,Mediterranean Diet
+62.0,Female,191,62.0,Sedentary,Maintain Weight,None,17.0,1344.16,1613.0,Balanced Diet
+41.0,Female,169,67.0,Very Active,Weight Gain,High Cholesterol,23.46,1413.17,2437.73,Mediterranean Diet
+69.0,Female,194,98.0,Very Active,Weight Loss,Hypertension,26.04,1656.04,2856.67,DASH Diet
+32.0,Female,189,74.0,Lightly Active,Maintain Weight,Obesity,20.72,1578.83,2170.9,Balanced Diet
+46.0,Female,188,102.0,Very Active,Weight Loss,High Cholesterol,28.86,1774.03,3060.2,Mediterranean Diet
+25.0,Male,172,,Very Active,Weight Gain,Obesity,37.86,2272.33,3919.77,Calorie Deficit Diet
+22.0,Male,181,111.0,Very Active,Weight Gain,Obesity,33.88,2319.15,4000.54,Calorie Deficit Diet
+46.0,Female,182,115.0,Lightly Active,Weight Loss,Hypertension,34.72,1875.65,2579.02,DASH Diet
+64.0,Female,154,62.0,Very Active,Maintain Weight,Hypertension,26.14,1220.88,2106.02,DASH Diet
+21.0,Male,192,51.0,Very Active,Maintain Weight,None,13.83,1573.8,2714.8,High Protein Diet
+29.0,Female,183,84.0,Sedentary,Weight Loss,Diabetes,25.08,1665.71,1998.85,Low Carb Diet
+62.0,Female,189,114.0,Sedentary,Weight Loss,High Cholesterol,31.91,1818.81,2182.58,Mediterranean Diet
+19.0,Female,160,109.0,Lightly Active,Weight Loss,Hypertension,42.58,1868.93,2569.77,DASH Diet
+44.0,Male,152,112.0,Moderately Active,Maintain Weight,High Cholesterol,48.48,2068.49,3206.15,Mediterranean Diet
+,Male,182,93.0,Sedentary,Maintain Weight,Obesity,28.08,1935.2,2322.25,Calorie Deficit Diet
+68.0,Female,160,96.0,Lightly Active,Maintain Weight,Diabetes,37.5,1536.54,2112.75,Low Carb Diet
+68.0,Female,165,73.0,Very Active,Weight Loss,None,26.81,1339.35,2310.39,Calorie Deficit Diet
+,Male,167,65.0,Very Active,Maintain Weight,High Cholesterol,23.31,1459.72,2518.02,Mediterranean Diet
+53.0,Male,179,53.0,Lightly Active,Weight Gain,Diabetes,16.54,1356.54,1865.25,Low Carb Diet
+43.0,Female,159,91.0,Very Active,Weight Loss,None,36.0,1595.46,2752.17,Calorie Deficit Diet
+60.0,Female,167,86.0,Very Active,Maintain Weight,High Cholesterol,30.84,1500.4,2588.19,Mediterranean Diet
+44.0,Male,187,95.0,Moderately Active,Weight Loss,Diabetes,27.17,2008.7,3113.49,Low Carb Diet
+22.0,Male,168,100.0,Very Active,Weight Gain,Hypertension,35.43,2109.4,3638.72,DASH Diet
+37.0,Male,185,95.0,Sedentary,Weight Gain,High Cholesterol,27.76,2038.84,2446.61,Mediterranean Diet
+28.0,Female,162,114.0,Very Active,Weight Loss,Diabetes,43.44,1882.39,3247.12,Low Carb Diet
+27.0,Male,152,64.0,Lightly Active,Weight Loss,None,27.7,1521.94,2092.67,Calorie Deficit Diet
+57.0,Female,159,71.0,Moderately Active,Weight Gain,Diabetes,28.08,1349.9,2092.35,Low Carb Diet
+55.0,Male,187,82.0,Very Active,Weight Loss,Hypertension,23.45,1772.09,3056.86,DASH Diet
+23.0,Male,150,116.0,Lightly Active,Weight Gain,High Cholesterol,51.56,2231.69,3068.58,Mediterranean Diet
+25.0,Male,176,109.0,Sedentary,Weight Gain,High Cholesterol,35.19,2251.33,2701.6,Mediterranean Diet
+40.0,Male,157,98.0,Very Active,Maintain Weight,High Cholesterol,39.76,1927.63,3325.16,Mediterranean Diet
+64.0,Female,191,68.0,Moderately Active,Weight Loss,Hypertension,18.64,1390.99,2156.03,DASH Diet
+43.0,Female,166,91.0,Very Active,Weight Loss,None,33.02,1617.15,2789.58,Calorie Deficit Diet
+63.0,Male,158,115.0,Lightly Active,Maintain Weight,High Cholesterol,46.07,2029.61,2790.71,Mediterranean Diet
+60.0,Female,155,107.0,Moderately Active,Weight Gain,None,44.54,1657.41,2568.99,Calorie Deficit Diet
+29.0,Male,192,101.0,Very Active,Weight Loss,Diabetes,27.4,2198.23,3791.95,Low Carb Diet
+43.0,Male,174,99.0,Sedentary,Maintain Weight,None,32.7,2005.58,2406.7,Calorie Deficit Diet
+30.0,Male,188,104.0,Moderately Active,Maintain Weight,None,29.43,2213.55,3431.01,Balanced Diet
+57.0,Male,177,106.0,Sedentary,Weight Loss,High Cholesterol,33.83,2034.28,2441.13,Mediterranean Diet
+,Female,182,74.0,Lightly Active,Maintain Weight,Obesity,22.34,1544.16,2123.22,Balanced Diet
+42.0,Male,186,66.0,Very Active,Weight Gain,Obesity,19.08,1626.74,2806.13,Calorie Deficit Diet
+50.0,Male,158,119.0,Sedentary,Maintain Weight,Hypertension,47.67,2157.0,2588.4,DASH Diet
+64.0,Female,167,73.0,,Weight Gain,Hypertension,26.18,1362.87,1873.95,DASH Diet
+57.0,Male,170,85.0,Very Active,Weight Gain,Obesity,29.41,1719.35,2965.88,Calorie Deficit Diet
+60.0,Male,151,86.0,Lightly Active,Weight Loss,Diabetes,37.72,1624.53,2233.73,Low Carb Diet
+29.0,Male,192,109.0,Sedentary,Maintain Weight,High Cholesterol,29.57,2305.41,2766.49,Mediterranean Diet
+61.0,Female,187,75.0,Lightly Active,Weight Gain,High Cholesterol,21.45,1456.31,2002.43,Mediterranean Diet
+53.0,Male,189,74.0,Moderately Active,Weight Gain,Diabetes,20.72,1685.87,2613.1,Low Carb Diet
+65.0,Female,185,62.0,Very Active,Maintain Weight,Diabetes,18.12,1312.59,2264.21,Low Carb Diet
+21.0,Male,192,61.0,Lightly Active,Weight Gain,Obesity,16.55,1707.77,2348.18,High Protein Diet
+22.0,Male,186,82.0,Sedentary,Maintain Weight,Hypertension,23.7,1954.64,2345.56,DASH Diet
+,Female,164,58.0,Very Active,Weight Loss,Diabetes,21.56,1258.17,2170.34,Low Carb Diet
+25.0,Male,177,100.0,Moderately Active,Weight Gain,Hypertension,31.92,2135.56,3310.12,DASH Diet
+59.0,Male,167,66.0,Very Active,Weight Gain,None,23.67,1439.05,2482.37,High Protein Diet
+66.0,Female,183,111.0,Moderately Active,Maintain Weight,High Cholesterol,33.15,1755.16,2720.5,Mediterranean Diet
+45.0,Female,171,100.0,Very Active,Maintain Weight,Obesity,34.2,1707.2,2944.92,Calorie Deficit Diet
+48.0,Female,160,63.0,Lightly Active,Maintain Weight,High Cholesterol,24.61,1317.99,1812.24,Mediterranean Diet
+26.0,Female,162,101.0,Lightly Active,Maintain Weight,Obesity,38.48,1770.84,2434.9,Calorie Deficit Diet
+68.0,Female,153,88.0,Sedentary,Weight Gain,None,37.59,1440.88,1729.06,Calorie Deficit Diet
+46.0,Male,171,79.0,,Weight Loss,High Cholesterol,27.02,1706.21,2644.63,Mediterranean Diet
+31.0,Female,156,45.0,Sedentary,Weight Loss,None,18.49,1212.77,1455.32,Balanced Diet
+57.0,Male,192,96.0,Lightly Active,Weight Loss,Obesity,26.04,1972.29,2711.9,Calorie Deficit Diet
+58.0,Male,173,114.0,Moderately Active,Weight Loss,Diabetes,38.09,2116.58,3280.7,Low Carb Diet
+39.0,Male,153,81.0,Sedentary,Maintain Weight,High Cholesterol,34.6,1686.36,2023.64,Mediterranean Diet
+,Female,177,109.0,Sedentary,Weight Gain,None,34.79,1882.62,2259.15,Calorie Deficit Diet
+40.0,Female,164,95.0,Sedentary,Weight Gain,High Cholesterol,35.32,1660.93,1993.12,Mediterranean Diet
+18.0,Male,150,45.0,Sedentary,Weight Gain,High Cholesterol,20.0,1308.89,1570.67,Mediterranean Diet
+63.0,Female,152,65.0,,Maintain Weight,High Cholesterol,28.13,1246.75,1496.1,Mediterranean Diet
+54.0,Female,163,97.0,Moderately Active,Weight Gain,Hypertension,36.51,1615.71,2504.34,DASH Diet
+38.0,Female,187,60.0,Sedentary,Maintain Weight,None,17.16,1417.2,1700.64,Balanced Diet
+43.0,Female,150,105.0,Moderately Active,Weight Gain,None,46.67,1697.04,2630.41,Calorie Deficit Diet
+63.0,Male,187,98.0,Sedentary,Weight Loss,High Cholesterol,28.02,1941.03,2329.24,Mediterranean Diet
+53.0,Male,187,84.0,,Maintain Weight,Diabetes,24.02,1810.24,2489.08,Low Carb Diet
+40.0,Female,170,70.0,Lightly Active,Weight Gain,High Cholesterol,24.22,1448.34,1991.47,Mediterranean Diet
+18.0,Male,178,109.0,Sedentary,Weight Loss,Hypertension,34.4,2300.67,2760.81,DASH Diet
+68.0,Female,154,118.0,Very Active,Weight Loss,Obesity,49.76,1721.39,2969.4,Calorie Deficit Diet
+57.0,Female,159,108.0,Lightly Active,Weight Loss,Hypertension,42.72,1692.04,2326.56,DASH Diet
+,Male,177,87.0,Moderately Active,Maintain Weight,Diabetes,27.77,1921.66,2978.57,Low Carb Diet
+38.0,Male,170,61.0,Sedentary,Maintain Weight,High Cholesterol,21.11,1505.68,1806.82,Mediterranean Diet
+64.0,Male,156,103.0,Moderately Active,Weight Gain,None,42.32,1853.57,2873.03,Calorie Deficit Diet
+,Female,152,67.0,Very Active,Weight Loss,High Cholesterol,29.0,1425.46,2458.92,Mediterranean Diet
+26.0,Male,194,51.0,Sedentary,Weight Gain,Diabetes,13.55,1555.01,1866.02,Low Carb Diet
+27.0,Female,169,,Lightly Active,Weight Gain,None,30.81,1667.98,2293.47,Calorie Deficit Diet
+69.0,Male,168,97.0,Moderately Active,Weight Loss,Hypertension,34.37,1802.39,2793.7,DASH Diet
+43.0,Male,184,115.0,,Weight Gain,Obesity,33.97,2267.92,3118.39,Calorie Deficit Diet
+58.0,Female,153,78.0,Lightly Active,Maintain Weight,Obesity,33.32,1391.71,1913.61,Calorie Deficit Diet
+52.0,Female,154,90.0,Sedentary,Weight Gain,High Cholesterol,37.95,1531.76,1838.11,Mediterranean Diet
+69.0,Female,150,112.0,Moderately Active,Weight Loss,Hypertension,49.78,1649.19,2556.24,DASH Diet
+42.0,Female,153,60.0,Very Active,Maintain Weight,Diabetes,25.63,1294.55,2233.09,Low Carb Diet
+43.0,Female,161,115.0,Lightly Active,Maintain Weight,Obesity,44.37,1823.59,2507.43,Calorie Deficit Diet
+28.0,Female,176,63.0,Sedentary,Weight Gain,Hypertension,20.34,1454.16,1744.99,DASH Diet
+55.0,Female,191,46.0,Sedentary,Weight Gain,High Cholesterol,12.61,1226.52,1471.83,Mediterranean Diet
+19.0,Female,172,54.0,Very Active,Maintain Weight,None,18.25,1397.52,2410.72,High Protein Diet
+24.0,Male,174,94.0,Sedentary,Weight Gain,High Cholesterol,31.05,2046.46,2455.75,Mediterranean Diet
+35.0,Female,170,56.0,Lightly Active,Weight Loss,High Cholesterol,19.38,1340.54,1843.24,Mediterranean Diet
+44.0,Female,173,114.0,Sedentary,Weight Gain,Hypertension,38.09,1847.18,2216.62,DASH Diet
+51.0,Male,174,66.0,Moderately Active,Weight Gain,Obesity,21.8,1518.06,2353.0,Calorie Deficit Diet
+44.0,Female,194,76.0,,Maintain Weight,Hypertension,20.19,1560.86,2419.33,DASH Diet
+34.0,Male,181,45.0,Lightly Active,Weight Gain,None,13.74,1366.83,1879.39,High Protein Diet
+60.0,Male,181,98.0,Moderately Active,Weight Gain,Hypertension,29.91,1929.27,2990.36,DASH Diet
+61.0,Female,154,102.0,Very Active,Weight Gain,Diabetes,43.01,1603.75,2766.47,Low Carb Diet
+68.0,Male,185,114.0,Sedentary,Weight Loss,High Cholesterol,33.31,2117.4,2540.88,Mediterranean Diet
+41.0,Female,191,62.0,Lightly Active,Weight Gain,Obesity,17.0,1435.1,1973.26,High Protein Diet
+42.0,Male,191,50.0,Very Active,Weight Loss,None,13.71,1436.39,2477.77,High Protein Diet
+24.0,Male,188,89.0,Sedentary,Weight Loss,High Cholesterol,25.18,2046.66,2455.99,Mediterranean Diet
+69.0,Male,165,67.0,Very Active,Weight Loss,Hypertension,24.61,1386.08,2390.99,DASH Diet
+23.0,Female,182,67.0,Lightly Active,Weight Loss,Diabetes,20.23,1531.39,2105.66,Low Carb Diet
+41.0,Female,170,70.0,Lightly Active,Maintain Weight,Hypertension,24.22,1444.01,1985.52,DASH Diet
+50.0,Male,158,,Very Active,Weight Loss,High Cholesterol,20.43,1246.0,2149.35,Mediterranean Diet
+66.0,Male,155,88.0,Sedentary,Weight Gain,None,36.63,1636.46,1963.75,Calorie Deficit Diet
+46.0,Female,194,71.0,Moderately Active,Weight Loss,Obesity,18.86,1505.96,2334.24,Calorie Deficit Diet
+60.0,Female,184,70.0,Moderately Active,Weight Gain,High Cholesterol,20.68,1405.12,2177.93,Mediterranean Diet
+39.0,Male,188,80.0,,Weight Loss,None,22.63,1840.93,3175.61,High Protein Diet
+43.0,Male,171,99.0,,Maintain Weight,High Cholesterol,33.86,1991.18,2737.88,Mediterranean Diet
+45.0,Female,190,108.0,Sedentary,Weight Loss,Diabetes,29.92,1840.04,2208.05,Low Carb Diet
+67.0,Female,154,101.0,Sedentary,Weight Loss,Hypertension,42.59,1568.52,1882.23,DASH Diet
+38.0,Female,191,113.0,Lightly Active,Maintain Weight,Obesity,30.98,1919.68,2639.56,Calorie Deficit Diet
+66.0,Female,172,105.0,Moderately Active,Weight Loss,None,35.49,1665.6,2581.69,Calorie Deficit Diet
+24.0,Female,166,46.0,Sedentary,Weight Gain,Obesity,16.69,1283.3,1539.96,High Protein Diet
+34.0,Male,161,99.0,Very Active,Weight Loss,Obesity,38.19,1994.29,3440.14,Calorie Deficit Diet
+37.0,Female,172,82.0,Moderately Active,Weight Loss,Obesity,27.72,1578.49,2446.66,Calorie Deficit Diet
+58.0,Male,165,73.0,Very Active,Weight Loss,None,26.81,1528.91,2637.37,Calorie Deficit Diet
+66.0,Female,152,70.0,Moderately Active,Maintain Weight,None,30.3,1280.0,1984.0,Calorie Deficit Diet
+37.0,Male,179,79.0,Lightly Active,Weight Loss,Obesity,24.66,1795.7,2469.08,Calorie Deficit Diet
+39.0,Female,171,111.0,Very Active,Weight Loss,Hypertension,37.96,1834.9,3165.2,DASH Diet
+45.0,Female,158,73.0,Very Active,Weight Gain,High Cholesterol,29.24,1417.26,2444.77,Mediterranean Diet
+57.0,Male,178,78.0,Lightly Active,Weight Loss,Obesity,24.62,1663.96,2287.95,Calorie Deficit Diet
+66.0,Male,186,85.0,Very Active,Weight Loss,Diabetes,24.57,1745.04,3010.19,Low Carb Diet
+24.0,Female,172,85.0,Moderately Active,Weight Loss,Obesity,28.73,1662.52,2576.91,Calorie Deficit Diet
+18.0,Female,162,67.0,Sedentary,Weight Loss,None,25.53,1491.08,1789.29,Calorie Deficit Diet
+49.0,Female,181,115.0,Sedentary,Weight Gain,High Cholesterol,35.1,1859.57,2231.48,Mediterranean Diet
+30.0,Female,172,47.0,Lightly Active,Weight Gain,Diabetes,15.89,1285.16,1767.09,Low Carb Diet
+47.0,Female,194,102.0,Moderately Active,Maintain Weight,High Cholesterol,27.1,1788.29,2771.85,Mediterranean Diet
+40.0,Male,166,76.0,Very Active,Weight Loss,High Cholesterol,27.58,1676.09,2891.25,Mediterranean Diet
+68.0,Male,189,75.0,Very Active,Maintain Weight,Diabetes,21.0,1614.11,2784.34,Low Carb Diet
+36.0,Female,170,87.0,Sedentary,Maintain Weight,Obesity,30.1,1622.86,1947.43,Calorie Deficit Diet
+49.0,Male,151,51.0,Very Active,Weight Loss,Obesity,22.37,1218.08,2101.2,Calorie Deficit Diet
+,Male,186,45.0,,Weight Gain,Obesity,13.01,1317.02,1580.43,High Protein Diet
+46.0,Male,155,105.0,Lightly Active,Weight Gain,Hypertension,43.7,1977.75,2719.41,DASH Diet
+66.0,Female,193,58.0,Very Active,Weight Loss,Obesity,15.57,1296.05,2235.69,Calorie Deficit Diet
+62.0,Male,167,96.0,Moderately Active,Weight Loss,Diabetes,34.42,1823.93,2827.1,Low Carb Diet
+46.0,Female,179,50.0,Very Active,Weight Gain,Hypertension,15.61,1265.3,2182.65,DASH Diet
+47.0,Male,171,54.0,Sedentary,Weight Loss,Obesity,18.47,1365.61,1638.73,Calorie Deficit Diet
+33.0,Female,182,115.0,,Weight Loss,Hypertension,34.72,1931.94,2656.42,DASH Diet
+57.0,Male,179,74.0,Sedentary,Weight Loss,Diabetes,23.1,1615.17,1938.21,Low Carb Diet
+36.0,Female,166,65.0,Very Active,Weight Gain,Obesity,23.59,1407.04,2427.14,Calorie Deficit Diet
+35.0,Female,192,104.0,Sedentary,Maintain Weight,None,28.21,1852.55,2223.06,Balanced Diet
+,Male,181,118.0,Sedentary,Maintain Weight,Diabetes,36.02,2435.64,2922.77,Low Carb Diet
+31.0,Female,191,107.0,Lightly Active,Weight Loss,High Cholesterol,29.33,1894.51,2604.95,Mediterranean Diet
+68.0,Female,163,86.0,Moderately Active,Weight Gain,High Cholesterol,32.37,1453.37,2252.72,Mediterranean Diet
+64.0,Female,159,95.0,Very Active,Weight Loss,Diabetes,37.58,1541.52,2659.12,Low Carb Diet
+67.0,Female,185,108.0,Lightly Active,Weight Gain,High Cholesterol,31.56,1729.29,2377.77,Mediterranean Diet
+19.0,Female,183,100.0,Moderately Active,Weight Loss,Diabetes,29.86,1856.96,2878.28,Low Carb Diet
+,Female,158,85.0,Sedentary,Weight Gain,None,34.05,1528.22,1833.87,Calorie Deficit Diet
+66.0,Female,191,76.0,Moderately Active,Weight Gain,Diabetes,20.83,1456.3,2257.27,Low Carb Diet
+67.0,Female,177,59.0,Sedentary,Maintain Weight,Obesity,18.83,1251.4,1501.68,Balanced Diet
+47.0,Male,160,106.0,Sedentary,Weight Loss,Obesity,41.41,2009.46,2411.36,Calorie Deficit Diet
+,Male,163,71.0,Lightly Active,Maintain Weight,Hypertension,26.72,1509.55,2075.63,DASH Diet
+,Female,188,72.0,Sedentary,Maintain Weight,High Cholesterol,20.37,1401.36,1681.63,Mediterranean Diet
+21.0,Female,168,,Lightly Active,Weight Gain,High Cholesterol,38.27,1875.8,2579.23,Mediterranean Diet
+18.0,Male,164,103.0,Moderately Active,Weight Loss,Diabetes,38.3,2153.1,3337.31,Low Carb Diet
+25.0,Male,177,102.0,Moderately Active,Weight Gain,High Cholesterol,32.56,2162.35,3351.65,Mediterranean Diet
+46.0,Male,173,46.0,Sedentary,Weight Gain,Obesity,15.37,1273.71,1528.45,High Protein Diet
+56.0,Female,157,80.0,Lightly Active,Weight Gain,None,32.46,1431.26,1967.98,Calorie Deficit Diet
+20.0,Male,192,,Sedentary,Weight Loss,Diabetes,31.2,2436.89,2924.26,Low Carb Diet
+49.0,Female,158,57.0,Lightly Active,Weight Loss,High Cholesterol,22.83,1251.99,1721.48,Mediterranean Diet
+27.0,Female,182,59.0,Lightly Active,Weight Gain,Obesity,17.81,1440.09,1980.13,High Protein Diet
+27.0,Male,182,104.0,Lightly Active,Weight Loss,Hypertension,31.4,2201.79,3027.46,DASH Diet
+36.0,Female,168,66.0,Moderately Active,Weight Gain,High Cholesterol,23.38,1422.48,2204.84,Mediterranean Diet
+63.0,Female,152,107.0,Lightly Active,Weight Loss,None,46.31,1635.13,2248.3,Calorie Deficit Diet
+51.0,Female,159,119.0,Moderately Active,Weight Loss,None,47.07,1819.74,2820.59,Calorie Deficit Diet
+50.0,Female,189,118.0,Lightly Active,Maintain Weight,High Cholesterol,33.03,1907.76,2623.17,Mediterranean Diet
+40.0,Male,191,69.0,Moderately Active,Weight Gain,High Cholesterol,18.91,1702.28,2638.54,Mediterranean Diet
+45.0,Male,150,92.0,Very Active,Maintain Weight,Obesity,40.89,1785.27,3079.59,Calorie Deficit Diet
+49.0,Female,178,87.0,Moderately Active,Maintain Weight,High Cholesterol,27.46,1591.36,2466.6,Mediterranean Diet
+67.0,Female,183,82.0,Moderately Active,Weight Gain,Hypertension,24.49,1482.67,2298.14,DASH Diet
+24.0,Male,162,85.0,Sedentary,Weight Gain,Obesity,32.39,1868.3,2241.96,Calorie Deficit Diet
+46.0,Female,150,89.0,Lightly Active,Weight Loss,Diabetes,39.56,1536.1,2112.13,Low Carb Diet
+25.0,Male,183,84.0,Very Active,Weight Gain,Hypertension,25.08,1950.0,3363.75,DASH Diet
+18.0,Female,178,,Sedentary,Maintain Weight,Obesity,19.25,1485.16,1782.2,Balanced Diet
+20.0,Female,162,,Lightly Active,Maintain Weight,Obesity,38.48,1796.82,2470.62,Calorie Deficit Diet
+41.0,Male,178,46.0,Very Active,Weight Gain,None,14.52,1326.09,2287.5,High Protein Diet
+40.0,Male,188,106.0,Very Active,Maintain Weight,Obesity,29.99,2183.58,3766.67,Calorie Deficit Diet
+25.0,Male,173,53.0,Very Active,Weight Loss,Hypertension,17.71,1486.71,2564.57,DASH Diet
+64.0,Male,175,112.0,Lightly Active,Maintain Weight,High Cholesterol,36.57,2065.32,2839.82,Mediterranean Diet
+54.0,Female,166,61.0,Very Active,Weight Loss,Hypertension,22.14,1292.11,2228.89,DASH Diet
+20.0,Male,156,94.0,Very Active,Maintain Weight,Diabetes,38.63,1982.78,3420.3,Low Carb Diet
+,Female,162,84.0,Sedentary,Weight Loss,Obesity,32.01,1431.78,1718.13,Calorie Deficit Diet
+50.0,Male,154,102.0,Moderately Active,Weight Loss,Obesity,43.01,1910.05,2960.58,Calorie Deficit Diet
+45.0,Male,175,119.0,Lightly Active,Weight Gain,Obesity,38.86,2266.96,3117.08,Calorie Deficit Diet
+64.0,Female,152,65.0,Moderately Active,Weight Loss,Obesity,28.13,1242.42,1925.76,Calorie Deficit Diet
+25.0,Male,156,62.0,Sedentary,Weight Gain,None,25.48,1525.7,1830.83,Balanced Diet
+51.0,Male,188,99.0,Moderately Active,Maintain Weight,None,28.01,2027.35,3142.39,Balanced Diet
+52.0,Male,150,73.0,Very Active,Maintain Weight,High Cholesterol,32.44,1490.99,2571.96,Mediterranean Diet
+49.0,Male,166,68.0,Very Active,Maintain Weight,Obesity,24.68,1517.82,2618.24,Balanced Diet
+41.0,Female,192,118.0,Lightly Active,Weight Loss,Diabetes,32.01,1956.03,2689.53,Low Carb Diet
+31.0,Female,174,,Lightly Active,Maintain Weight,High Cholesterol,20.15,1416.48,1947.66,Mediterranean Diet
+49.0,Male,152,,Lightly Active,Maintain Weight,Obesity,26.84,1370.25,1884.1,Calorie Deficit Diet
+,Male,164,86.0,Sedentary,Weight Gain,None,31.98,1669.89,2003.87,Calorie Deficit Diet
+60.0,Male,178,89.0,Lightly Active,Weight Gain,Diabetes,28.09,1794.3,2467.16,Low Carb Diet
+33.0,Female,192,61.0,Sedentary,Maintain Weight,High Cholesterol,16.55,1463.59,1756.3,Mediterranean Diet
+21.0,Female,181,117.0,Very Active,Maintain Weight,Diabetes,35.71,1999.3,3448.79,Low Carb Diet
+,Female,175,58.0,Moderately Active,Weight Loss,Obesity,18.94,1227.3,1902.31,Calorie Deficit Diet
+54.0,Female,165,93.0,Very Active,Weight Loss,Hypertension,34.16,1584.91,2733.98,DASH Diet
+38.0,Male,174,73.0,Very Active,Maintain Weight,Diabetes,24.11,1685.64,2907.73,Low Carb Diet
+31.0,Male,177,,Very Active,Weight Gain,Diabetes,15.32,1404.85,2423.37,Low Carb Diet
+48.0,Male,158,64.0,Lightly Active,Maintain Weight,None,25.64,1431.52,1968.33,Balanced Diet
+65.0,Female,150,91.0,Lightly Active,Weight Loss,Obesity,40.44,1472.32,2024.44,Calorie Deficit Diet
+35.0,Male,178,53.0,Lightly Active,Weight Gain,Diabetes,16.73,1453.93,1999.15,Low Carb Diet
+24.0,Female,171,71.0,Moderately Active,Weight Gain,Obesity,24.28,1529.97,2371.45,Calorie Deficit Diet
+27.0,Female,165,59.0,Lightly Active,Weight Loss,None,21.67,1387.43,1907.71,Balanced Diet
+24.0,Male,190,63.0,Sedentary,Maintain Weight,Obesity,17.45,1707.94,2049.52,Calorie Deficit Diet
+,Male,193,96.0,Very Active,Maintain Weight,None,25.77,2016.83,3479.03,High Protein Diet
+40.0,Male,190,70.0,Moderately Active,Maintain Weight,None,19.39,1710.88,2651.87,Balanced Diet
+38.0,Female,156,70.0,Moderately Active,Weight Loss,High Cholesterol,28.76,1413.63,2191.13,Mediterranean Diet
+,Female,163,70.0,Moderately Active,Weight Gain,Obesity,26.35,1443.98,2238.16,Calorie Deficit Diet
+65.0,Male,178,90.0,Moderately Active,Weight Loss,Hypertension,28.41,1779.31,2757.93,DASH Diet
+36.0,Male,168,93.0,Moderately Active,Maintain Weight,High Cholesterol,32.95,1936.14,3001.02,Mediterranean Diet
+53.0,Female,168,97.0,,Weight Loss,None,34.37,1635.53,1962.63,Calorie Deficit Diet
+46.0,Male,151,47.0,Very Active,Weight Gain,Hypertension,20.61,1181.53,2038.14,DASH Diet
+35.0,Female,190,110.0,Moderately Active,Weight Loss,Diabetes,30.47,1901.83,2947.84,Low Carb Diet
+19.0,Female,194,86.0,Very Active,Maintain Weight,Diabetes,22.85,1761.58,3038.72,Low Carb Diet
+18.0,Male,164,63.0,Lightly Active,Weight Gain,High Cholesterol,23.42,1617.22,2223.68,Mediterranean Diet
+64.0,Male,152,61.0,Moderately Active,Weight Loss,Hypertension,26.4,1271.7,1971.13,DASH Diet
+22.0,Male,160,77.0,Moderately Active,Weight Loss,Obesity,30.08,1762.88,2732.46,Calorie Deficit Diet
+37.0,Male,179,93.0,Very Active,Weight Gain,Hypertension,29.03,1983.26,3421.11,DASH Diet
+28.0,Female,189,100.0,Moderately Active,Weight Gain,High Cholesterol,27.99,1836.58,2846.69,Mediterranean Diet
+59.0,Female,167,107.0,Moderately Active,Maintain Weight,Obesity,38.37,1698.92,2633.32,Calorie Deficit Diet
+19.0,Female,151,47.0,Moderately Active,Weight Gain,Obesity,20.61,1267.73,1964.98,Calorie Deficit Diet
+,Male,181,93.0,Sedentary,Maintain Weight,Diabetes,28.39,2089.36,2507.23,Low Carb Diet
+40.0,Female,157,99.0,Sedentary,Weight Loss,Hypertension,40.16,1676.23,2011.48,DASH Diet
+29.0,Male,171,70.0,Moderately Active,Maintain Weight,Obesity,23.94,1682.15,2607.33,Balanced Diet
+37.0,Male,155,116.0,Sedentary,Weight Loss,High Cholesterol,48.28,2176.21,2611.45,Mediterranean Diet
+22.0,Male,161,96.0,Lightly Active,Weight Gain,Diabetes,37.04,2022.22,2780.55,Low Carb Diet
+54.0,Male,189,51.0,Moderately Active,Weight Loss,Obesity,14.28,1372.06,2126.7,Calorie Deficit Diet
+55.0,Male,185,90.0,Lightly Active,Weight Gain,Hypertension,26.3,1869.67,2570.8,DASH Diet
+47.0,Male,164,90.0,Very Active,Weight Loss,Diabetes,33.46,1814.31,3129.68,Low Carb Diet
+26.0,Female,177,60.0,Lightly Active,Weight Loss,Hypertension,19.15,1438.18,1977.5,DASH Diet
+51.0,Male,194,68.0,Very Active,Weight Loss,Hypertension,18.07,1640.84,2830.44,DASH Diet
+61.0,Female,167,,Moderately Active,Weight Loss,Hypertension,37.65,1671.76,2591.23,DASH Diet
+52.0,Female,151,,Very Active,Maintain Weight,Diabetes,42.98,1596.44,2753.85,Low Carb Diet
+69.0,Male,162,106.0,Very Active,Weight Loss,Obesity,40.39,1894.17,3267.44,Calorie Deficit Diet
+39.0,Male,194,45.0,Lightly Active,Maintain Weight,None,11.96,1400.83,1926.14,Balanced Diet
+61.0,Male,164,93.0,Lightly Active,Weight Gain,Obesity,34.58,1775.02,2440.66,Calorie Deficit Diet
+41.0,Female,169,69.0,Lightly Active,Weight Gain,Diabetes,24.16,1431.67,1968.54,Low Carb Diet
+34.0,Male,178,54.0,Moderately Active,Maintain Weight,None,17.04,1473.0,2283.16,Balanced Diet
+27.0,Female,191,60.0,Moderately Active,Weight Gain,None,16.45,1477.22,2289.69,High Protein Diet
+47.0,Male,178,102.0,Lightly Active,Weight Gain,None,32.19,2042.26,2808.11,Calorie Deficit Diet
+63.0,Male,152,116.0,Moderately Active,Weight Loss,High Cholesterol,50.21,2014.21,3122.03,Mediterranean Diet
+40.0,Female,168,73.0,Moderately Active,Weight Loss,Diabetes,25.86,1469.89,2278.33,Low Carb Diet
+49.0,Female,152,50.0,Very Active,Weight Loss,High Cholesterol,21.64,1168.67,2015.95,Mediterranean Diet
+34.0,Male,163,60.0,Very Active,Maintain Weight,None,22.58,1481.4,2555.42,Balanced Diet
+67.0,Female,189,64.0,Lightly Active,Maintain Weight,High Cholesterol,17.92,1334.81,1835.37,Mediterranean Diet
+68.0,Female,153,115.0,Moderately Active,Weight Gain,High Cholesterol,49.13,1690.55,2620.36,Mediterranean Diet
+,Female,160,87.0,Very Active,Weight Loss,Diabetes,33.98,1600.54,2760.93,Low Carb Diet
+31.0,Female,180,70.0,Sedentary,Maintain Weight,Hypertension,21.6,1518.29,1821.95,DASH Diet
+26.0,Female,192,115.0,Moderately Active,Maintain Weight,High Cholesterol,31.2,1993.23,3089.51,Mediterranean Diet
+57.0,Male,181,77.0,Sedentary,Weight Loss,High Cholesterol,23.5,1664.96,1997.95,Mediterranean Diet
+19.0,Male,176,70.0,Lightly Active,Maintain Weight,None,22.6,1762.91,2424.01,Balanced Diet
+62.0,Female,179,89.0,Moderately Active,Weight Loss,None,27.78,1556.66,2412.82,Calorie Deficit Diet
+42.0,Male,192,107.0,Lightly Active,Weight Gain,None,29.03,2204.82,3031.62,Balanced Diet
+56.0,Male,151,111.0,Lightly Active,Weight Gain,Obesity,48.68,1982.17,2725.48,Calorie Deficit Diet
+26.0,Female,158,96.0,,Weight Gain,High Cholesterol,38.46,1712.21,2354.29,Mediterranean Diet
+39.0,Male,177,112.0,Lightly Active,Weight Loss,None,35.75,2216.85,3048.16,Calorie Deficit Diet
+60.0,Female,180,70.0,Lightly Active,Maintain Weight,Diabetes,21.6,1392.72,1914.99,Low Carb Diet
+63.0,Female,183,119.0,Moderately Active,Weight Gain,Obesity,35.53,1842.13,2855.3,Calorie Deficit Diet
+21.0,Male,164,46.0,Sedentary,Weight Gain,Hypertension,17.1,1372.44,1646.93,DASH Diet
+43.0,Female,174,58.0,Moderately Active,Weight Gain,High Cholesterol,19.16,1336.78,2072.01,Mediterranean Diet
+46.0,Female,185,74.0,Moderately Active,Maintain Weight,High Cholesterol,21.62,1505.82,2334.02,Mediterranean Diet
+62.0,Female,157,93.0,Moderately Active,Maintain Weight,Diabetes,37.73,1525.49,2364.51,Low Carb Diet
+51.0,Female,158,56.0,Very Active,Weight Loss,Hypertension,22.43,1234.08,2128.79,DASH Diet
+40.0,Female,186,88.0,Very Active,Weight Gain,Hypertension,25.44,1664.36,2871.02,DASH Diet
+54.0,Male,194,77.0,Moderately Active,Maintain Weight,Obesity,20.46,1744.38,2703.79,Balanced Diet
+28.0,Male,188,57.0,Sedentary,Weight Loss,High Cholesterol,16.13,1595.25,1914.3,Mediterranean Diet
+23.0,Female,181,70.0,Moderately Active,Weight Gain,None,21.37,1556.03,2411.85,Balanced Diet
+35.0,Female,166,65.0,Lightly Active,Maintain Weight,Diabetes,23.59,1411.37,1940.63,Low Carb Diet
+38.0,Male,184,72.0,Very Active,Maintain Weight,Diabetes,21.27,1720.24,2967.41,Low Carb Diet
+59.0,Female,186,92.0,Very Active,Weight Loss,Diabetes,26.59,1619.08,2792.9,Low Carb Diet
+53.0,Male,168,84.0,Moderately Active,Weight Gain,Diabetes,29.76,1719.06,2664.54,Low Carb Diet
+58.0,Female,193,110.0,Moderately Active,Weight Gain,None,29.53,1811.54,2807.88,Balanced Diet
+55.0,Female,178,117.0,Sedentary,Maintain Weight,None,36.93,1842.79,2211.34,Calorie Deficit Diet
+51.0,Female,156,67.0,Sedentary,Weight Gain,Obesity,27.53,1329.6,1595.52,Calorie Deficit Diet
+34.0,Female,177,92.0,Lightly Active,Weight Loss,High Cholesterol,29.37,1699.44,2336.73,Mediterranean Diet
+54.0,Female,158,46.0,Moderately Active,Maintain Weight,None,18.43,1128.62,1749.36,Balanced Diet
+42.0,Female,177,64.0,Moderately Active,Maintain Weight,Obesity,20.43,1405.89,2179.12,Balanced Diet
+55.0,Female,155,103.0,Moderately Active,Weight Loss,Hypertension,42.87,1642.07,2545.21,DASH Diet
+29.0,Male,178,90.0,Very Active,Maintain Weight,High Cholesterol,28.41,1983.68,3421.85,Mediterranean Diet
+40.0,Male,166,47.0,Lightly Active,Weight Gain,None,17.06,1287.58,1770.42,High Protein Diet
+59.0,Male,165,99.0,Sedentary,Weight Gain,Hypertension,36.36,1871.56,2245.87,DASH Diet
+39.0,Female,172,56.0,Very Active,Maintain Weight,Obesity,18.93,1329.41,2293.23,Balanced Diet
+38.0,Female,180,84.0,Very Active,Weight Loss,None,25.93,1617.44,2790.09,Calorie Deficit Diet
+44.0,Female,152,110.0,Very Active,Weight Loss,None,47.61,1745.14,3010.36,Calorie Deficit Diet
+,Female,170,60.0,Very Active,Weight Gain,Hypertension,20.76,1321.23,2279.13,DASH Diet
+23.0,Female,175,78.0,Lightly Active,Weight Loss,None,25.47,1611.42,2215.7,Calorie Deficit Diet
+44.0,Female,185,88.0,Moderately Active,Maintain Weight,Diabetes,25.71,1643.94,2548.11,Low Carb Diet
+57.0,Female,191,50.0,Sedentary,Maintain Weight,None,13.71,1254.85,1505.82,Balanced Diet
+,Male,186,108.0,Sedentary,Weight Gain,High Cholesterol,31.22,2138.32,2565.99,Mediterranean Diet
+29.0,Female,171,66.0,Very Active,Weight Gain,Hypertension,22.57,1462.08,2522.09,DASH Diet
+62.0,Male,191,62.0,Very Active,Weight Gain,High Cholesterol,17.0,1483.61,2559.23,Mediterranean Diet
+24.0,Male,161,56.0,Lightly Active,Weight Loss,Obesity,21.6,1474.98,2028.1,Calorie Deficit Diet
+27.0,Female,191,96.0,Very Active,Maintain Weight,High Cholesterol,26.32,1810.11,3122.44,Mediterranean Diet
+62.0,Female,162,95.0,Sedentary,Maintain Weight,Diabetes,36.2,1559.47,1871.37,Low Carb Diet
+34.0,Male,160,115.0,Sedentary,Maintain Weight,Diabetes,44.92,2203.84,2644.61,Low Carb Diet
+43.0,Male,165,92.0,Moderately Active,Weight Gain,High Cholesterol,33.79,1868.61,2896.35,Mediterranean Diet
+38.0,Female,157,63.0,Moderately Active,Maintain Weight,Obesity,25.56,1352.0,2095.6,Calorie Deficit Diet
+45.0,Female,189,50.0,Sedentary,Weight Loss,None,14.0,1300.62,1560.74,Balanced Diet
+63.0,Male,189,71.0,Sedentary,Weight Loss,Diabetes,19.88,1588.91,1906.69,Low Carb Diet
+19.0,Female,194,97.0,Lightly Active,Maintain Weight,High Cholesterol,25.77,1863.29,2562.03,Mediterranean Diet
+60.0,Female,151,92.0,Lightly Active,Weight Gain,High Cholesterol,40.35,1506.32,2071.18,Mediterranean Diet
+18.0,Female,179,51.0,Sedentary,Maintain Weight,High Cholesterol,15.92,1395.79,1674.95,Mediterranean Diet
+68.0,Male,179,103.0,Very Active,Weight Loss,None,32.15,1941.24,3348.64,Calorie Deficit Diet
+53.0,Male,161,113.0,Moderately Active,Weight Loss,Hypertension,43.59,2073.98,3214.67,DASH Diet
+68.0,Male,159,55.0,Sedentary,Weight Loss,Obesity,21.76,1202.2,1442.64,Calorie Deficit Diet
+43.0,Female,193,59.0,Very Active,Maintain Weight,Hypertension,15.84,1404.89,2423.44,DASH Diet
+46.0,Female,160,108.0,Sedentary,Weight Loss,Obesity,42.19,1742.77,2091.32,Calorie Deficit Diet
+38.0,Male,164,47.0,Moderately Active,Weight Gain,Obesity,17.47,1289.33,1998.46,High Protein Diet
+28.0,Male,165,113.0,Moderately Active,Maintain Weight,High Cholesterol,41.51,2235.1,3464.41,Mediterranean Diet
+57.0,Male,166,67.0,Lightly Active,Maintain Weight,Diabetes,24.31,1459.01,2006.13,Low Carb Diet
+28.0,Female,175,97.0,Lightly Active,Weight Loss,High Cholesterol,31.67,1765.46,2427.51,Mediterranean Diet
+53.0,Male,151,81.0,Lightly Active,Weight Loss,None,35.52,1597.29,2196.27,Calorie Deficit Diet
+66.0,Male,161,53.0,Lightly Active,Weight Gain,Obesity,20.45,1196.36,1645.0,Calorie Deficit Diet
+56.0,Female,175,59.0,Moderately Active,Maintain Weight,Diabetes,19.27,1292.84,2003.9,Low Carb Diet
+57.0,Female,172,47.0,Very Active,Weight Loss,Obesity,15.89,1168.25,2015.23,Calorie Deficit Diet
+52.0,Female,167,114.0,Very Active,Weight Gain,Obesity,40.88,1793.96,3094.58,Calorie Deficit Diet
+51.0,Male,181,61.0,Very Active,Weight Loss,High Cholesterol,18.62,1484.67,2561.06,Mediterranean Diet
+64.0,Female,187,70.0,Sedentary,Maintain Weight,Diabetes,20.02,1397.09,1676.51,Low Carb Diet
+41.0,Female,152,65.0,,Weight Loss,Diabetes,28.13,1342.01,1845.27,Low Carb Diet
+39.0,Male,187,116.0,Lightly Active,Maintain Weight,Obesity,33.17,2318.42,3187.83,Calorie Deficit Diet
+22.0,Female,152,65.0,Moderately Active,Weight Loss,Diabetes,28.13,1424.28,2207.64,Low Carb Diet
+50.0,Male,179,55.0,Moderately Active,Maintain Weight,Diabetes,17.17,1400.37,2170.57,Low Carb Diet
+53.0,Male,150,82.0,Sedentary,Weight Gain,High Cholesterol,36.44,1605.89,1927.06,Mediterranean Diet
+64.0,Female,179,116.0,Sedentary,Maintain Weight,Hypertension,36.2,1797.67,2157.2,DASH Diet
+37.0,Female,194,79.0,Very Active,Weight Gain,None,20.99,1618.91,2792.62,High Protein Diet
+36.0,Female,181,58.0,Moderately Active,Maintain Weight,Hypertension,17.7,1388.78,2152.6,DASH Diet
+52.0,Female,177,58.0,,Weight Gain,Diabetes,18.51,1307.1,1797.27,Low Carb Diet
+69.0,Female,170,54.0,Very Active,Weight Loss,Obesity,18.69,1174.82,2026.57,Calorie Deficit Diet
+60.0,Female,162,56.0,Lightly Active,Maintain Weight,None,21.34,1207.5,1660.31,Balanced Diet
+34.0,Male,176,82.0,Very Active,Weight Loss,None,26.47,1838.52,3171.45,Calorie Deficit Diet
+62.0,Male,185,78.0,Lightly Active,Weight Gain,Obesity,22.79,1669.17,2295.11,Calorie Deficit Diet
+60.0,Female,156,85.0,Sedentary,Maintain Weight,None,34.93,1457.08,1748.49,Calorie Deficit Diet
+51.0,Male,171,54.0,Very Active,Maintain Weight,Obesity,18.47,1342.9,2316.51,Calorie Deficit Diet
+26.0,Female,159,61.0,Lightly Active,Weight Loss,None,24.13,1391.66,1913.54,Balanced Diet
+43.0,Male,188,61.0,Lightly Active,Maintain Weight,Hypertension,17.26,1563.68,2150.06,DASH Diet
+19.0,Male,164,111.0,Moderately Active,Maintain Weight,None,41.27,2254.6,3494.63,Calorie Deficit Diet
+26.0,Male,164,106.0,Very Active,Weight Loss,High Cholesterol,39.41,2147.88,3705.09,Mediterranean Diet
+26.0,Female,153,45.0,Lightly Active,Maintain Weight,Obesity,19.22,1225.12,1684.54,Balanced Diet
+57.0,Male,181,56.0,Moderately Active,Weight Loss,None,17.09,1383.62,2144.62,Balanced Diet
+34.0,Female,172,48.0,Lightly Active,Weight Loss,Obesity,16.22,1277.08,1755.99,Calorie Deficit Diet
+18.0,Male,155,86.0,Very Active,Weight Loss,High Cholesterol,35.8,1882.16,3246.73,Mediterranean Diet
+42.0,Male,173,57.0,Sedentary,Weight Loss,None,19.05,1443.78,1732.54,Balanced Diet
+60.0,Male,169,48.0,Very Active,Weight Loss,None,16.81,1201.83,2073.16,High Protein Diet
+57.0,Male,186,113.0,Very Active,Weight Gain,High Cholesterol,32.66,2171.25,3745.4,Mediterranean Diet
+59.0,Male,169,63.0,Lightly Active,Weight Gain,High Cholesterol,22.06,1408.46,1936.63,Mediterranean Diet
+42.0,Female,161,46.0,Lightly Active,Weight Loss,High Cholesterol,17.75,1189.87,1636.08,Mediterranean Diet
+56.0,Female,182,56.0,Very Active,Weight Gain,Obesity,16.91,1286.78,2219.7,High Protein Diet
+52.0,Male,177,118.0,Moderately Active,Weight Gain,High Cholesterol,37.66,2223.43,3446.31,Mediterranean Diet
+20.0,Male,157,50.0,Moderately Active,Maintain Weight,Obesity,20.28,1398.12,2167.08,Balanced Diet
+67.0,Male,150,52.0,Moderately Active,Weight Loss,Hypertension,23.11,1124.5,1742.97,DASH Diet
+54.0,Male,186,95.0,Lightly Active,Weight Gain,None,27.46,1947.13,2677.31,Balanced Diet
+61.0,Female,171,55.0,Lightly Active,Maintain Weight,None,18.81,1221.81,1679.98,Balanced Diet
+61.0,Male,155,107.0,Very Active,Maintain Weight,Diabetes,44.54,1919.39,3310.95,Low Carb Diet
+68.0,Female,170,101.0,,Weight Loss,Hypertension,34.95,1613.76,1936.51,DASH Diet
+47.0,Male,181,56.0,Lightly Active,Weight Loss,High Cholesterol,17.09,1440.39,1980.54,Mediterranean Diet
+55.0,Female,184,117.0,Very Active,Maintain Weight,High Cholesterol,34.56,1861.37,3210.87,Mediterranean Diet
+51.0,Male,164,46.0,Very Active,Weight Loss,Hypertension,17.1,1202.13,2073.68,DASH Diet
+29.0,Male,154,52.0,Sedentary,Weight Loss,High Cholesterol,21.93,1359.42,1631.3,Mediterranean Diet
+36.0,Female,155,55.0,Moderately Active,Maintain Weight,Diabetes,22.89,1280.49,1984.76,Low Carb Diet
+54.0,Male,174,97.0,Very Active,Maintain Weight,Obesity,32.04,1916.34,3305.68,Calorie Deficit Diet
+61.0,Male,189,54.0,Very Active,Weight Loss,None,15.12,1372.51,2367.59,High Protein Diet
+66.0,Male,178,52.0,Very Active,Weight Gain,Hypertension,16.41,1264.55,2181.34,DASH Diet
+34.0,Female,156,80.0,Moderately Active,Weight Loss,None,32.87,1523.42,2361.3,Calorie Deficit Diet
+27.0,Male,189,58.0,Moderately Active,Weight Gain,Obesity,16.24,1619.12,2509.64,High Protein Diet
+66.0,Male,162,98.0,Sedentary,Maintain Weight,Hypertension,37.34,1804.02,2164.83,DASH Diet
+64.0,Female,187,65.0,Lightly Active,Weight Gain,Obesity,18.59,1350.85,1857.42,Calorie Deficit Diet
+29.0,Female,167,94.0,Moderately Active,Maintain Weight,High Cholesterol,33.71,1708.61,2648.34,Mediterranean Diet
+33.0,Female,151,83.0,Lightly Active,Weight Loss,High Cholesterol,36.4,1540.0,2117.5,Mediterranean Diet
+41.0,Male,157,64.0,Lightly Active,Weight Loss,High Cholesterol,25.96,1466.46,2016.38,Mediterranean Diet
+36.0,Male,160,51.0,Moderately Active,Maintain Weight,Obesity,19.92,1335.08,2069.37,Balanced Diet
+25.0,Male,182,53.0,Very Active,Maintain Weight,Obesity,16.0,1529.9,2639.07,Calorie Deficit Diet
+,Female,187,45.0,Sedentary,Maintain Weight,Obesity,12.87,1235.19,1482.23,Calorie Deficit Diet
+38.0,Male,176,70.0,Lightly Active,Weight Loss,None,22.6,1655.05,2275.69,Balanced Diet
+34.0,Male,169,82.0,Very Active,Weight Loss,Obesity,28.71,1804.93,3113.5,Calorie Deficit Diet
+40.0,Female,161,82.0,,Weight Gain,High Cholesterol,31.63,1531.42,2373.71,Mediterranean Diet
+54.0,Female,192,,Lightly Active,Maintain Weight,Diabetes,28.48,1779.52,2446.85,Low Carb Diet
+33.0,Female,180,88.0,Lightly Active,Weight Gain,Obesity,27.16,1676.08,2304.61,Calorie Deficit Diet
+23.0,Female,176,88.0,Lightly Active,Weight Loss,Diabetes,28.41,1706.99,2347.11,Low Carb Diet
+25.0,Female,181,118.0,Very Active,Weight Gain,High Cholesterol,36.02,1991.23,3434.87,Mediterranean Diet
+,Male,159,106.0,Very Active,Weight Gain,Obesity,41.93,2033.05,3507.01,Calorie Deficit Diet
+35.0,Female,152,50.0,Very Active,Weight Loss,None,21.64,1229.29,2120.52,High Protein Diet
+42.0,Male,194,61.0,Lightly Active,Weight Loss,None,16.21,1598.15,2197.46,Balanced Diet
+29.0,Male,176,95.0,Lightly Active,Maintain Weight,Diabetes,30.67,2041.07,2806.47,Low Carb Diet
+32.0,Female,184,82.0,Sedentary,Weight Gain,None,24.22,1637.32,1964.78,Balanced Diet
+43.0,Female,180,68.0,Sedentary,Weight Loss,None,20.99,1447.84,1737.41,Balanced Diet
+58.0,Female,164,95.0,Very Active,Weight Loss,None,35.32,1582.99,2730.66,Calorie Deficit Diet
+62.0,Male,165,54.0,Very Active,Weight Gain,High Cholesterol,19.83,1251.66,2159.12,Mediterranean Diet
+43.0,Female,162,116.0,Moderately Active,Weight Loss,None,44.2,1835.93,2845.69,Calorie Deficit Diet
+,Female,184,65.0,Very Active,Maintain Weight,Hypertension,19.2,1341.56,2314.19,DASH Diet
+49.0,Female,160,114.0,Sedentary,Maintain Weight,Obesity,44.53,1785.26,2142.31,Calorie Deficit Diet
+27.0,Female,170,101.0,Sedentary,Weight Gain,None,34.95,1791.29,2149.55,Calorie Deficit Diet
+33.0,Female,160,83.0,Sedentary,Maintain Weight,None,32.42,1567.88,1881.46,Calorie Deficit Diet
+24.0,Male,179,77.0,Lightly Active,Weight Loss,None,24.03,1842.7,2533.72,Balanced Diet
+34.0,Male,184,103.0,Lightly Active,Weight Loss,Hypertension,30.42,2158.25,2967.6,DASH Diet
+40.0,Male,171,62.0,Very Active,Weight Loss,None,21.2,1512.52,2609.11,High Protein Diet
+43.0,Female,187,100.0,Moderately Active,Weight Loss,None,28.6,1765.43,2736.41,Calorie Deficit Diet
+38.0,Female,180,101.0,Moderately Active,Weight Gain,Obesity,31.17,1774.64,2750.69,Calorie Deficit Diet
+39.0,Female,163,92.0,Moderately Active,Maintain Weight,Hypertension,34.63,1634.42,2533.35,DASH Diet
+24.0,Male,173,86.0,Lightly Active,Maintain Weight,Hypertension,28.73,1934.48,2659.91,DASH Diet
+31.0,Female,181,,,Weight Loss,None,21.67,1530.64,1836.77,Balanced Diet
+32.0,Female,185,118.0,Sedentary,Weight Gain,Hypertension,34.48,1973.31,2367.97,DASH Diet
+24.0,Female,181,96.0,Lightly Active,Weight Loss,Diabetes,29.3,1792.12,2464.17,Low Carb Diet
+,Male,164,86.0,Moderately Active,Weight Loss,Hypertension,31.98,1879.94,2913.9,DASH Diet
+68.0,Female,192,76.0,Moderately Active,Weight Gain,Hypertension,20.62,1450.74,2248.65,DASH Diet
+65.0,Male,184,70.0,Very Active,Weight Gain,Hypertension,20.68,1540.16,2656.78,DASH Diet
+25.0,Female,152,69.0,Very Active,Weight Loss,High Cholesterol,29.86,1448.28,2498.29,Mediterranean Diet
+67.0,Male,165,119.0,Moderately Active,Maintain Weight,High Cholesterol,43.71,2094.08,3245.83,Mediterranean Diet
+40.0,Male,154,67.0,Lightly Active,Weight Loss,High Cholesterol,28.25,1497.93,2059.65,Mediterranean Diet
+46.0,Male,170,101.0,Moderately Active,Maintain Weight,Hypertension,34.95,1996.15,3094.03,DASH Diet
+35.0,Female,159,96.0,Very Active,Maintain Weight,Diabetes,37.97,1676.34,2891.68,Low Carb Diet
+48.0,Female,168,,Moderately Active,Weight Gain,Hypertension,26.57,1453.74,2253.3,DASH Diet
+47.0,Male,174,108.0,Lightly Active,Weight Gain,None,35.67,2103.45,2892.24,Calorie Deficit Diet
+69.0,Male,153,115.0,Sedentary,Weight Loss,Diabetes,49.13,1971.55,2365.86,Low Carb Diet
+56.0,Female,178,77.0,Lightly Active,Maintain Weight,High Cholesterol,24.3,1468.58,2019.29,Mediterranean Diet
+52.0,Female,168,46.0,Lightly Active,Maintain Weight,Obesity,16.3,1168.26,1606.36,Calorie Deficit Diet
+35.0,Male,192,62.0,Very Active,Weight Loss,Diabetes,16.82,1641.69,2831.91,Low Carb Diet
+59.0,Female,151,91.0,Lightly Active,Weight Loss,High Cholesterol,39.91,1501.4,2064.42,Mediterranean Diet
+56.0,Female,159,77.0,Lightly Active,Weight Loss,Diabetes,30.46,1409.71,1938.36,Low Carb Diet
+34.0,Female,192,79.0,Very Active,Weight Gain,Diabetes,21.43,1625.7,2804.34,Low Carb Diet
+31.0,Female,174,95.0,Very Active,Weight Loss,Hypertension,31.38,1730.88,2985.77,DASH Diet
+48.0,Male,169,62.0,Sedentary,Weight Loss,None,21.71,1457.51,1749.01,Balanced Diet
+41.0,Female,168,116.0,Moderately Active,Maintain Weight,Obesity,41.1,1863.18,2887.93,Calorie Deficit Diet
+52.0,Female,172,74.0,Lightly Active,Weight Loss,High Cholesterol,25.01,1439.57,1979.4,Mediterranean Diet
+,Male,173,88.0,Very Active,Maintain Weight,Diabetes,29.4,1751.23,3020.87,Low Carb Diet
+62.0,Male,160,97.0,Sedentary,Maintain Weight,Obesity,37.89,1803.74,2164.48,Calorie Deficit Diet
+51.0,Female,183,54.0,Moderately Active,Weight Gain,Diabetes,16.12,1293.04,2004.2,Low Carb Diet
+20.0,Female,177,96.0,Very Active,Weight Loss,None,30.64,1797.05,3099.91,Calorie Deficit Diet
+54.0,Female,154,93.0,Moderately Active,Weight Loss,Obesity,39.21,1550.84,2403.8,Calorie Deficit Diet
+60.0,Female,154,55.0,Moderately Active,Maintain Weight,High Cholesterol,23.19,1173.47,1818.88,Mediterranean Diet
+57.0,Male,170,110.0,Lightly Active,Weight Gain,Diabetes,38.06,2054.27,2824.63,Low Carb Diet
+43.0,Male,161,102.0,Lightly Active,Weight Gain,None,39.35,1983.38,2727.15,Calorie Deficit Diet
+40.0,Male,153,80.0,Very Active,Weight Loss,Obesity,34.17,1667.29,2876.07,Calorie Deficit Diet
+61.0,Female,191,77.0,Moderately Active,Maintain Weight,Diabetes,21.11,1487.2,2305.16,Low Carb Diet
+56.0,Female,169,91.0,Very Active,Weight Loss,Diabetes,31.86,1570.15,2708.51,Low Carb Diet
+32.0,Female,187,57.0,Very Active,Weight Loss,High Cholesterol,16.3,1415.44,2441.63,Mediterranean Diet
+66.0,Female,174,84.0,Moderately Active,Weight Loss,None,27.74,1477.61,2290.3,Calorie Deficit Diet
+21.0,Male,163,112.0,Very Active,Weight Loss,Hypertension,42.15,2251.85,3884.43,DASH Diet
+46.0,Male,160,86.0,Moderately Active,Maintain Weight,Diabetes,33.59,1747.2,2708.16,Low Carb Diet
+39.0,Female,181,63.0,Moderately Active,Weight Gain,Obesity,19.23,1422.02,2204.13,Calorie Deficit Diet
+42.0,Male,160,63.0,Moderately Active,Weight Loss,High Cholesterol,24.61,1461.78,2265.76,Mediterranean Diet
+30.0,Female,167,102.0,Moderately Active,Weight Loss,High Cholesterol,36.57,1778.25,2756.29,Mediterranean Diet
+35.0,Female,176,67.0,Sedentary,Weight Loss,Diabetes,21.63,1460.84,1753.01,Low Carb Diet
+50.0,Male,167,98.0,Moderately Active,Weight Loss,Diabetes,35.14,1918.85,2974.22,Low Carb Diet
+33.0,Female,172,109.0,Lightly Active,Weight Gain,Diabetes,36.84,1845.48,2537.54,Low Carb Diet
+62.0,Female,160,56.0,Lightly Active,Weight Gain,Hypertension,21.87,1192.64,1639.89,DASH Diet
+59.0,Male,170,,,Weight Gain,Diabetes,23.53,1480.24,2035.34,Low Carb Diet
+61.0,Female,193,78.0,Moderately Active,Weight Gain,None,20.94,1502.64,2329.1,Balanced Diet
+19.0,Female,154,97.0,Lightly Active,Weight Loss,Obesity,40.9,1739.37,2391.64,Calorie Deficit Diet
+52.0,Male,172,52.0,Sedentary,Maintain Weight,Diabetes,17.58,1315.23,1578.28,Low Carb Diet
+59.0,Female,190,62.0,Very Active,Weight Gain,Hypertension,17.17,1354.06,2335.75,DASH Diet
+51.0,Male,174,101.0,Moderately Active,Weight Gain,Obesity,33.36,1986.96,3079.78,Calorie Deficit Diet
+47.0,Female,190,49.0,Lightly Active,Weight Loss,High Cholesterol,13.57,1285.81,1767.98,Mediterranean Diet
+30.0,Male,159,70.0,Sedentary,Weight Loss,Diabetes,27.69,1618.88,1942.66,Low Carb Diet
+30.0,Male,171,74.0,Very Active,Weight Loss,Obesity,25.31,1730.06,2984.35,Calorie Deficit Diet
+35.0,Male,168,98.0,Sedentary,Weight Loss,High Cholesterol,34.72,2008.8,2410.57,Mediterranean Diet
+49.0,Female,150,57.0,Lightly Active,Maintain Weight,Hypertension,25.33,1227.2,1687.4,DASH Diet
+49.0,Male,156,73.0,Sedentary,Maintain Weight,None,30.0,1536.81,1844.18,Balanced Diet
+52.0,Male,153,47.0,Very Active,Weight Gain,Diabetes,20.08,1157.06,1995.94,Low Carb Diet
+56.0,Male,150,102.0,Lightly Active,Maintain Weight,None,45.33,1856.79,2553.09,Calorie Deficit Diet
+63.0,Male,164,46.0,Very Active,Weight Gain,Hypertension,17.1,1134.01,1956.17,DASH Diet
+69.0,Male,189,119.0,Sedentary,Weight Gain,Obesity,33.31,2197.9,2637.48,Calorie Deficit Diet
+46.0,Female,161,72.0,Moderately Active,Maintain Weight,Obesity,27.78,1412.98,2190.11,Calorie Deficit Diet
+66.0,Female,171,,Moderately Active,Weight Gain,Hypertension,15.73,1116.93,1731.25,DASH Diet
+46.0,Female,171,51.0,,Weight Loss,Hypertension,17.44,1249.77,1937.14,DASH Diet
+61.0,Female,166,70.0,Moderately Active,Weight Gain,Diabetes,25.4,1345.02,2084.78,Low Carb Diet
+33.0,Female,178,60.0,Very Active,Weight Loss,High Cholesterol,18.94,1410.97,2433.92,Mediterranean Diet
+61.0,Female,163,67.0,Moderately Active,Maintain Weight,None,25.22,1307.99,2027.38,Balanced Diet
+,Female,169,84.0,Very Active,Maintain Weight,None,29.41,1470.78,2537.1,High Protein Diet
+27.0,Male,182,104.0,Lightly Active,Weight Gain,Obesity,31.4,2201.79,3027.46,Calorie Deficit Diet
+47.0,Female,192,117.0,Moderately Active,Weight Loss,Obesity,31.74,1920.8,2977.24,Calorie Deficit Diet
+42.0,Male,164,76.0,Very Active,Weight Gain,Diabetes,28.26,1655.14,2855.11,Low Carb Diet
+56.0,Male,161,59.0,Moderately Active,Maintain Weight,Hypertension,22.76,1333.51,2066.94,DASH Diet
+37.0,Female,189,57.0,Moderately Active,Weight Gain,None,15.96,1399.98,2169.98,High Protein Diet
+,Male,169,49.0,Moderately Active,Weight Gain,Diabetes,17.16,1430.95,2217.98,Low Carb Diet
+18.0,Male,179,119.0,Very Active,Weight Loss,Obesity,37.14,2439.44,4208.03,Calorie Deficit Diet
+47.0,Male,187,118.0,Sedentary,Maintain Weight,Obesity,33.74,2299.8,2759.76,Calorie Deficit Diet
+66.0,Male,152,96.0,Moderately Active,Weight Gain,None,41.55,1729.24,2680.32,Calorie Deficit Diet
+20.0,Female,177,85.0,Moderately Active,Weight Loss,Obesity,27.13,1695.33,2627.77,Calorie Deficit Diet
+62.0,Female,175,97.0,Lightly Active,Weight Gain,Obesity,31.67,1618.24,2225.08,Calorie Deficit Diet
+31.0,Female,179,94.0,Sedentary,Weight Loss,High Cholesterol,29.34,1737.12,2084.55,Mediterranean Diet
+,Female,162,59.0,Very Active,Weight Loss,Hypertension,22.48,1291.53,2227.89,DASH Diet
+67.0,Female,162,51.0,Lightly Active,Weight Gain,Obesity,19.43,1130.96,1555.06,Calorie Deficit Diet
+21.0,Female,151,84.0,Moderately Active,Maintain Weight,High Cholesterol,36.84,1601.21,2481.87,Mediterranean Diet
+35.0,Female,186,72.0,Lightly Active,Maintain Weight,Diabetes,20.81,1538.06,2114.83,Low Carb Diet
+54.0,Female,187,76.0,Lightly Active,Weight Loss,Obesity,21.73,1495.87,2056.82,Calorie Deficit Diet
+42.0,Female,151,59.0,Moderately Active,Maintain Weight,Diabetes,25.88,1279.1,1982.61,Low Carb Diet
+65.0,Female,185,114.0,Sedentary,Weight Loss,Obesity,33.31,1793.43,2152.12,Calorie Deficit Diet
+18.0,Male,175,109.0,Sedentary,Maintain Weight,None,35.59,2286.27,2743.53,Calorie Deficit Diet
+63.0,Female,160,48.0,Lightly Active,Weight Gain,High Cholesterol,18.75,1114.34,1532.22,Mediterranean Diet
+32.0,Male,157,55.0,Moderately Active,Maintain Weight,High Cholesterol,22.31,1396.98,2165.31,Mediterranean Diet
+26.0,Male,193,70.0,Very Active,Weight Loss,None,18.79,1804.76,3113.21,High Protein Diet
+32.0,Male,189,105.0,,Weight Loss,Hypertension,29.39,2220.39,3053.04,DASH Diet
+66.0,Male,192,81.0,Very Active,Maintain Weight,High Cholesterol,21.97,1720.24,2967.42,Mediterranean Diet
+41.0,Female,171,67.0,Lightly Active,Weight Gain,Diabetes,22.91,1419.37,1951.63,Low Carb Diet
+21.0,Male,169,84.0,Lightly Active,Weight Loss,High Cholesterol,29.41,1905.52,2620.1,Mediterranean Diet
+29.0,Female,157,67.0,Moderately Active,Weight Loss,Hypertension,27.18,1427.96,2213.33,DASH Diet
+54.0,Female,178,60.0,Moderately Active,Weight Loss,Diabetes,18.94,1320.04,2046.06,Low Carb Diet
+54.0,Male,189,105.0,Very Active,Weight Loss,Diabetes,29.39,2095.5,3614.74,Low Carb Diet
+60.0,Female,175,112.0,Very Active,Weight Loss,None,36.57,1765.61,3045.67,Calorie Deficit Diet
+23.0,Male,179,75.0,Sedentary,Weight Gain,Obesity,23.41,1821.59,2185.9,Calorie Deficit Diet
+56.0,Male,166,97.0,Moderately Active,Maintain Weight,None,35.2,1866.59,2893.22,Calorie Deficit Diet
+63.0,Female,169,69.0,Lightly Active,Weight Gain,Obesity,24.16,1336.41,1837.56,Calorie Deficit Diet
+41.0,Female,165,88.0,Lightly Active,Weight Gain,None,32.32,1594.97,2193.08,Calorie Deficit Diet
+28.0,Male,192,56.0,Sedentary,Weight Loss,Obesity,15.19,1601.05,1921.26,Calorie Deficit Diet
+30.0,Female,156,53.0,,Weight Gain,High Cholesterol,21.78,1291.07,2001.16,Mediterranean Diet
+51.0,Female,165,56.0,Lightly Active,Weight Loss,Diabetes,20.57,1255.76,1726.68,Low Carb Diet
+42.0,Female,194,113.0,Sedentary,Weight Gain,Obesity,30.02,1911.66,2293.99,Calorie Deficit Diet
+24.0,Male,176,98.0,Sedentary,Weight Loss,High Cholesterol,31.64,2109.64,2531.57,Mediterranean Diet
+69.0,Male,172,98.0,,Weight Loss,Hypertension,33.13,1834.98,2523.1,DASH Diet
+21.0,Female,173,72.0,Lightly Active,Weight Gain,None,24.06,1558.4,2142.8,Balanced Diet
+25.0,Female,158,100.0,Very Active,Weight Gain,Hypertension,40.06,1753.53,3024.83,DASH Diet
+37.0,Female,184,113.0,Moderately Active,Maintain Weight,High Cholesterol,33.38,1902.33,2948.61,Mediterranean Diet
+,Female,169,102.0,Very Active,Maintain Weight,Hypertension,35.71,1715.17,2958.67,DASH Diet
+68.0,Female,186,119.0,Sedentary,Maintain Weight,Hypertension,34.4,1829.77,2195.73,DASH Diet
+62.0,Male,191,86.0,Lightly Active,Weight Gain,High Cholesterol,23.57,1805.14,2482.07,Mediterranean Diet
+63.0,Female,166,82.0,Very Active,Weight Gain,Diabetes,29.76,1447.32,2496.64,Low Carb Diet
+27.0,Male,180,112.0,Sedentary,Weight Loss,Obesity,34.57,2299.37,2759.24,Calorie Deficit Diet
+60.0,Female,157,97.0,Moderately Active,Maintain Weight,None,39.35,1571.14,2435.26,Calorie Deficit Diet
+51.0,Male,164,77.0,Lightly Active,Weight Loss,Obesity,28.63,1617.44,2223.98,Calorie Deficit Diet
+43.0,Female,180,115.0,Very Active,Weight Loss,None,35.49,1882.45,3247.22,Calorie Deficit Diet
+58.0,Male,179,100.0,Moderately Active,Weight Loss,Obesity,31.21,1957.82,3034.62,Calorie Deficit Diet
+66.0,Female,169,116.0,Very Active,Weight Loss,Hypertension,40.61,1758.03,3032.6,DASH Diet
+20.0,Male,188,95.0,Sedentary,Maintain Weight,Diabetes,26.88,2149.75,2579.7,Low Carb Diet
+23.0,Male,161,118.0,Moderately Active,Weight Loss,Hypertension,45.52,2311.28,3582.48,DASH Diet
+,Male,166,87.0,Very Active,Weight Gain,Diabetes,31.57,1925.64,3321.73,Low Carb Diet
+22.0,Male,191,59.0,Moderately Active,Weight Gain,High Cholesterol,16.17,1670.5,2589.28,Mediterranean Diet
+64.0,Male,179,82.0,Sedentary,Weight Gain,None,25.59,1682.61,2019.13,Balanced Diet
+40.0,Male,178,59.0,Moderately Active,Maintain Weight,None,18.62,1505.93,2334.19,Balanced Diet
+66.0,Female,168,49.0,Very Active,Weight Loss,High Cholesterol,17.36,1135.38,1958.53,Mediterranean Diet
+26.0,Male,160,98.0,Sedentary,Maintain Weight,Obesity,38.28,2021.51,2425.81,Calorie Deficit Diet
+52.0,Female,183,95.0,Lightly Active,Weight Loss,High Cholesterol,28.37,1667.83,2293.27,Mediterranean Diet
+37.0,Female,156,54.0,Very Active,Maintain Weight,High Cholesterol,22.19,1270.01,2190.77,Mediterranean Diet
+66.0,Female,193,56.0,Very Active,Maintain Weight,Diabetes,15.03,1277.56,2203.79,Low Carb Diet
+59.0,Female,183,48.0,Sedentary,Weight Loss,High Cholesterol,14.33,1202.91,1443.5,Mediterranean Diet
+52.0,Female,169,62.0,Sedentary,Maintain Weight,None,21.71,1319.31,1583.17,Balanced Diet
+67.0,Male,187,80.0,Lightly Active,Weight Loss,Hypertension,22.88,1677.18,2306.12,DASH Diet
+35.0,Male,173,69.0,Very Active,Weight Gain,Diabetes,23.05,1644.29,2836.4,Low Carb Diet
+34.0,Male,159,80.0,Sedentary,Weight Gain,Diabetes,31.64,1730.14,2076.17,Low Carb Diet
+41.0,Female,181,111.0,Lightly Active,Weight Gain,Obesity,33.88,1857.22,2553.67,Calorie Deficit Diet
+20.0,Male,164,53.0,Lightly Active,Maintain Weight,Hypertension,19.71,1471.9,2023.86,DASH Diet
+49.0,Male,186,105.0,Sedentary,Weight Gain,Diabetes,30.35,2109.49,2531.39,Low Carb Diet
+52.0,Male,169,97.0,Very Active,Weight Loss,High Cholesterol,33.96,1903.7,3283.88,Mediterranean Diet
+55.0,Male,152,62.0,Moderately Active,Weight Gain,Diabetes,26.84,1336.19,2071.09,Low Carb Diet
+30.0,Male,186,87.0,Moderately Active,Weight Gain,Diabetes,25.15,1976.21,3063.12,Low Carb Diet
+64.0,Female,189,79.0,Lightly Active,Maintain Weight,Diabetes,22.12,1486.51,2043.95,Low Carb Diet
+42.0,Male,157,107.0,Moderately Active,Weight Loss,Obesity,43.41,2036.85,3157.12,Calorie Deficit Diet
+,Female,189,48.0,Moderately Active,Maintain Weight,Diabetes,13.44,1364.39,2114.81,Low Carb Diet
+21.0,Female,193,85.0,Sedentary,Maintain Weight,Diabetes,22.82,1740.57,2088.69,Low Carb Diet
+31.0,Female,172,89.0,Lightly Active,Weight Loss,Obesity,30.08,1669.2,2295.15,Calorie Deficit Diet
+54.0,Female,189,94.0,Very Active,Maintain Weight,Hypertension,26.32,1668.51,2878.18,DASH Diet
+,Female,160,72.0,Lightly Active,Weight Loss,None,28.12,1388.23,1908.81,Calorie Deficit Diet
+28.0,Male,157,86.0,Sedentary,Weight Gain,Obesity,34.89,1834.99,2201.99,Calorie Deficit Diet
+58.0,Male,178,113.0,Moderately Active,Weight Loss,Obesity,35.66,2127.18,3297.13,Calorie Deficit Diet
+20.0,Male,179,45.0,Very Active,Weight Loss,Diabetes,14.04,1436.71,2478.32,Low Carb Diet
+45.0,Female,159,83.0,Lightly Active,Weight Loss,Diabetes,32.83,1512.83,2080.14,Low Carb Diet
+46.0,Male,188,,Moderately Active,Maintain Weight,None,17.26,1546.65,2397.31,Balanced Diet
+,Male,177,79.0,Lightly Active,Weight Loss,Diabetes,25.22,1848.55,2541.75,Low Carb Diet
+20.0,Female,185,90.0,Very Active,Weight Loss,High Cholesterol,26.3,1766.35,3046.96,Mediterranean Diet
+42.0,Female,162,,Lightly Active,Weight Loss,Diabetes,32.77,1562.85,2148.92,Low Carb Diet
+51.0,Female,181,,Lightly Active,Weight Gain,Diabetes,25.34,1555.0,2138.13,Low Carb Diet
+29.0,Female,185,93.0,Lightly Active,Weight Loss,High Cholesterol,27.17,1755.12,2413.3,Mediterranean Diet
+59.0,Male,186,106.0,Moderately Active,Maintain Weight,None,30.64,2066.11,3202.48,Calorie Deficit Diet
+26.0,Female,175,82.0,Very Active,Weight Loss,High Cholesterol,26.78,1635.42,2821.09,Mediterranean Diet
+32.0,Female,171,67.0,Very Active,Weight Loss,Obesity,22.91,1458.34,2515.64,Calorie Deficit Diet
+57.0,Male,153,66.0,Moderately Active,Weight Gain,High Cholesterol,28.19,1383.22,2143.99,Mediterranean Diet
+42.0,Male,180,48.0,Moderately Active,Weight Loss,Hypertension,14.81,1356.8,2103.05,DASH Diet
+22.0,Female,167,93.0,Moderately Active,Maintain Weight,Obesity,33.35,1729.67,2680.99,Calorie Deficit Diet
+28.0,Male,187,103.0,Sedentary,Weight Loss,Diabetes,29.45,2206.71,2648.05,Low Carb Diet
+51.0,Female,173,117.0,Lightly Active,Maintain Weight,Obesity,39.09,1844.62,2536.35,Calorie Deficit Diet
+41.0,Female,172,112.0,Lightly Active,Weight Gain,None,37.86,1838.58,2528.05,Calorie Deficit Diet
+32.0,Male,171,115.0,Very Active,Weight Loss,None,39.33,2267.98,3912.27,Calorie Deficit Diet
+55.0,Male,151,46.0,Lightly Active,Weight Gain,High Cholesterol,20.17,1117.04,1535.93,Mediterranean Diet
+,Female,180,93.0,Sedentary,Weight Loss,Obesity,28.7,1756.95,2108.34,Calorie Deficit Diet
+22.0,Female,160,75.0,Moderately Active,Maintain Weight,Diabetes,29.3,1541.54,2389.38,Low Carb Diet
+65.0,Female,177,84.0,Very Active,Weight Gain,None,26.81,1491.24,2572.38,High Protein Diet
+43.0,Male,181,92.0,Very Active,Weight Loss,Diabetes,28.08,1945.39,3355.8,Low Carb Diet
+35.0,Female,154,95.0,Lightly Active,Maintain Weight,Hypertension,40.06,1651.6,2270.95,DASH Diet
+23.0,Female,187,87.0,Very Active,Weight Gain,None,24.88,1731.82,2987.39,High Protein Diet
+54.0,Female,159,99.0,Moderately Active,Weight Loss,High Cholesterol,39.16,1621.81,2513.8,Mediterranean Diet
+65.0,Female,189,93.0,Very Active,Weight Gain,Hypertension,26.04,1611.64,2780.07,DASH Diet
+30.0,Female,173,101.0,Moderately Active,Weight Loss,Obesity,33.75,1787.59,2770.77,Calorie Deficit Diet
+45.0,Male,184,,Sedentary,Maintain Weight,Diabetes,17.43,1506.34,1807.6,Low Carb Diet
+22.0,Female,193,71.0,Sedentary,Maintain Weight,None,19.06,1606.78,1928.14,Balanced Diet
+30.0,Female,172,112.0,Moderately Active,Weight Gain,Hypertension,37.86,1886.21,2923.63,DASH Diet
+34.0,Female,166,108.0,Lightly Active,Weight Gain,Hypertension,39.19,1813.32,2493.31,DASH Diet
+67.0,Female,150,74.0,Very Active,Weight Loss,None,32.89,1306.46,2253.65,Calorie Deficit Diet
+57.0,Male,180,80.0,Lightly Active,Maintain Weight,Obesity,24.69,1700.35,2337.99,Balanced Diet
+62.0,Male,180,111.0,Very Active,Weight Loss,Obesity,34.26,2087.28,3600.55,Calorie Deficit Diet
+49.0,Male,191,93.0,Sedentary,Maintain Weight,High Cholesterol,25.49,1972.72,2367.26,Mediterranean Diet
+46.0,Female,191,99.0,Sedentary,Weight Gain,Obesity,27.14,1755.58,2106.7,Calorie Deficit Diet
+68.0,Female,183,100.0,Sedentary,Weight Loss,High Cholesterol,29.86,1644.79,1973.74,Mediterranean Diet
+20.0,Male,158,112.0,Very Active,Weight Loss,Hypertension,44.86,2233.53,3852.84,DASH Diet
+57.0,Male,171,88.0,Sedentary,Maintain Weight,None,30.09,1764.34,2117.21,Calorie Deficit Diet
+51.0,Male,162,75.0,Sedentary,Maintain Weight,Obesity,28.58,1581.05,1897.26,Calorie Deficit Diet
+57.0,Female,174,102.0,Sedentary,Maintain Weight,High Cholesterol,33.69,1683.03,2019.63,Mediterranean Diet
+44.0,Female,167,97.0,,Weight Gain,Hypertension,34.78,1671.4,2005.68,DASH Diet
+,Male,161,67.0,Lightly Active,Weight Loss,Obesity,25.85,1588.29,2183.9,Calorie Deficit Diet
+62.0,Male,189,72.0,Sedentary,Maintain Weight,Diabetes,20.16,1607.98,1929.58,Low Carb Diet
+50.0,Male,166,60.0,Sedentary,Weight Gain,Hypertension,21.77,1404.97,1685.96,DASH Diet
+23.0,Female,164,81.0,Lightly Active,Maintain Weight,Obesity,30.12,1605.08,2206.99,Calorie Deficit Diet
+41.0,Female,191,65.0,Lightly Active,Weight Loss,Hypertension,17.82,1462.84,2011.4,DASH Diet
+36.0,Female,164,61.0,Very Active,Maintain Weight,None,22.68,1363.85,2352.64,Balanced Diet
+33.0,Male,164,81.0,Moderately Active,Weight Loss,None,30.12,1773.21,2748.48,Calorie Deficit Diet
+57.0,Male,188,63.0,Sedentary,Weight Gain,None,17.82,1511.0,1813.2,High Protein Diet
+45.0,Female,162,74.0,Sedentary,Weight Gain,Diabetes,28.2,1438.9,1726.68,Low Carb Diet
+50.0,Male,166,89.0,Sedentary,Maintain Weight,None,32.3,1793.48,2152.17,Calorie Deficit Diet
+,Female,181,62.0,Very Active,Weight Loss,Diabetes,18.92,1300.2,2242.84,Low Carb Diet
+58.0,Male,158,106.0,Sedentary,Weight Loss,None,42.46,1937.42,2324.9,Calorie Deficit Diet
+30.0,Male,189,80.0,Moderately Active,Weight Loss,Hypertension,22.4,1896.82,2940.08,DASH Diet
+60.0,Male,169,96.0,Lightly Active,Maintain Weight,Obesity,33.61,1844.89,2536.72,Calorie Deficit Diet
+62.0,Male,175,63.0,Very Active,Weight Loss,Obesity,20.57,1420.22,2449.89,Calorie Deficit Diet
+,Female,176,88.0,Lightly Active,Weight Loss,None,28.41,1624.72,2233.99,Calorie Deficit Diet
+59.0,Male,170,51.0,Sedentary,Weight Loss,Obesity,17.65,1252.5,1503.0,Calorie Deficit Diet
+53.0,Female,167,88.0,Sedentary,Weight Loss,None,31.55,1549.2,1859.05,Calorie Deficit Diet
+44.0,Female,162,112.0,Sedentary,Maintain Weight,None,42.68,1794.61,2153.54,Calorie Deficit Diet
+55.0,Female,165,78.0,Moderately Active,Maintain Weight,High Cholesterol,28.65,1441.88,2234.91,Mediterranean Diet
+24.0,Male,158,110.0,Moderately Active,Weight Loss,High Cholesterol,44.06,2184.03,3385.24,Mediterranean Diet
+22.0,Female,161,113.0,Very Active,Weight Loss,High Cholesterol,43.59,1896.02,3270.64,Mediterranean Diet
+60.0,Female,193,99.0,Lightly Active,Weight Gain,Diabetes,26.58,1701.16,2339.1,Low Carb Diet
+62.0,Female,187,54.0,Sedentary,Weight Gain,High Cholesterol,15.44,1257.8,1509.36,Mediterranean Diet
+68.0,Male,168,86.0,Sedentary,Weight Loss,None,30.47,1660.7,1992.84,Calorie Deficit Diet
+48.0,Male,156,85.0,Sedentary,Weight Loss,Hypertension,34.93,1703.26,2043.91,DASH Diet
+40.0,Female,184,113.0,Sedentary,Weight Gain,High Cholesterol,33.38,1889.34,2267.2,Mediterranean Diet
+59.0,Male,167,54.0,Moderately Active,Weight Gain,High Cholesterol,19.36,1278.29,1981.35,Mediterranean Diet
+27.0,Female,165,54.0,Lightly Active,Weight Loss,Hypertension,19.83,1341.19,1844.14,DASH Diet
+49.0,Female,188,104.0,Lightly Active,Maintain Weight,None,29.43,1779.54,2446.86,Balanced Diet
+60.0,Male,153,95.0,Very Active,Maintain Weight,Diabetes,40.58,1754.7,3026.86,Low Carb Diet
+47.0,Female,174,65.0,Moderately Active,Weight Loss,High Cholesterol,21.47,1384.19,2145.49,Mediterranean Diet
+56.0,Male,181,52.0,Sedentary,Weight Loss,Hypertension,15.87,1335.71,1602.86,DASH Diet
+48.0,Male,189,109.0,Lightly Active,Weight Gain,None,30.51,2183.15,3001.83,Calorie Deficit Diet
+35.0,Female,162,74.0,Lightly Active,Weight Gain,Obesity,28.2,1482.2,2038.02,Calorie Deficit Diet
+53.0,Male,194,93.0,Moderately Active,Maintain Weight,Diabetes,24.71,1964.41,3044.83,Low Carb Diet
+19.0,Male,166,53.0,Very Active,Weight Loss,Hypertension,19.23,1487.17,2565.38,DASH Diet
+31.0,Female,186,61.0,Very Active,Weight Gain,Hypertension,17.63,1453.66,2507.56,DASH Diet
+30.0,Female,155,113.0,Sedentary,Maintain Weight,Hypertension,47.03,1842.79,2211.35,DASH Diet
+46.0,Male,168,102.0,Very Active,Maintain Weight,High Cholesterol,36.14,1999.95,3449.91,Mediterranean Diet
+29.0,Male,162,101.0,Lightly Active,Maintain Weight,Obesity,38.48,2054.26,2824.61,Calorie Deficit Diet
+56.0,Female,175,106.0,Very Active,Weight Gain,Diabetes,34.61,1727.45,2979.84,Low Carb Diet
+19.0,Male,163,96.0,,Weight Gain,None,36.13,2048.85,2458.62,Calorie Deficit Diet
+49.0,Male,180,105.0,Lightly Active,Weight Loss,None,32.41,2080.69,2860.95,Calorie Deficit Diet
+30.0,Male,153,84.0,Very Active,Weight Loss,Obesity,35.88,1777.65,3066.44,Calorie Deficit Diet
+63.0,Male,188,82.0,Very Active,Maintain Weight,Hypertension,23.2,1731.48,2986.8,DASH Diet
+44.0,Male,157,87.0,Moderately Active,Maintain Weight,Hypertension,35.3,1757.56,2724.21,DASH Diet
+66.0,Male,174,107.0,Sedentary,Weight Gain,Hypertension,35.34,1982.19,2378.62,DASH Diet
+58.0,Male,162,63.0,Very Active,Weight Gain,Hypertension,24.01,1380.54,2381.44,DASH Diet
+34.0,Female,181,94.0,Moderately Active,Weight Loss,Hypertension,28.69,1730.33,2682.01,DASH Diet
+57.0,Female,187,77.0,Lightly Active,Weight Loss,Obesity,22.02,1492.13,2051.68,Calorie Deficit Diet
+48.0,Female,187,57.0,Moderately Active,Weight Loss,High Cholesterol,16.3,1346.16,2086.54,Mediterranean Diet
+51.0,Female,177,106.0,Moderately Active,Weight Gain,Diabetes,33.83,1755.29,2720.7,Low Carb Diet
+41.0,Female,179,87.0,,Maintain Weight,Hypertension,27.15,1629.09,2810.19,DASH Diet
+62.0,Male,152,93.0,,Weight Loss,High Cholesterol,40.25,1711.76,2952.78,Mediterranean Diet
+52.0,Male,177,80.0,Very Active,Weight Loss,None,25.54,1714.34,2957.24,Calorie Deficit Diet
+65.0,Male,152,54.0,Moderately Active,Weight Gain,Obesity,23.37,1172.24,1816.98,Calorie Deficit Diet
+,Male,194,50.0,Lightly Active,Weight Loss,High Cholesterol,13.29,1558.65,2143.14,Mediterranean Diet
+36.0,Female,183,101.0,Sedentary,Maintain Weight,Hypertension,30.16,1792.59,2151.11,DASH Diet
+47.0,Male,165,45.0,Moderately Active,Weight Gain,Hypertension,16.53,1216.24,1885.18,DASH Diet
+24.0,Male,171,115.0,Very Active,Weight Loss,Hypertension,39.33,2313.4,3990.61,DASH Diet
+27.0,Female,181,102.0,Sedentary,Weight Loss,High Cholesterol,31.13,1834.62,2201.54,Mediterranean Diet
+58.0,Male,187,65.0,Lightly Active,Weight Gain,Hypertension,18.59,1527.31,2100.06,DASH Diet
+49.0,Male,157,100.0,Sedentary,Weight Gain,High Cholesterol,40.57,1903.33,2284.0,Mediterranean Diet
+,Female,157,64.0,Very Active,Weight Loss,Hypertension,25.96,1304.96,2251.05,DASH Diet
+45.0,Male,155,98.0,Moderately Active,Maintain Weight,None,40.79,1889.65,2928.95,Calorie Deficit Diet
+32.0,Male,163,69.0,Moderately Active,Weight Gain,None,25.97,1613.33,2500.66,Balanced Diet
+47.0,Male,181,72.0,Very Active,Maintain Weight,Diabetes,21.98,1654.75,2854.44,Low Carb Diet
+54.0,Male,184,49.0,Moderately Active,Weight Loss,Hypertension,14.47,1321.27,2047.97,DASH Diet
+46.0,Male,159,65.0,Very Active,Maintain Weight,Hypertension,25.71,1461.07,2520.34,DASH Diet
+39.0,Female,152,62.0,Moderately Active,Weight Loss,High Cholesterol,26.84,1322.93,2050.55,Mediterranean Diet
+21.0,Female,161,91.0,Moderately Active,Weight Loss,High Cholesterol,35.11,1696.92,2630.22,Mediterranean Diet
+37.0,Female,180,114.0,Moderately Active,Weight Loss,Hypertension,35.19,1899.18,2943.73,DASH Diet
+49.0,Female,178,101.0,Lightly Active,Weight Loss,Diabetes,31.88,1720.81,2366.12,Low Carb Diet
+53.0,Female,154,63.0,Lightly Active,Maintain Weight,Hypertension,26.56,1277.76,1756.91,DASH Diet
+67.0,Female,174,109.0,Very Active,Weight Loss,High Cholesterol,36.0,1704.46,2940.19,Mediterranean Diet
+21.0,Male,190,,Lightly Active,Weight Loss,Hypertension,13.02,1510.61,2077.09,DASH Diet
+44.0,Female,180,86.0,Very Active,Maintain Weight,High Cholesterol,26.54,1609.96,2777.17,Mediterranean Diet
+34.0,Female,170,65.0,Sedentary,Weight Gain,Hypertension,22.49,1428.09,1713.71,DASH Diet
+29.0,Male,169,84.0,Sedentary,Maintain Weight,Obesity,29.41,1860.11,2232.13,Calorie Deficit Diet
+,Male,188,111.0,,Maintain Weight,High Cholesterol,31.41,2256.24,3102.33,Mediterranean Diet
+34.0,Female,171,69.0,Sedentary,Maintain Weight,Diabetes,23.6,1468.17,1761.81,Low Carb Diet
+27.0,Male,153,99.0,Sedentary,Weight Loss,Obesity,42.29,1995.63,2394.76,Calorie Deficit Diet
+18.0,Female,162,96.0,Moderately Active,Weight Loss,Hypertension,36.58,1759.24,2726.82,DASH Diet
+39.0,Male,194,88.0,Moderately Active,Weight Loss,High Cholesterol,23.38,1976.9,3064.2,Mediterranean Diet
+43.0,Female,191,100.0,Very Active,Weight Gain,Obesity,27.41,1777.82,3066.74,Calorie Deficit Diet
+35.0,Male,169,99.0,Sedentary,Weight Loss,Diabetes,34.66,2027.0,2432.4,Low Carb Diet
+,Male,162,114.0,Very Active,Weight Gain,High Cholesterol,43.44,2012.7,3471.91,Mediterranean Diet
+31.0,Female,166,117.0,Very Active,Weight Loss,Obesity,42.46,1909.53,3293.94,Calorie Deficit Diet
+64.0,Female,185,110.0,Sedentary,Maintain Weight,Obesity,32.14,1760.77,2112.93,Calorie Deficit Diet
+46.0,Female,182,63.0,Lightly Active,Weight Loss,Obesity,19.02,1394.81,1917.86,Calorie Deficit Diet
+29.0,Female,150,51.0,Sedentary,Weight Gain,None,22.67,1258.32,1509.98,Balanced Diet
+,Female,164,107.0,Moderately Active,Weight Gain,Hypertension,39.78,1715.6,2659.19,DASH Diet
+52.0,Male,162,86.0,Sedentary,Weight Loss,High Cholesterol,32.77,1722.74,2067.29,Mediterranean Diet
+69.0,Female,166,,Lightly Active,Maintain Weight,High Cholesterol,31.21,1458.33,2005.21,Mediterranean Diet
+29.0,Female,173,103.0,Very Active,Weight Loss,High Cholesterol,34.41,1810.42,3122.97,Mediterranean Diet
+24.0,Male,157,64.0,Very Active,Weight Loss,Obesity,25.96,1562.96,2696.11,Calorie Deficit Diet
+46.0,Male,176,117.0,Moderately Active,Weight Loss,Hypertension,37.77,2239.29,3470.9,DASH Diet
+28.0,Female,194,61.0,Moderately Active,Maintain Weight,Diabetes,16.21,1491.43,2311.72,Low Carb Diet
+50.0,Male,172,71.0,Moderately Active,Weight Gain,High Cholesterol,24.0,1581.13,2450.75,Mediterranean Diet
+23.0,Male,157,91.0,Very Active,Maintain Weight,Hypertension,36.92,1930.36,3329.87,DASH Diet
+64.0,Female,157,46.0,Moderately Active,Weight Gain,Hypertension,18.66,1082.22,1677.44,DASH Diet
+32.0,Male,175,107.0,Sedentary,Weight Gain,None,34.94,2180.0,2616.0,Calorie Deficit Diet
+49.0,Male,162,106.0,Very Active,Weight Gain,High Cholesterol,40.39,2007.71,3463.3,Mediterranean Diet
+68.0,Female,188,63.0,Lightly Active,Maintain Weight,Obesity,17.82,1318.14,1812.44,Calorie Deficit Diet
+28.0,Female,186,61.0,Very Active,Weight Loss,Hypertension,17.63,1466.65,2529.97,DASH Diet
+,Male,177,113.0,Sedentary,Weight Loss,Hypertension,36.07,2224.57,2669.48,DASH Diet
+43.0,Male,174,83.0,Sedentary,Weight Loss,Diabetes,27.41,1791.23,2149.47,Low Carb Diet
+51.0,Female,165,115.0,Moderately Active,Weight Loss,None,42.24,1801.34,2792.07,Calorie Deficit Diet
+63.0,Male,151,,Very Active,Weight Loss,Hypertension,36.4,1567.31,2703.61,DASH Diet
+51.0,Male,167,80.0,Very Active,Maintain Weight,Hypertension,28.69,1672.03,2884.25,DASH Diet
+46.0,Male,166,84.0,Very Active,Maintain Weight,Obesity,30.48,1749.2,3017.37,Calorie Deficit Diet
+,Female,179,,Lightly Active,Maintain Weight,Obesity,27.78,1734.19,2384.51,Calorie Deficit Diet
+34.0,Male,188,48.0,Moderately Active,Maintain Weight,Diabetes,13.58,1440.61,2232.95,Low Carb Diet
+52.0,Male,162,69.0,Sedentary,Maintain Weight,Diabetes,26.29,1494.99,1793.99,Low Carb Diet
+30.0,Female,181,113.0,Sedentary,Maintain Weight,Diabetes,34.49,1923.34,2308.01,Low Carb Diet
+58.0,Male,178,74.0,Moderately Active,Maintain Weight,Obesity,23.36,1604.7,2487.28,Balanced Diet
+56.0,Male,179,112.0,Sedentary,Weight Loss,Obesity,34.96,2129.94,2555.92,Calorie Deficit Diet
+32.0,Female,167,73.0,Sedentary,Weight Gain,None,26.18,1501.43,1801.72,Balanced Diet
+46.0,Female,162,117.0,Moderately Active,Maintain Weight,High Cholesterol,44.58,1832.19,2839.89,Mediterranean Diet
+46.0,Female,192,112.0,Sedentary,Weight Gain,High Cholesterol,30.38,1878.89,2254.67,Mediterranean Diet
+28.0,Female,170,95.0,Very Active,Maintain Weight,None,32.87,1731.48,2986.8,Calorie Deficit Diet
+69.0,Male,179,68.0,Lightly Active,Maintain Weight,High Cholesterol,21.22,1466.67,2016.67,Mediterranean Diet
+49.0,Male,170,58.0,Moderately Active,Weight Loss,Obesity,20.07,1403.04,2174.72,Calorie Deficit Diet
+19.0,Female,166,113.0,Lightly Active,Weight Gain,High Cholesterol,41.01,1924.5,2646.19,Mediterranean Diet
+64.0,Female,189,62.0,Sedentary,Weight Loss,Obesity,17.36,1329.31,1595.17,Calorie Deficit Diet
+31.0,Male,168,86.0,Sedentary,Weight Loss,None,30.47,1870.75,2244.9,Calorie Deficit Diet
+37.0,Female,164,101.0,Very Active,Weight Gain,Diabetes,37.55,1729.4,2983.22,Low Carb Diet
+39.0,Male,158,56.0,Moderately Active,Weight Loss,None,22.43,1375.43,2131.92,Balanced Diet
+,Female,159,61.0,Sedentary,Maintain Weight,High Cholesterol,24.13,1383.0,1659.6,Mediterranean Diet
+44.0,Male,193,74.0,Moderately Active,Maintain Weight,Obesity,19.87,1756.16,2722.05,Balanced Diet
+20.0,Female,180,119.0,Moderately Active,Maintain Weight,High Cholesterol,36.73,2019.03,3129.49,Mediterranean Diet
+34.0,Female,172,67.0,Moderately Active,Maintain Weight,High Cholesterol,22.65,1452.78,2251.81,Mediterranean Diet
+61.0,Male,179,45.0,Moderately Active,Maintain Weight,Diabetes,14.04,1203.95,1866.12,Low Carb Diet
+45.0,Female,182,76.0,Moderately Active,Weight Loss,High Cholesterol,22.94,1519.35,2354.99,Mediterranean Diet
+46.0,Male,158,53.0,Lightly Active,Weight Loss,Diabetes,21.23,1295.5,1781.32,Low Carb Diet
+38.0,Male,150,59.0,Very Active,Maintain Weight,Obesity,26.22,1382.91,2385.52,Calorie Deficit Diet
+64.0,Male,193,72.0,Moderately Active,Maintain Weight,Obesity,19.33,1615.83,2504.53,Balanced Diet
+33.0,Male,184,68.0,Lightly Active,Weight Loss,Diabetes,20.09,1695.03,2330.67,Low Carb Diet
+54.0,Male,160,,Sedentary,Weight Gain,None,40.62,1942.93,2331.52,Calorie Deficit Diet
+,Female,183,79.0,Moderately Active,Weight Loss,Obesity,23.59,1584.83,2456.49,Calorie Deficit Diet
+23.0,Female,165,71.0,Sedentary,Weight Loss,None,26.08,1515.71,1818.85,Calorie Deficit Diet
+36.0,Male,158,64.0,Moderately Active,Weight Loss,Obesity,25.64,1499.64,2324.44,Calorie Deficit Diet
+22.0,Female,181,109.0,Lightly Active,Weight Loss,Obesity,33.27,1920.99,2641.37,Calorie Deficit Diet
+20.0,Male,164,93.0,Lightly Active,Weight Loss,Hypertension,34.58,2007.78,2760.7,DASH Diet
+18.0,Female,161,45.0,Lightly Active,Weight Gain,High Cholesterol,17.36,1284.55,1766.25,Mediterranean Diet
+55.0,Female,182,54.0,Very Active,Maintain Weight,High Cholesterol,16.3,1272.62,2195.26,Mediterranean Diet
+32.0,Female,194,91.0,Sedentary,Maintain Weight,None,24.18,1751.52,2101.83,Balanced Diet
+51.0,Female,163,103.0,Very Active,Weight Gain,High Cholesterol,38.77,1684.18,2905.21,Mediterranean Diet
+52.0,Male,157,106.0,Moderately Active,Maintain Weight,None,43.0,1966.68,3048.36,Calorie Deficit Diet
+66.0,Male,157,62.0,Sedentary,Maintain Weight,Obesity,25.15,1297.74,1557.28,Calorie Deficit Diet
+42.0,Female,176,90.0,Lightly Active,Maintain Weight,Hypertension,29.05,1643.21,2259.42,DASH Diet
+41.0,Female,161,76.0,Sedentary,Weight Gain,Hypertension,29.32,1471.61,1765.94,DASH Diet
+29.0,Male,150,71.0,Lightly Active,Weight Gain,Obesity,31.56,1594.77,2192.8,Calorie Deficit Diet
+,Female,192,62.0,Very Active,Maintain Weight,Diabetes,16.82,1464.17,2525.7,Low Carb Diet
+32.0,Male,189,83.0,Very Active,Maintain Weight,Diabetes,23.24,1925.66,3321.76,Low Carb Diet
+61.0,Male,191,93.0,Lightly Active,Maintain Weight,High Cholesterol,25.49,1904.6,2618.82,Mediterranean Diet
+33.0,Male,160,88.0,Lightly Active,Weight Loss,None,34.37,1847.8,2540.72,Calorie Deficit Diet
+44.0,Female,188,116.0,Moderately Active,Weight Loss,Hypertension,32.82,1912.15,2963.83,DASH Diet
+25.0,Male,192,98.0,Very Active,Weight Loss,High Cholesterol,26.58,2180.75,3761.8,Mediterranean Diet
+63.0,Female,180,78.0,Very Active,Weight Gain,Obesity,24.07,1453.71,2507.65,Calorie Deficit Diet
+42.0,Male,166,,Moderately Active,Maintain Weight,Hypertension,41.73,2187.22,3390.19,DASH Diet
+34.0,Female,182,80.0,Very Active,Weight Gain,None,24.15,1603.97,2766.85,High Protein Diet
+46.0,Female,181,62.0,Lightly Active,Weight Gain,None,18.92,1382.46,1900.89,Balanced Diet
+25.0,Female,178,82.0,Sedentary,Weight Gain,Diabetes,25.88,1649.04,1978.85,Low Carb Diet
+32.0,Male,170,103.0,Sedentary,Maintain Weight,High Cholesterol,35.64,2102.42,2522.9,Mediterranean Diet
+44.0,Male,170,53.0,Very Active,Weight Loss,Obesity,18.34,1364.45,2353.67,Calorie Deficit Diet
+63.0,Female,189,117.0,Moderately Active,Maintain Weight,Hypertension,32.75,1842.22,2855.45,DASH Diet
+67.0,Female,172,116.0,Lightly Active,Maintain Weight,None,39.21,1762.99,2424.11,Calorie Deficit Diet
+69.0,Female,155,95.0,,Weight Gain,Hypertension,39.54,1507.48,1808.97,DASH Diet
+24.0,Male,171,79.0,Lightly Active,Weight Gain,Obesity,27.02,1831.11,2517.77,Calorie Deficit Diet
+20.0,Male,187,49.0,Very Active,Weight Gain,Hypertension,14.01,1528.69,2636.99,DASH Diet

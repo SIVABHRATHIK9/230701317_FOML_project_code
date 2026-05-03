@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Diet Recommender</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+ 
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+ 
+    .card {
+      background: rgba(255,255,255,0.96);
+      border-radius: 20px;
+      box-shadow: 0 25px 60px rgba(0,0,0,0.4);
+      max-width: 700px;
+      width: 100%;
+      overflow: hidden;
+    }
+ 
+    .card-header {
+      background: linear-gradient(135deg, #11998e, #38ef7d);
+      padding: 2rem 2.5rem;
+      text-align: center;
+      color: white;
+    }
+    .card-header h1 { font-size: 1.8rem; margin-bottom: 0.3rem; }
+    .card-header p  { opacity: 0.9; font-size: 0.95rem; }
+ 
+    .card-body { padding: 2rem 2.5rem; }
+ 
+    .section-title {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: #11998e;
+      margin: 1.5rem 0 0.8rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 2px solid #e8f8f5;
+    }
+ 
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+ 
+    .form-group { display: flex; flex-direction: column; gap: 0.4rem; }
+    .form-group label {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #555;
+    }
+    .form-group input,
+    .form-group select {
+      padding: 0.65rem 0.9rem;
+      border: 2px solid #e0e0e0;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      transition: border-color 0.2s;
+      background: #fafafa;
+    }
+    .form-group input:focus,
+    .form-group select:focus {
+      outline: none;
+      border-color: #11998e;
+      background: white;
+    }
+ 
+    .error-box {
+      background: #fdecea;
+      border: 1px solid #f44336;
+      border-radius: 10px;
+      padding: 0.8rem 1rem;
+      color: #c62828;
+      font-size: 0.88rem;
+      margin-bottom: 1rem;
+    }
+ 
+    .info-note {
+      background: #e8f8f5;
+      border-left: 4px solid #11998e;
+      border-radius: 0 8px 8px 0;
+      padding: 0.7rem 1rem;
+      font-size: 0.82rem;
+      color: #2d6a4f;
+      margin: 1rem 0;
+    }
+ 
+    .btn-predict {
+      display: block;
+      width: 100%;
+      padding: 1rem;
+      background: linear-gradient(135deg, #11998e, #38ef7d);
+      color: white;
+      border: none;
+      border-radius: 12px;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      margin-top: 1.5rem;
+      letter-spacing: 0.5px;
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+    .btn-predict:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(17,153,142,0.4);
+    }
+    .btn-predict:active { transform: translateY(0); }
+ 
+    .tag {
+      display: inline-block;
+      background: #e8f8f5;
+      color: #11998e;
+      border-radius: 20px;
+      padding: 0.2rem 0.7rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+<div class="card">
+  <div class="card-header">
+      <h1>🥗 NUTRIFIT</h1>
+    <p style="font-size: 25px;">Your Health, Your Diet, Our Intelligence </p>
+  </div>
+  <div class="card-body">
+ 
+    {% if error %}
+    <div class="error-box">⚠️ Error: {{ error }}</div>
+    {% endif %}
+ 
+    <div class="info-note">
+      💡 Fill in your details below.
+    </div>
+ 
+    <form action="/predict" method="POST">
+ 
+      <div class="section-title">Personal Information</div>
+      <div class="grid-2">
+        <div class="form-group">
+          <label>Age (years)</label>
+          <input type="number" name="age" min="18" max="80" placeholder="e.g. 25" required />
+        </div>
+        <div class="form-group">
+          <label>Gender</label>
+          <select name="gender" required>
+            <option value="">— Select —</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Height (cm)</label>
+          <input type="number" name="height_cm" min="100" max="220" placeholder="e.g. 170" required />
+        </div>
+        <div class="form-group">
+          <label>Weight (kg)</label>
+          <input type="number" name="weight_kg" min="30" max="200" step="0.1" placeholder="e.g. 70" required />
+        </div>
+      </div>
+ 
+      <div class="section-title">Lifestyle & Goals</div>
+      <div class="grid-2">
+        <div class="form-group">
+          <label>Activity Level</label>
+          <select name="activity_level" required>
+            <option value="">— Select —</option>
+            <option value="Sedentary">Sedentary (desk job)</option>
+            <option value="Lightly Active">Lightly Active (1-3 days/week)</option>
+            <option value="Moderately Active">Moderately Active (3-5 days/week)</option>
+            <option value="Very Active">Very Active (6-7 days/week)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Your Goal</label>
+          <select name="goal" required>
+            <option value="">— Select —</option>
+            <option value="Weight Loss">Weight Loss</option>
+            <option value="Weight Gain">Weight Gain</option>
+            <option value="Maintain Weight">Maintain Weight</option>
+          </select>
+        </div>
+      </div>
+ 
+      <div class="section-title">Health Condition</div>
+      <div class="form-group">
+        <label>Existing Health Condition</label>
+        <select name="health_condition" required>
+          <option value="None">None</option>
+          <option value="Diabetes">Diabetes</option>
+          <option value="Hypertension">Hypertension (High BP)</option>
+          <option value="High Cholesterol">High Cholesterol</option>
+          <option value="Obesity">Obesity</option>
+        </select>
+      </div>
+ 
+      <button type="submit" class="btn-predict">🔍 Get your Diet Recommendation</button>
+    </form>
+  </div>
+</div>
+</body>
+</html>
+ 
